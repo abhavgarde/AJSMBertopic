@@ -1,0 +1,1624 @@
+source,target,count,cosine
+Achilles Tendon,Activities of Daily Living,3,0.014458544930554837
+Achilles Tendon,Anterior Cruciate Ligament,5,0.013236409412278454
+Achilles Tendon,Anterior Cruciate Ligament Injuries,4,0.008528804035292003
+Achilles Tendon,Anterior Cruciate Ligament Reconstruction,7,0.016625061824563615
+Achilles Tendon,Arthroplasty,3,0.01587323805813319
+Achilles Tendon,Arthroscopy,6,0.011535646228708547
+Achilles Tendon,Baseball,1,0.0041692732772854995
+Achilles Tendon,Biomechanical Phenomena,37,0.08230354986052389
+Achilles Tendon,Cadaver,9,0.02686435508725735
+Achilles Tendon,Chondrocytes,1,0.004549404089839321
+Achilles Tendon,Cross-Sectional Studies,7,0.024764219818702877
+Achilles Tendon,Elbow Joint,1,0.004917107860304124
+Achilles Tendon,Femur,2,0.007367294616134238
+Achilles Tendon,Hip Joint,3,0.010314212462587935
+Achilles Tendon,Incidence,5,0.021413718081726
+Achilles Tendon,Joint Instability,6,0.014182534593726008
+Achilles Tendon,Knee Injuries,5,0.013031973814908428
+Achilles Tendon,Knee Joint,7,0.0139051016904237
+Achilles Tendon,"Ligaments, Articular",1,0.0047882529281755735
+Achilles Tendon,Magnetic Resonance Imaging,8,0.020047921687998953
+Achilles Tendon,"Menisci, Tibial",1,0.003517117257790392
+Achilles Tendon,Muscle Strength,8,0.04266681837117946
+Achilles Tendon,"Muscle, Skeletal",15,0.06837421476463808
+Achilles Tendon,Orthopedic Procedures,21,0.07601115877457633
+Achilles Tendon,Osteotomy,1,0.00523624803513102
+Achilles Tendon,Pain,6,0.030125280412226823
+Achilles Tendon,Pain Measurement,6,0.029774566708770683
+Achilles Tendon,Patellofemoral Joint,1,0.005391325220142578
+Achilles Tendon,Patient Reported Outcome Measures,6,0.024199057384410007
+Achilles Tendon,Patient Satisfaction,8,0.04188998428104816
+Achilles Tendon,Plastic Surgery Procedures,7,0.03316232279967419
+Achilles Tendon,Postoperative Complications,5,0.02368737342833871
+Achilles Tendon,Postoperative Period,4,0.020179384878159134
+Achilles Tendon,Radiography,5,0.01807564798653994
+Achilles Tendon,"Range of Motion, Articular",13,0.03317060551192675
+Achilles Tendon,Recovery of Function,19,0.0813721287105588
+Achilles Tendon,Recurrence,5,0.021018795844474032
+Achilles Tendon,Reoperation,2,0.007424332587139275
+Achilles Tendon,Return to Sport,4,0.016182267881254698
+Achilles Tendon,Rotation,2,0.008005381425084435
+Achilles Tendon,Rotator Cuff,1,0.00317397947574391
+Achilles Tendon,Rotator Cuff Injuries,1,0.003115521811975411
+Achilles Tendon,Rupture,70,0.2764661252986277
+Achilles Tendon,Suture Techniques,13,0.060697319809193656
+Achilles Tendon,Tendon Injuries,65,0.2760091146574026
+Achilles Tendon,Tendons,5,0.017190354104313223
+Achilles Tendon,Tibia,5,0.015327907260840195
+Achilles Tendon,"Tomography, X-Ray Computed",1,0.005249795918150446
+Achilles Tendon,"Transplantation, Autologous",5,0.01768872844193063
+Achilles Tendon,"Transplantation, Homologous",10,0.04830072525049471
+Achilles Tendon,Wound Healing,30,0.12250307452546577
+Activities of Daily Living,Anterior Cruciate Ligament,16,0.03837791295877294
+Activities of Daily Living,Anterior Cruciate Ligament Injuries,30,0.05795762528363841
+Activities of Daily Living,Anterior Cruciate Ligament Reconstruction,27,0.05810187887019841
+Activities of Daily Living,Arthroplasty,1,0.004794082002611046
+Activities of Daily Living,Arthroscopy,148,0.25781820313247605
+Activities of Daily Living,Baseball,1,0.003777648500463358
+Activities of Daily Living,Biomechanical Phenomena,8,0.016123822690975023
+Activities of Daily Living,"Cartilage, Articular",27,0.07370504488058009
+Activities of Daily Living,Chondrocytes,11,0.04534280493143886
+Activities of Daily Living,Cross-Sectional Studies,4,0.012821764183760798
+Activities of Daily Living,Femoracetabular Impingement,119,0.4060818569290294
+Activities of Daily Living,Femur,7,0.023363465675799888
+Activities of Daily Living,Hip Joint,122,0.3800457083263449
+Activities of Daily Living,Incidence,3,0.011641381308559108
+Activities of Daily Living,Joint Instability,11,0.023558979257413556
+Activities of Daily Living,Knee Injuries,25,0.059039325400155857
+Activities of Daily Living,Knee Joint,46,0.08279329070357107
+Activities of Daily Living,"Ligaments, Articular",1,0.0043384866596556035
+Activities of Daily Living,Magnetic Resonance Imaging,18,0.040870792485115055
+Activities of Daily Living,"Menisci, Tibial",4,0.01274700107304658
+Activities of Daily Living,Muscle Strength,2,0.009664768397261827
+Activities of Daily Living,"Muscle, Skeletal",5,0.020650581264221556
+Activities of Daily Living,Orthopedic Procedures,9,0.02951628883153727
+Activities of Daily Living,"Osteoarthritis, Knee",21,0.07856412112824153
+Activities of Daily Living,Osteotomy,5,0.023722005278154355
+Activities of Daily Living,Pain,25,0.11373157143405564
+Activities of Daily Living,Pain Measurement,20,0.08992602131417098
+Activities of Daily Living,Patellofemoral Joint,5,0.024424558284941677
+Activities of Daily Living,Patient Reported Outcome Measures,74,0.2704208055904786
+Activities of Daily Living,Patient Satisfaction,30,0.1423320316689261
+Activities of Daily Living,Plastic Surgery Procedures,2,0.008584956155211682
+Activities of Daily Living,Postoperative Complications,9,0.03863230269845257
+Activities of Daily Living,Postoperative Period,23,0.10513249030310012
+Activities of Daily Living,Radiography,16,0.052408899082356054
+Activities of Daily Living,"Range of Motion, Articular",17,0.03930249778914404
+Activities of Daily Living,Recovery of Function,5,0.019402302180931846
+Activities of Daily Living,Recurrence,3,0.011426685274291113
+Activities of Daily Living,Reoperation,31,0.10426782163020697
+Activities of Daily Living,Return to Sport,12,0.04398674488100635
+Activities of Daily Living,Rotation,4,0.014506852933275157
+Activities of Daily Living,Rotator Cuff,3,0.008627531473436015
+Activities of Daily Living,Rotator Cuff Injuries,5,0.014114385791511965
+Activities of Daily Living,Rupture,11,0.039363866883966064
+Activities of Daily Living,Shoulder,1,0.004283450774075192
+Activities of Daily Living,Shoulder Injuries,1,0.004684418857825261
+Activities of Daily Living,Suture Techniques,2,0.008460915180389269
+Activities of Daily Living,Tendon Injuries,5,0.01923717320197802
+Activities of Daily Living,Tendons,3,0.009345386270319955
+Activities of Daily Living,Tibia,2,0.005555255511277374
+Activities of Daily Living,Tibial Meniscus Injuries,7,0.0262301095443661
+Activities of Daily Living,"Tomography, X-Ray Computed",4,0.019026705479811282
+Activities of Daily Living,"Transplantation, Autologous",15,0.04808161568910299
+Activities of Daily Living,"Transplantation, Homologous",5,0.021881890461330086
+Activities of Daily Living,Wound Healing,6,0.022199243129708016
+Anterior Cruciate Ligament,Anterior Cruciate Ligament Injuries,505,0.5358923523130087
+Anterior Cruciate Ligament,Anterior Cruciate Ligament Reconstruction,350,0.41370551465100625
+Anterior Cruciate Ligament,Arthroplasty,22,0.0579328631135027
+Anterior Cruciate Ligament,Arthroscopy,58,0.05549792026719165
+Anterior Cruciate Ligament,Baseball,1,0.002075001422673338
+Anterior Cruciate Ligament,Biomechanical Phenomena,203,0.2247351053431857
+Anterior Cruciate Ligament,Cadaver,112,0.1663833901979737
+Anterior Cruciate Ligament,"Cartilage, Articular",35,0.052480546442941166
+Anterior Cruciate Ligament,Chondrocytes,1,0.002264188344324274
+Anterior Cruciate Ligament,Cross-Sectional Studies,40,0.07042788369331444
+Anterior Cruciate Ligament,Femur,109,0.1998308687678166
+Anterior Cruciate Ligament,Hip Joint,8,0.013688720062382542
+Anterior Cruciate Ligament,Incidence,28,0.05968128212361397
+Anterior Cruciate Ligament,Joint Instability,149,0.17528586909435695
+Anterior Cruciate Ligament,Knee Injuries,226,0.2931613211295596
+Anterior Cruciate Ligament,Knee Joint,352,0.34799806525477117
+Anterior Cruciate Ligament,"Ligaments, Articular",8,0.019064486258963405
+Anterior Cruciate Ligament,Magnetic Resonance Imaging,99,0.12347317093715587
+Anterior Cruciate Ligament,"Menisci, Tibial",75,0.1312822912097925
+Anterior Cruciate Ligament,Muscle Strength,18,0.04777831329330958
+Anterior Cruciate Ligament,"Muscle, Skeletal",17,0.03856630670903335
+Anterior Cruciate Ligament,Orthopedic Procedures,93,0.1675324901729126
+Anterior Cruciate Ligament,"Osteoarthritis, Knee",42,0.08630801044204398
+Anterior Cruciate Ligament,Osteotomy,12,0.03127227619708743
+Anterior Cruciate Ligament,Pain,12,0.029986040998733695
+Anterior Cruciate Ligament,Pain Measurement,12,0.02963694829829247
+Anterior Cruciate Ligament,Patellofemoral Joint,4,0.010732812898437836
+Anterior Cruciate Ligament,Patient Reported Outcome Measures,8,0.016058139364021055
+Anterior Cruciate Ligament,Patient Satisfaction,7,0.01824216111496767
+Anterior Cruciate Ligament,Plastic Surgery Procedures,68,0.16032965267623336
+Anterior Cruciate Ligament,Postoperative Complications,35,0.08252261534806128
+Anterior Cruciate Ligament,Postoperative Period,28,0.07030140430295913
+Anterior Cruciate Ligament,Radiography,48,0.08636209018120136
+Anterior Cruciate Ligament,"Range of Motion, Articular",101,0.12825947490141085
+Anterior Cruciate Ligament,Recovery of Function,42,0.08952192318542095
+Anterior Cruciate Ligament,Recurrence,8,0.01673731737097741
+Anterior Cruciate Ligament,Reoperation,60,0.11085025847054182
+Anterior Cruciate Ligament,Return to Sport,22,0.04429555141477927
+Anterior Cruciate Ligament,Rotation,65,0.12948618238560514
+Anterior Cruciate Ligament,Rotator Cuff,1,0.001579654651947536
+Anterior Cruciate Ligament,Rotator Cuff Injuries,1,0.0015505609160807498
+Anterior Cruciate Ligament,Rupture,54,0.1061440568339917
+Anterior Cruciate Ligament,Shoulder Injuries,1,0.0025730757621290003
+Anterior Cruciate Ligament,Shoulder Joint,1,0.0014449886386589319
+Anterior Cruciate Ligament,Suture Techniques,7,0.0162660550921968
+Anterior Cruciate Ligament,Tendon Injuries,5,0.010566669121656411
+Anterior Cruciate Ligament,Tendons,109,0.18650881084996213
+Anterior Cruciate Ligament,Tibia,193,0.29446128669005434
+Anterior Cruciate Ligament,Tibial Meniscus Injuries,57,0.11732046434409389
+Anterior Cruciate Ligament,"Tomography, X-Ray Computed",19,0.04964254732517438
+Anterior Cruciate Ligament,"Transplantation, Autologous",67,0.1179667051863017
+Anterior Cruciate Ligament,"Transplantation, Homologous",33,0.079327839870311
+Anterior Cruciate Ligament,Wound Healing,40,0.0812912425472538
+Anterior Cruciate Ligament Injuries,Anterior Cruciate Ligament Reconstruction,677,0.6445251838800053
+Anterior Cruciate Ligament Injuries,Arthroplasty,13,0.02757233972895037
+Anterior Cruciate Ligament Injuries,Arthroscopy,62,0.047782444238381974
+Anterior Cruciate Ligament Injuries,Baseball,1,0.0016712689933227414
+Anterior Cruciate Ligament Injuries,Biomechanical Phenomena,249,0.2220251561114928
+Anterior Cruciate Ligament Injuries,Cadaver,85,0.10170418624383362
+Anterior Cruciate Ligament Injuries,"Cartilage, Articular",64,0.07729265669916859
+Anterior Cruciate Ligament Injuries,Cross-Sectional Studies,89,0.12621257017741672
+Anterior Cruciate Ligament Injuries,Femur,104,0.1535668142533057
+Anterior Cruciate Ligament Injuries,Hip Joint,15,0.020672455764868074
+Anterior Cruciate Ligament Injuries,Incidence,77,0.13219005867364855
+Anterior Cruciate Ligament Injuries,Joint Instability,186,0.17623880490469176
+Anterior Cruciate Ligament Injuries,Knee Injuries,347,0.3625397766764877
+Anterior Cruciate Ligament Injuries,Knee Joint,517,0.4116732671624961
+Anterior Cruciate Ligament Injuries,"Ligaments, Articular",16,0.030710229313658584
+Anterior Cruciate Ligament Injuries,Magnetic Resonance Imaging,161,0.16173024334124111
+Anterior Cruciate Ligament Injuries,"Menisci, Tibial",104,0.14662437727177538
+Anterior Cruciate Ligament Injuries,Muscle Strength,55,0.11758419637777835
+Anterior Cruciate Ligament Injuries,"Muscle, Skeletal",22,0.040198492551572165
+Anterior Cruciate Ligament Injuries,Orthopedic Procedures,42,0.06093872210227981
+Anterior Cruciate Ligament Injuries,"Osteoarthritis, Knee",83,0.1373750503141947
+Anterior Cruciate Ligament Injuries,Osteotomy,16,0.03358351789560508
+Anterior Cruciate Ligament Injuries,Pain,17,0.034214859650356415
+Anterior Cruciate Ligament Injuries,Pain Measurement,12,0.02387049580131443
+Anterior Cruciate Ligament Injuries,Patellofemoral Joint,5,0.01080566572888404
+Anterior Cruciate Ligament Injuries,Patient Reported Outcome Measures,53,0.08568584075193555
+Anterior Cruciate Ligament Injuries,Patient Satisfaction,7,0.014692789079327223
+Anterior Cruciate Ligament Injuries,Plastic Surgery Procedures,37,0.07026428320300095
+Anterior Cruciate Ligament Injuries,Postoperative Complications,61,0.11584111555089345
+Anterior Cruciate Ligament Injuries,Postoperative Period,28,0.056622880309744286
+Anterior Cruciate Ligament Injuries,Radiography,62,0.08984658074967612
+Anterior Cruciate Ligament Injuries,"Range of Motion, Articular",142,0.14523937963936284
+Anterior Cruciate Ligament Injuries,Recovery of Function,43,0.07382042237619335
+Anterior Cruciate Ligament Injuries,Recurrence,17,0.028646577492289563
+Anterior Cruciate Ligament Injuries,Reoperation,123,0.1830284189743546
+Anterior Cruciate Ligament Injuries,Return to Sport,95,0.15405968087999797
+Anterior Cruciate Ligament Injuries,Rotation,76,0.12194152431252885
+Anterior Cruciate Ligament Injuries,Rotator Cuff,1,0.001272301701150957
+Anterior Cruciate Ligament Injuries,Rotator Cuff Injuries,1,0.0012488687250947587
+Anterior Cruciate Ligament Injuries,Rupture,83,0.13140381435960202
+Anterior Cruciate Ligament Injuries,Shoulder Dislocation,1,0.0019361528759925634
+Anterior Cruciate Ligament Injuries,Shoulder Injuries,1,0.0020724331519619706
+Anterior Cruciate Ligament Injuries,Shoulder Joint,1,0.001163837615293285
+Anterior Cruciate Ligament Injuries,Suture Techniques,7,0.01310117343642306
+Anterior Cruciate Ligament Injuries,Tendon Injuries,5,0.008510715353136087
+Anterior Cruciate Ligament Injuries,Tendons,91,0.12541289830686633
+Anterior Cruciate Ligament Injuries,Tibia,205,0.25191423823485587
+Anterior Cruciate Ligament Injuries,Tibial Meniscus Injuries,114,0.18898691075391882
+Anterior Cruciate Ligament Injuries,"Tomography, X-Ray Computed",8,0.016835204709804062
+Anterior Cruciate Ligament Injuries,"Transplantation, Autologous",105,0.14890247043403096
+Anterior Cruciate Ligament Injuries,"Transplantation, Homologous",31,0.06002073915576947
+Anterior Cruciate Ligament Injuries,Wound Healing,26,0.042558378779261
+Anterior Cruciate Ligament Reconstruction,Arthroplasty,1,0.0023624757164583962
+Anterior Cruciate Ligament Reconstruction,Arthroscopy,63,0.054082194550277796
+Anterior Cruciate Ligament Reconstruction,Baseball,2,0.0037231748821982885
+Anterior Cruciate Ligament Reconstruction,Biomechanical Phenomena,155,0.15394713808582766
+Anterior Cruciate Ligament Reconstruction,Cadaver,57,0.07596820130152313
+Anterior Cruciate Ligament Reconstruction,"Cartilage, Articular",52,0.06995176698357862
+Anterior Cruciate Ligament Reconstruction,Cross-Sectional Studies,60,0.09477655944285006
+Anterior Cruciate Ligament Reconstruction,Femur,114,0.18750202890239093
+Anterior Cruciate Ligament Reconstruction,Hip Joint,2,0.0030702086603900266
+Anterior Cruciate Ligament Reconstruction,Incidence,42,0.08031458970775736
+Anterior Cruciate Ligament Reconstruction,Joint Instability,134,0.1414263971432624
+Anterior Cruciate Ligament Reconstruction,Knee Injuries,185,0.21529552404091337
+Anterior Cruciate Ligament Reconstruction,Knee Joint,404,0.35832785732402134
+Anterior Cruciate Ligament Reconstruction,"Ligaments, Articular",11,0.023517591712941127
+Anterior Cruciate Ligament Reconstruction,Magnetic Resonance Imaging,122,0.1365093124087453
+Anterior Cruciate Ligament Reconstruction,"Menisci, Tibial",83,0.13034309172935665
+Anterior Cruciate Ligament Reconstruction,Muscle Strength,49,0.11668618214427791
+Anterior Cruciate Ligament Reconstruction,"Muscle, Skeletal",12,0.024423360338468855
+Anterior Cruciate Ligament Reconstruction,Orthopedic Procedures,7,0.01131303620138104
+Anterior Cruciate Ligament Reconstruction,"Osteoarthritis, Knee",78,0.1438008520410086
+Anterior Cruciate Ligament Reconstruction,Osteotomy,20,0.04675986884230559
+Anterior Cruciate Ligament Reconstruction,Pain,12,0.02690197545002577
+Anterior Cruciate Ligament Reconstruction,Pain Measurement,9,0.01994159021112565
+Anterior Cruciate Ligament Reconstruction,Patellofemoral Joint,8,0.019257885301743417
+Anterior Cruciate Ligament Reconstruction,Patient Reported Outcome Measures,51,0.09184181407556322
+Anterior Cruciate Ligament Reconstruction,Patient Satisfaction,13,0.030393914747498633
+Anterior Cruciate Ligament Reconstruction,Plastic Surgery Procedures,5,0.01057645156700563
+Anterior Cruciate Ligament Reconstruction,Postoperative Complications,73,0.1544161928782822
+Anterior Cruciate Ligament Reconstruction,Postoperative Period,36,0.08109115969119329
+Anterior Cruciate Ligament Reconstruction,Radiography,44,0.07102310018635766
+Anterior Cruciate Ligament Reconstruction,"Range of Motion, Articular",108,0.12304299133590803
+Anterior Cruciate Ligament Reconstruction,Recovery of Function,40,0.07649008543595938
+Anterior Cruciate Ligament Reconstruction,Recurrence,12,0.022523825387569772
+Anterior Cruciate Ligament Reconstruction,Reoperation,130,0.2154734938037946
+Anterior Cruciate Ligament Reconstruction,Return to Sport,93,0.16799077037562907
+Anterior Cruciate Ligament Reconstruction,Rotation,40,0.07148832197369565
+Anterior Cruciate Ligament Reconstruction,Rotator Cuff,1,0.0014171871060940056
+Anterior Cruciate Ligament Reconstruction,Rupture,47,0.08288287782776575
+Anterior Cruciate Ligament Reconstruction,Suture Techniques,11,0.02293199960490553
+Anterior Cruciate Ligament Reconstruction,Tendon Injuries,3,0.005687932061015001
+Anterior Cruciate Ligament Reconstruction,Tendons,121,0.18574762395359662
+Anterior Cruciate Ligament Reconstruction,Tibia,179,0.24501291033580672
+Anterior Cruciate Ligament Reconstruction,Tibial Meniscus Injuries,89,0.16434404261731708
+Anterior Cruciate Ligament Reconstruction,"Tomography, X-Ray Computed",15,0.0351606389156817
+Anterior Cruciate Ligament Reconstruction,"Transplantation, Autologous",115,0.18165507226546262
+Anterior Cruciate Ligament Reconstruction,"Transplantation, Homologous",43,0.09273532230480837
+Anterior Cruciate Ligament Reconstruction,Wound Healing,37,0.06746065229303243
+Arthroplasty,Arthroscopy,71,0.13578479822764009
+Arthroplasty,Baseball,7,0.029030901771283972
+Arthroplasty,Biomechanical Phenomena,38,0.0840819091235473
+Arthroplasty,Cadaver,27,0.08016776907271239
+Arthroplasty,"Cartilage, Articular",8,0.023975318126954342
+Arthroplasty,Chondrocytes,1,0.004525396512814963
+Arthroplasty,Cross-Sectional Studies,3,0.010557230146166803
+Arthroplasty,Elbow Joint,14,0.06847623832623259
+Arthroplasty,Femoracetabular Impingement,3,0.011239029738980328
+Arthroplasty,Femur,13,0.04763470920395359
+Arthroplasty,Hip Joint,3,0.010259783520851542
+Arthroplasty,Incidence,1,0.00426014322842305
+Arthroplasty,Joint Instability,54,0.12696922980089212
+Arthroplasty,Knee Injuries,17,0.04407489028330355
+Arthroplasty,Knee Joint,27,0.05335093285543721
+Arthroplasty,"Ligaments, Articular",17,0.0809707437474345
+Arthroplasty,Magnetic Resonance Imaging,29,0.07229021098229714
+Arthroplasty,"Menisci, Tibial",5,0.01749278571353299
+Arthroplasty,Muscle Strength,10,0.05305207760646088
+Arthroplasty,"Muscle, Skeletal",6,0.027205359379125438
+Arthroplasty,Orthopedic Procedures,7,0.025203347226782337
+Arthroplasty,"Osteoarthritis, Knee",3,0.012321601452253604
+Arthroplasty,Osteotomy,3,0.01562584777949657
+Arthroplasty,Pain,5,0.024971922372123086
+Arthroplasty,Pain Measurement,8,0.03948992518393949
+Arthroplasty,Patellofemoral Joint,4,0.021451499026147215
+Arthroplasty,Patient Reported Outcome Measures,5,0.020059464151469777
+Arthroplasty,Patient Satisfaction,9,0.04687754333848971
+Arthroplasty,Plastic Surgery Procedures,6,0.028274847868473903
+Arthroplasty,Postoperative Complications,13,0.06126217038169345
+Arthroplasty,Postoperative Period,19,0.09534625892455922
+Arthroplasty,Radiography,20,0.07192104526203802
+Arthroplasty,"Range of Motion, Articular",44,0.1116772851342007
+Arthroplasty,Recovery of Function,11,0.04686157551265355
+Arthroplasty,Recurrence,25,0.10453938970885292
+Arthroplasty,Reoperation,15,0.055388653331856275
+Arthroplasty,Return to Sport,8,0.03219374546342135
+Arthroplasty,Rotation,12,0.04777881824005256
+Arthroplasty,Rotator Cuff,52,0.16417596659188452
+Arthroplasty,Rotator Cuff Injuries,50,0.15495404744328214
+Arthroplasty,Rupture,13,0.0510727640374381
+Arthroplasty,Shoulder,14,0.06583589693379592
+Arthroplasty,Shoulder Dislocation,17,0.08167792524199845
+Arthroplasty,Shoulder Injuries,7,0.03599935348680398
+Arthroplasty,Shoulder Joint,47,0.1357395414799771
+Arthroplasty,Suture Techniques,21,0.09753210130597834
+Arthroplasty,Tendon Injuries,12,0.050686632371461406
+Arthroplasty,Tendons,36,0.1231174022502185
+Arthroplasty,Tibia,11,0.0335434454125828
+Arthroplasty,Tibial Meniscus Injuries,2,0.00822759680152401
+Arthroplasty,"Tomography, X-Ray Computed",12,0.0626651077947943
+Arthroplasty,"Transplantation, Autologous",12,0.042228920584667214
+Arthroplasty,"Transplantation, Homologous",6,0.028827503026587688
+Arthroplasty,Wound Healing,15,0.060928307896939767
+Arthroscopy,Baseball,14,0.021097788069922373
+Arthroscopy,Biomechanical Phenomena,56,0.045024966453267305
+Arthroscopy,Cadaver,50,0.05394515456704947
+Arthroscopy,"Cartilage, Articular",99,0.10780924127184557
+Arthroscopy,Chondrocytes,32,0.05262026364151109
+Arthroscopy,Cross-Sectional Studies,47,0.06009979573518012
+Arthroscopy,Elbow Joint,20,0.035545797160118804
+Arthroscopy,Femoracetabular Impingement,291,0.3961384136984259
+Arthroscopy,Femur,39,0.05192675416053456
+Arthroscopy,Hip Joint,310,0.3852343812935385
+Arthroscopy,Incidence,16,0.024767979910204282
+Arthroscopy,Joint Instability,256,0.2187213078722351
+Arthroscopy,Knee Injuries,113,0.10645526992874056
+Arthroscopy,Knee Joint,115,0.08257004043753122
+Arthroscopy,"Ligaments, Articular",27,0.046729310690727485
+Arthroscopy,Magnetic Resonance Imaging,245,0.22191874220330943
+Arthroscopy,"Menisci, Tibial",128,0.16272165207428332
+Arthroscopy,Muscle Strength,33,0.0636154699246577
+Arthroscopy,"Muscle, Skeletal",37,0.060960896396842795
+Arthroscopy,Orthopedic Procedures,70,0.09158084075936063
+Arthroscopy,"Osteoarthritis, Knee",29,0.04328030413317581
+Arthroscopy,Osteotomy,23,0.043530792530576054
+Arthroscopy,Pain,68,0.12340628769933217
+Arthroscopy,Pain Measurement,96,0.17219239257361812
+Arthroscopy,Patellofemoral Joint,7,0.013640870883936397
+Arthroscopy,Patient Reported Outcome Measures,173,0.2521981112955937
+Arthroscopy,Patient Satisfaction,86,0.16276731120128438
+Arthroscopy,Plastic Surgery Procedures,37,0.0633573718886098
+Arthroscopy,Postoperative Complications,85,0.14555071920356305
+Arthroscopy,Postoperative Period,95,0.17322878737098624
+Arthroscopy,Radiography,119,0.15549604946529436
+Arthroscopy,"Range of Motion, Articular",260,0.23979047210331908
+Arthroscopy,Recovery of Function,71,0.10990791085153151
+Arthroscopy,Recurrence,148,0.22487856984192522
+Arthroscopy,Reoperation,133,0.17845453609455145
+Arthroscopy,Return to Sport,69,0.10089671188515567
+Arthroscopy,Rotation,42,0.06076448921403687
+Arthroscopy,Rotator Cuff,263,0.3017229812731354
+Arthroscopy,Rotator Cuff Injuries,289,0.3254446724786832
+Arthroscopy,Rupture,92,0.1313349281651729
+Arthroscopy,Shoulder,107,0.1828373432994465
+Arthroscopy,Shoulder Dislocation,129,0.22521218796403783
+Arthroscopy,Shoulder Injuries,89,0.166315632387469
+Arthroscopy,Shoulder Joint,295,0.3095828823462238
+Arthroscopy,Suture Techniques,96,0.16201152980890168
+Arthroscopy,Tendon Injuries,59,0.09055461879664964
+Arthroscopy,Tendons,75,0.09320186644198512
+Arthroscopy,Tibia,37,0.04099804157422295
+Arthroscopy,Tibial Meniscus Injuries,118,0.176388966585367
+Arthroscopy,"Tomography, X-Ray Computed",54,0.10246716211611531
+Arthroscopy,"Transplantation, Autologous",61,0.07800186254991462
+Arthroscopy,"Transplantation, Homologous",24,0.04189994194679774
+Arthroscopy,Wound Healing,82,0.12102862905977671
+Baseball,Biomechanical Phenomena,71,0.12379223482860616
+Baseball,Cadaver,5,0.011698283056689131
+Baseball,"Cartilage, Articular",7,0.016530596255123764
+Baseball,Cross-Sectional Studies,39,0.10814574300500138
+Baseball,Elbow Joint,125,0.481768010482167
+Baseball,Femoracetabular Impingement,2,0.005904099236933968
+Baseball,Femur,2,0.005774657738960309
+Baseball,Hip Joint,5,0.013474201390907386
+Baseball,Incidence,16,0.053710632967384056
+Baseball,Joint Instability,12,0.022233204294660427
+Baseball,Knee Injuries,1,0.002042953142647006
+Baseball,"Ligaments, Articular",3,0.011259433727776123
+Baseball,Magnetic Resonance Imaging,20,0.03928507415467663
+Baseball,Muscle Strength,11,0.04598446823356303
+Baseball,"Muscle, Skeletal",12,0.04287464628562721
+Baseball,Orthopedic Procedures,12,0.03404532748240977
+Baseball,Pain,8,0.03148386533275301
+Baseball,Pain Measurement,3,0.011669000700233413
+Baseball,Patient Reported Outcome Measures,2,0.006322595619401322
+Baseball,Patient Satisfaction,5,0.02052146806574384
+Baseball,Plastic Surgery Procedures,7,0.02599340381714269
+Baseball,Postoperative Complications,3,0.011140030207346866
+Baseball,Postoperative Period,6,0.02372561037512817
+Baseball,Radiography,11,0.031169853947190813
+Baseball,"Range of Motion, Articular",82,0.16399934400393598
+Baseball,Recovery of Function,21,0.07049520576969157
+Baseball,Recurrence,4,0.013180018816796797
+Baseball,Reoperation,9,0.026187144452824784
+Baseball,Return to Sport,49,0.15537948809046806
+Baseball,Rotation,50,0.15687012739538655
+Baseball,Rotator Cuff,10,0.024878393084438837
+Baseball,Rotator Cuff Injuries,7,0.01709413177547744
+Baseball,Rupture,3,0.009287169073588276
+Baseball,Shoulder,37,0.13710475981707262
+Baseball,Shoulder Injuries,50,0.20262020615507725
+Baseball,Shoulder Joint,74,0.1684055216118293
+Baseball,Suture Techniques,4,0.014638762503035295
+Baseball,Tendon Injuries,6,0.019970067331691776
+Baseball,Tendons,5,0.013474201390907386
+Baseball,"Tomography, X-Ray Computed",9,0.03703421484500817
+Baseball,"Transplantation, Autologous",8,0.02218374215487208
+Biomechanical Phenomena,Cadaver,409,0.510542511331114
+Biomechanical Phenomena,"Cartilage, Articular",32,0.04031781039917422
+Biomechanical Phenomena,Chondrocytes,9,0.01712267902523365
+Biomechanical Phenomena,Cross-Sectional Studies,28,0.04142469640149731
+Biomechanical Phenomena,Elbow Joint,70,0.14394032120171635
+Biomechanical Phenomena,Femoracetabular Impingement,16,0.025199975390661048
+Biomechanical Phenomena,Femur,78,0.12015651871240281
+Biomechanical Phenomena,Hip Joint,48,0.06901297485020058
+Biomechanical Phenomena,Incidence,5,0.008955024394639056
+Biomechanical Phenomena,Joint Instability,233,0.230320828823524
+Biomechanical Phenomena,Knee Injuries,135,0.14714606591858567
+Biomechanical Phenomena,Knee Joint,351,0.29158013872047744
+Biomechanical Phenomena,"Ligaments, Articular",72,0.1441731116633892
+Biomechanical Phenomena,Magnetic Resonance Imaging,48,0.05030316372691505
+Biomechanical Phenomena,"Menisci, Tibial",78,0.11472449185727145
+Biomechanical Phenomena,Muscle Strength,21,0.04683755966527913
+Biomechanical Phenomena,"Muscle, Skeletal",35,0.06671812452051454
+Biomechanical Phenomena,Orthopedic Procedures,85,0.12866240846155658
+Biomechanical Phenomena,"Osteoarthritis, Knee",22,0.03798753836404838
+Biomechanical Phenomena,Osteotomy,29,0.063502803793744
+Biomechanical Phenomena,Pain,9,0.018897182167798177
+Biomechanical Phenomena,Pain Measurement,2,0.004150485375764602
+Biomechanical Phenomena,Patellofemoral Joint,29,0.06538350844841354
+Biomechanical Phenomena,Patient Reported Outcome Measures,5,0.008433190209254681
+Biomechanical Phenomena,Patient Satisfaction,1,0.0021897518549566894
+Biomechanical Phenomena,Plastic Surgery Procedures,69,0.13670068336515098
+Biomechanical Phenomena,Postoperative Complications,6,0.011887015944795737
+Biomechanical Phenomena,Postoperative Period,6,0.012658256018155262
+Biomechanical Phenomena,Radiography,20,0.030236293958966057
+Biomechanical Phenomena,"Range of Motion, Articular",271,0.28917052966940576
+Biomechanical Phenomena,Recovery of Function,13,0.023283063426061543
+Biomechanical Phenomena,Recurrence,6,0.01054784575839704
+Biomechanical Phenomena,Reoperation,6,0.009314367431849609
+Biomechanical Phenomena,Return to Sport,11,0.018610017115263798
+Biomechanical Phenomena,Rotation,183,0.306321736813407
+Biomechanical Phenomena,Rotator Cuff,117,0.15529757291155544
+Biomechanical Phenomena,Rotator Cuff Injuries,103,0.13419697099515443
+Biomechanical Phenomena,Rupture,60,0.0990991270265595
+Biomechanical Phenomena,Shoulder,44,0.08698812419085886
+Biomechanical Phenomena,Shoulder Dislocation,17,0.03433817943798802
+Biomechanical Phenomena,Shoulder Injuries,28,0.06053788736767815
+Biomechanical Phenomena,Shoulder Joint,126,0.1529859801797998
+Biomechanical Phenomena,Suture Techniques,112,0.21868494076367676
+Biomechanical Phenomena,Tendon Injuries,52,0.09233962436477713
+Biomechanical Phenomena,Tendons,137,0.1969745323849475
+Biomechanical Phenomena,Tibia,167,0.21409376687342416
+Biomechanical Phenomena,Tibial Meniscus Injuries,48,0.08301504558851162
+Biomechanical Phenomena,"Tomography, X-Ray Computed",13,0.02854042695193727
+Biomechanical Phenomena,"Transplantation, Autologous",21,0.031068522301122985
+Biomechanical Phenomena,"Transplantation, Homologous",27,0.05453710851915744
+Biomechanical Phenomena,Wound Healing,93,0.15881202187690197
+Cadaver,"Cartilage, Articular",17,0.028741732812778545
+Cadaver,Chondrocytes,6,0.015317839798743002
+Cadaver,Cross-Sectional Studies,6,0.011911586799779392
+Cadaver,Elbow Joint,33,0.0910574394897647
+Cadaver,Femoracetabular Impingement,7,0.014794327915458967
+Cadaver,Femur,83,0.17157258447992255
+Cadaver,Hip Joint,28,0.05402124748283505
+Cadaver,Joint Instability,203,0.2692715052896277
+Cadaver,Knee Injuries,54,0.07898156105482738
+Cadaver,Knee Joint,212,0.2363217800726065
+Cadaver,"Ligaments, Articular",88,0.23645664004453698
+Cadaver,Magnetic Resonance Imaging,11,0.015469056098486705
+Cadaver,"Menisci, Tibial",59,0.11644762042881412
+Cadaver,"Muscle, Skeletal",19,0.048601139601034696
+Cadaver,Orthopedic Procedures,67,0.13608950059194816
+Cadaver,"Osteoarthritis, Knee",5,0.011585253516527795
+Cadaver,Osteotomy,27,0.07933699256896232
+Cadaver,Patellofemoral Joint,30,0.09076293773233891
+Cadaver,Plastic Surgery Procedures,56,0.14887668449709796
+Cadaver,Postoperative Complications,8,0.021268097785299707
+Cadaver,Postoperative Period,1,0.002830998839781892
+Cadaver,Radiography,23,0.04665986370169194
+Cadaver,"Range of Motion, Articular",179,0.25630367724617764
+Cadaver,Recovery of Function,2,0.004806664735188941
+Cadaver,Recurrence,4,0.009436035757656327
+Cadaver,Reoperation,3,0.006249430416413239
+Cadaver,Rotation,112,0.25157171779868603
+Cadaver,Rotator Cuff,46,0.081932028019388
+Cadaver,Rotator Cuff Injuries,31,0.05419812334943431
+Cadaver,Rupture,33,0.07313909543854871
+Cadaver,Shoulder,22,0.058364267156372496
+Cadaver,Shoulder Dislocation,16,0.04336760049974281
+Cadaver,Shoulder Injuries,7,0.02030880343883106
+Cadaver,Shoulder Joint,84,0.13686028526227473
+Cadaver,Suture Techniques,76,0.19912762482238705
+Cadaver,Tendon Injuries,31,0.07386922119715911
+Cadaver,Tendons,75,0.14469977004330817
+Cadaver,Tibia,124,0.21331741096300516
+Cadaver,Tibial Meniscus Injuries,28,0.06498164051426608
+Cadaver,"Tomography, X-Ray Computed",14,0.04124413650932653
+Cadaver,"Transplantation, Autologous",12,0.023823173599558784
+Cadaver,"Transplantation, Homologous",18,0.04878855056221066
+Cadaver,Wound Healing,8,0.01833190001619491
+"Cartilage, Articular",Chondrocytes,184,0.4741354779681731
+"Cartilage, Articular",Cross-Sectional Studies,21,0.04208002815259786
+"Cartilage, Articular",Elbow Joint,10,0.02785093960907395
+"Cartilage, Articular",Femoracetabular Impingement,25,0.05333048911642422
+"Cartilage, Articular",Femur,56,0.11684124756739721
+"Cartilage, Articular",Hip Joint,32,0.062315332035945165
+"Cartilage, Articular",Incidence,11,0.026683628045096355
+"Cartilage, Articular",Joint Instability,21,0.02811590145943272
+"Cartilage, Articular",Knee Injuries,150,0.2214428029754053
+"Cartilage, Articular",Knee Joint,230,0.2587820100796175
+"Cartilage, Articular","Ligaments, Articular",6,0.016272656235042347
+"Cartilage, Articular",Magnetic Resonance Imaging,154,0.2185899585202173
+"Cartilage, Articular","Menisci, Tibial",54,0.10757484376780471
+"Cartilage, Articular",Muscle Strength,2,0.006041717080076157
+"Cartilage, Articular","Muscle, Skeletal",4,0.010327404809650345
+"Cartilage, Articular",Orthopedic Procedures,54,0.11070874689008572
+"Cartilage, Articular","Osteoarthritis, Knee",72,0.16838615935125398
+"Cartilage, Articular",Osteotomy,13,0.03855615161026997
+"Cartilage, Articular",Pain,22,0.0625651723353356
+"Cartilage, Articular",Pain Measurement,37,0.10399825217554473
+"Cartilage, Articular",Patellofemoral Joint,20,0.061073898472416774
+"Cartilage, Articular",Patient Reported Outcome Measures,30,0.06853281491450068
+"Cartilage, Articular",Patient Satisfaction,22,0.06524887195584149
+"Cartilage, Articular",Plastic Surgery Procedures,12,0.03220017745030018
+"Cartilage, Articular",Postoperative Complications,20,0.05366696241716697
+"Cartilage, Articular",Postoperative Period,11,0.03143190723655492
+"Cartilage, Articular",Radiography,36,0.07371510494271397
+"Cartilage, Articular","Range of Motion, Articular",21,0.030350053324436736
+"Cartilage, Articular",Recovery of Function,14,0.03396098114830445
+"Cartilage, Articular",Recurrence,3,0.007143140606442105
+"Cartilage, Articular",Reoperation,47,0.0988224001449646
+"Cartilage, Articular",Return to Sport,13,0.029788790066934193
+"Cartilage, Articular",Rotation,9,0.0204044390378143
+"Cartilage, Articular",Rotator Cuff,1,0.0017977704213695317
+"Cartilage, Articular",Rotator Cuff Injuries,2,0.0035293189533862723
+"Cartilage, Articular",Rupture,9,0.02013337171989396
+"Cartilage, Articular",Shoulder,4,0.010710819603593416
+"Cartilage, Articular",Shoulder Dislocation,5,0.013678981834891041
+"Cartilage, Articular",Shoulder Injuries,6,0.01757016759857717
+"Cartilage, Articular",Shoulder Joint,19,0.03124568954440322
+"Cartilage, Articular",Suture Techniques,3,0.007933732137789681
+"Cartilage, Articular",Tendon Injuries,2,0.004810278037897003
+"Cartilage, Articular",Tendons,7,0.013631478882863006
+"Cartilage, Articular",Tibia,31,0.05382755708877626
+"Cartilage, Articular",Tibial Meniscus Injuries,36,0.08432832969000344
+"Cartilage, Articular","Tomography, X-Ray Computed",5,0.014867657292688284
+"Cartilage, Articular","Transplantation, Autologous",164,0.32862498176314525
+"Cartilage, Articular","Transplantation, Homologous",46,0.1258466328809976
+"Cartilage, Articular",Wound Healing,25,0.057822366105326976
+Chondrocytes,Cross-Sectional Studies,1,0.003025791324268389
+Chondrocytes,Femoracetabular Impingement,2,0.006442401691839331
+Chondrocytes,Femur,19,0.05986100526023847
+Chondrocytes,Hip Joint,4,0.01176216243709949
+Chondrocytes,Incidence,2,0.00732595817779922
+Chondrocytes,Joint Instability,4,0.00808676747091809
+Chondrocytes,Knee Injuries,74,0.16496213813871421
+Chondrocytes,Knee Joint,112,0.19028585891213606
+Chondrocytes,Magnetic Resonance Imaging,59,0.12645725337980304
+Chondrocytes,"Menisci, Tibial",4,0.012032592303051122
+Chondrocytes,Orthopedic Procedures,41,0.12692707684056873
+Chondrocytes,"Osteoarthritis, Knee",24,0.08475540101137286
+Chondrocytes,Osteotomy,4,0.017913999786281505
+Chondrocytes,Pain,9,0.03864868484401339
+Chondrocytes,Pain Measurement,21,0.08913040039721337
+Chondrocytes,Patellofemoral Joint,13,0.05994476276308077
+Chondrocytes,Patient Reported Outcome Measures,8,0.02759621685247942
+Chondrocytes,Patient Satisfaction,15,0.06717749919855565
+Chondrocytes,Plastic Surgery Procedures,3,0.012155715304714711
+Chondrocytes,Postoperative Complications,3,0.012155715304714711
+Chondrocytes,Postoperative Period,4,0.017259185105886116
+Chondrocytes,Radiography,8,0.024735814804439378
+Chondrocytes,"Range of Motion, Articular",5,0.010911699928900146
+Chondrocytes,Recovery of Function,10,0.0366297908889961
+Chondrocytes,Recurrence,1,0.0035954246412658805
+Chondrocytes,Reoperation,13,0.041274625202308214
+Chondrocytes,Return to Sport,3,0.010380374271141642
+Chondrocytes,Shoulder Dislocation,1,0.004131102919539953
+Chondrocytes,Shoulder Joint,2,0.0049664807257988166
+Chondrocytes,Tendons,1,0.0029405406092748725
+Chondrocytes,Tibia,2,0.005243909867382044
+Chondrocytes,Tibial Meniscus Injuries,1,0.0035371480980741087
+Chondrocytes,"Tomography, X-Ray Computed",1,0.004490087287920818
+Chondrocytes,"Transplantation, Autologous",154,0.4659718639373319
+Chondrocytes,"Transplantation, Homologous",25,0.10327757298849882
+Chondrocytes,Wound Healing,8,0.027940108211637463
+Cross-Sectional Studies,Elbow Joint,18,0.05886629461509557
+Cross-Sectional Studies,Femoracetabular Impingement,32,0.08015670925889914
+Cross-Sectional Studies,Femur,33,0.08084933299575417
+Cross-Sectional Studies,Hip Joint,36,0.08231932086840425
+Cross-Sectional Studies,Incidence,18,0.051271856270629655
+Cross-Sectional Studies,Joint Instability,55,0.08646687238343141
+Cross-Sectional Studies,Knee Injuries,53,0.0918756709236474
+Cross-Sectional Studies,Knee Joint,90,0.1189058161853701
+Cross-Sectional Studies,"Ligaments, Articular",6,0.01910789265895446
+Cross-Sectional Studies,Magnetic Resonance Imaging,107,0.17833952578548837
+Cross-Sectional Studies,"Menisci, Tibial",16,0.03742754057420354
+Cross-Sectional Studies,Muscle Strength,21,0.07449103807215336
+Cross-Sectional Studies,"Muscle, Skeletal",15,0.04547542969431243
+Cross-Sectional Studies,Orthopedic Procedures,9,0.021666313737475813
+Cross-Sectional Studies,"Osteoarthritis, Knee",16,0.04393880291048718
+Cross-Sectional Studies,Osteotomy,10,0.03482608615005756
+Cross-Sectional Studies,Pain,18,0.06010862762183503
+Cross-Sectional Studies,Pain Measurement,1,0.0033004918099222473
+Cross-Sectional Studies,Patellofemoral Joint,22,0.0788864969160927
+Cross-Sectional Studies,Patient Reported Outcome Measures,15,0.04023675213461131
+Cross-Sectional Studies,Patient Satisfaction,1,0.0034826086150057563
+Cross-Sectional Studies,Plastic Surgery Procedures,4,0.01260350544358072
+Cross-Sectional Studies,Postoperative Complications,6,0.01890525816537108
+Cross-Sectional Studies,Postoperative Period,3,0.010065923990425822
+Cross-Sectional Studies,Radiography,22,0.05289699622716696
+Cross-Sectional Studies,"Range of Motion, Articular",50,0.08485247433316719
+Cross-Sectional Studies,Recovery of Function,5,0.014242182297397127
+Cross-Sectional Studies,Recurrence,8,0.02236723363565595
+Cross-Sectional Studies,Reoperation,8,0.019751581250671026
+Cross-Sectional Studies,Return to Sport,17,0.04574174999174925
+Cross-Sectional Studies,Rotation,24,0.06389218416780025
+Cross-Sectional Studies,Rotator Cuff,18,0.03799802978286741
+Cross-Sectional Studies,Rotator Cuff Injuries,17,0.03522606864821505
+Cross-Sectional Studies,Rupture,15,0.03940212137976154
+Cross-Sectional Studies,Shoulder,25,0.07860624762130128
+Cross-Sectional Studies,Shoulder Dislocation,15,0.04818694246524267
+Cross-Sectional Studies,Shoulder Injuries,15,0.05157868383996169
+Cross-Sectional Studies,Shoulder Joint,55,0.10620709861060575
+Cross-Sectional Studies,Tendon Injuries,14,0.03953871608677536
+Cross-Sectional Studies,Tendons,17,0.03887301263230201
+Cross-Sectional Studies,Tibia,55,0.11213985982007289
+Cross-Sectional Studies,Tibial Meniscus Injuries,20,0.055011734222918066
+Cross-Sectional Studies,"Tomography, X-Ray Computed",22,0.07681562372828603
+Cross-Sectional Studies,"Transplantation, Autologous",6,0.01411764705882353
+Cross-Sectional Studies,"Transplantation, Homologous",1,0.0032124628310161774
+Cross-Sectional Studies,Wound Healing,2,0.005431755203913601
+Elbow Joint,Femur,4,0.01362089413207989
+Elbow Joint,Incidence,1,0.003959037912324479
+Elbow Joint,Joint Instability,23,0.050257169045708525
+Elbow Joint,Knee Joint,8,0.014690402681392436
+Elbow Joint,"Ligaments, Articular",2,0.008852677897456388
+Elbow Joint,Magnetic Resonance Imaging,25,0.057914453572457454
+Elbow Joint,Muscle Strength,2,0.009860475355393462
+Elbow Joint,"Muscle, Skeletal",9,0.03792374226355737
+Elbow Joint,Orthopedic Procedures,17,0.056881961515953136
+Elbow Joint,Pain,6,0.02784829958445936
+Elbow Joint,Pain Measurement,6,0.027524094128159014
+Elbow Joint,Patient Reported Outcome Measures,1,0.003728333758674101
+Elbow Joint,Patient Satisfaction,3,0.014521418753833247
+Elbow Joint,Plastic Surgery Procedures,12,0.05255278457758882
+Elbow Joint,Postoperative Complications,6,0.02627639228879441
+Elbow Joint,Postoperative Period,4,0.01865415185609371
+Elbow Joint,Radiography,14,0.04678638504233322
+Elbow Joint,"Range of Motion, Articular",60,0.14152360466595487
+Elbow Joint,Recovery of Function,10,0.03959037912324479
+Elbow Joint,Recurrence,1,0.0038860234034132587
+Elbow Joint,Reoperation,5,0.017157934737215254
+Elbow Joint,Return to Sport,22,0.08227533512074424
+Elbow Joint,Rotation,21,0.07770320143785021
+Elbow Joint,Rotator Cuff Injuries,1,0.0028800390766352897
+Elbow Joint,Rupture,7,0.025556978646897693
+Elbow Joint,Shoulder,10,0.04370188612670306
+Elbow Joint,Shoulder Injuries,12,0.05735131331032769
+Elbow Joint,Shoulder Joint,36,0.09662210188131748
+Elbow Joint,Suture Techniques,10,0.04316122342049055
+Elbow Joint,Tendon Injuries,16,0.06280549375830877
+Elbow Joint,Tendons,18,0.05720775535473554
+Elbow Joint,"Tomography, X-Ray Computed",6,0.02911798080921871
+Elbow Joint,"Transplantation, Autologous",16,0.052325595213418286
+Elbow Joint,"Transplantation, Homologous",3,0.013394992994420495
+Elbow Joint,Wound Healing,1,0.003774794538806362
+Femoracetabular Impingement,Femur,14,0.03651483716701107
+Femoracetabular Impingement,Hip Joint,285,0.6937819061732103
+Femoracetabular Impingement,Incidence,3,0.00909717652294684
+Femoracetabular Impingement,Joint Instability,5,0.008368274087557229
+Femoracetabular Impingement,Knee Joint,1,0.0014064989751021515
+Femoracetabular Impingement,Magnetic Resonance Imaging,20,0.03548727537994666
+Femoracetabular Impingement,Muscle Strength,1,0.003776274560246805
+Femoracetabular Impingement,"Muscle, Skeletal",7,0.0225924028528766
+Femoracetabular Impingement,Orthopedic Procedures,5,0.012814195740641491
+Femoracetabular Impingement,Osteotomy,9,0.03336767989920291
+Femoracetabular Impingement,Pain,29,0.10309583878471303
+Femoracetabular Impingement,Pain Measurement,13,0.04567734398020992
+Femoracetabular Impingement,Patient Reported Outcome Measures,115,0.3284039182732248
+Femoracetabular Impingement,Patient Satisfaction,30,0.1112255996640097
+Femoracetabular Impingement,Postoperative Complications,6,0.020126184217065104
+Femoracetabular Impingement,Postoperative Period,27,0.09644394955982756
+Femoracetabular Impingement,Radiography,40,0.10238755043075541
+Femoracetabular Impingement,"Range of Motion, Articular",42,0.07587917987696288
+Femoracetabular Impingement,Recovery of Function,3,0.00909717652294684
+Femoracetabular Impingement,Recurrence,1,0.0029764673182427186
+Femoracetabular Impingement,Reoperation,40,0.10513581971535364
+Femoracetabular Impingement,Return to Sport,34,0.09739162286936287
+Femoracetabular Impingement,Rotation,22,0.06235022213916493
+Femoracetabular Impingement,Rupture,4,0.011185803039492457
+Femoracetabular Impingement,Suture Techniques,1,0.0033058980245364317
+Femoracetabular Impingement,Tendons,5,0.01217161238900369
+Femoracetabular Impingement,"Tomography, X-Ray Computed",20,0.07434225106633288
+Femoracetabular Impingement,"Transplantation, Autologous",1,0.0025048971643405983
+Femoracetabular Impingement,Wound Healing,1,0.0028912724941310367
+Femur,Hip Joint,18,0.04285714285714286
+Femur,Incidence,8,0.02372727995821142
+Femur,Joint Instability,65,0.10640250411934594
+Femur,Knee Injuries,45,0.08122479038345394
+Femur,Knee Joint,214,0.2943918574554784
+Femur,"Ligaments, Articular",40,0.13263952726932277
+Femur,Magnetic Resonance Imaging,86,0.14924978444460063
+Femur,"Menisci, Tibial",7,0.017049858486761837
+Femur,Muscle Strength,4,0.01477393399985769
+Femur,"Muscle, Skeletal",7,0.02209708691207961
+Femur,Orthopedic Procedures,32,0.08021284643926815
+Femur,"Osteoarthritis, Knee",16,0.04575090108716775
+Femur,Osteotomy,26,0.09428214390526463
+Femur,Pain,7,0.024339619175561773
+Femur,Pain Measurement,4,0.013746434980705375
+Femur,Patellofemoral Joint,45,0.16801340576442322
+Femur,Patient Reported Outcome Measures,12,0.03351693801453322
+Femur,Patient Satisfaction,10,0.0362623630404864
+Femur,Plastic Surgery Procedures,30,0.098424688323134
+Femur,Postoperative Complications,13,0.042650698273358066
+Femur,Postoperative Period,26,0.09083582635112487
+Femur,Radiography,56,0.14019992744655632
+Femur,"Range of Motion, Articular",48,0.08481783359919316
+Femur,Recovery of Function,8,0.02372727995821142
+Femur,Recurrence,16,0.04657937976795557
+Femur,Reoperation,23,0.05912772238292848
+Femur,Return to Sport,3,0.008404977220207888
+Femur,Rotation,36,0.09979078187652851
+Femur,Rupture,10,0.027351413609552986
+Femur,Suture Techniques,2,0.006466839003037038
+Femur,Tendon Injuries,1,0.0029406677485450654
+Femur,Tendons,36,0.08571428571428572
+Femur,Tibia,187,0.39699986349264954
+Femur,Tibial Meniscus Injuries,7,0.020048173494115636
+Femur,"Tomography, X-Ray Computed",48,0.1745096909346129
+Femur,"Transplantation, Autologous",38,0.0930992319345048
+Femur,"Transplantation, Homologous",29,0.09700353048524687
+Femur,Wound Healing,7,0.019795189561622396
+Hip Joint,Incidence,4,0.01107273064716533
+Hip Joint,Joint Instability,19,0.02902878573922669
+Hip Joint,Knee Injuries,8,0.013477298552513839
+Hip Joint,Knee Joint,25,0.03209880065713939
+Hip Joint,"Ligaments, Articular",5,0.015474611514754322
+Hip Joint,Magnetic Resonance Imaging,21,0.03401506715249038
+Hip Joint,"Menisci, Tibial",1,0.0022733144649015784
+Hip Joint,Muscle Strength,9,0.03102526139970115
+Hip Joint,"Muscle, Skeletal",19,0.05597928684393501
+Hip Joint,Orthopedic Procedures,3,0.007018624063435964
+Hip Joint,Osteotomy,10,0.03384487217112064
+Hip Joint,Pain,35,0.11358488948595494
+Hip Joint,Pain Measurement,19,0.060942528414460496
+Hip Joint,Patellofemoral Joint,1,0.0034847224899287777
+Hip Joint,Patient Reported Outcome Measures,114,0.29718351706219454
+Hip Joint,Patient Satisfaction,42,0.14214846311870669
+Hip Joint,Plastic Surgery Procedures,5,0.015310507072487512
+Hip Joint,Postoperative Complications,9,0.02755891273047752
+Hip Joint,Postoperative Period,27,0.08804087784801333
+Hip Joint,Radiography,38,0.08879328738281901
+Hip Joint,"Range of Motion, Articular",60,0.09895413919905868
+Hip Joint,Recovery of Function,9,0.024913643956121993
+Hip Joint,Recurrence,2,0.005434260972928149
+Hip Joint,Reoperation,45,0.10797236261230418
+Hip Joint,Return to Sport,28,0.0732166904515887
+Hip Joint,Rotation,39,0.10089956834182327
+Hip Joint,Rupture,9,0.022975187432024508
+Hip Joint,Shoulder Joint,2,0.0037532635326638377
+Hip Joint,Suture Techniques,3,0.009053574604251853
+Hip Joint,Tendon Injuries,2,0.005489246463950788
+Hip Joint,Tendons,15,0.03333333333333333
+Hip Joint,Tibia,4,0.007925843977036854
+Hip Joint,"Tomography, X-Ray Computed",19,0.06447163581750975
+Hip Joint,"Transplantation, Autologous",5,0.011433239009500589
+Hip Joint,"Transplantation, Homologous",6,0.01873171623163388
+Hip Joint,Wound Healing,2,0.005278717216432639
+Incidence,Joint Instability,14,0.02664468329841851
+Incidence,Knee Injuries,50,0.10492769300865251
+Incidence,Knee Joint,28,0.044783093095468296
+Incidence,"Ligaments, Articular",4,0.015421158465515792
+Incidence,Magnetic Resonance Imaging,15,0.030265688292168767
+Incidence,"Menisci, Tibial",13,0.036813755666258934
+Incidence,Muscle Strength,4,0.01717671813683932
+Incidence,"Muscle, Skeletal",7,0.025690884603768276
+Incidence,Orthopedic Procedures,1,0.0029143250163052295
+Incidence,"Osteoarthritis, Knee",10,0.03324479842709235
+Incidence,Osteotomy,3,0.012647986425176415
+Incidence,Pain,5,0.020212953538918183
+Incidence,Pain Measurement,1,0.003995527512378201
+Incidence,Patellofemoral Joint,1,0.004340856769998823
+Incidence,Patient Satisfaction,1,0.004215995475058805
+Incidence,Plastic Surgery Procedures,6,0.02288643131949849
+Incidence,Postoperative Complications,15,0.057216078298746226
+Incidence,Postoperative Period,3,0.012185661579387953
+Incidence,Radiography,8,0.023285940500517598
+Incidence,"Range of Motion, Articular",8,0.01643538794659922
+Incidence,Recovery of Function,7,0.02413793103448276
+Incidence,Recurrence,16,0.054154897217672394
+Incidence,Reoperation,16,0.04782195554176434
+Incidence,Return to Sport,11,0.035830428809145096
+Incidence,Rotation,5,0.016113948211503738
+Incidence,Rotator Cuff,3,0.007666643950718244
+Incidence,Rotator Cuff Injuries,2,0.0050169609130850425
+Incidence,Rupture,18,0.05723956395066273
+Incidence,Shoulder,6,0.022838299970073007
+Incidence,Shoulder Dislocation,8,0.03111168725880251
+Incidence,Shoulder Injuries,16,0.0666031002903748
+Incidence,Shoulder Joint,5,0.011688433915785437
+Incidence,Suture Techniques,1,0.003759292237008646
+Incidence,Tendon Injuries,11,0.03760821129732468
+Incidence,Tendons,2,0.005536365323582665
+Incidence,Tibia,7,0.017277894803371135
+Incidence,Tibial Meniscus Injuries,25,0.08324550940049319
+Incidence,"Tomography, X-Ray Computed",2,0.00845380726329579
+Incidence,"Transplantation, Autologous",7,0.019939055216355975
+Incidence,"Transplantation, Homologous",4,0.015555843629401255
+Incidence,Wound Healing,1,0.003287802031881353
+Joint Instability,Knee Injuries,109,0.12624876624870016
+Joint Instability,Knee Joint,251,0.22156966506062306
+Joint Instability,"Ligaments, Articular",106,0.22555029457096476
+Joint Instability,Magnetic Resonance Imaging,88,0.09799919151000504
+Joint Instability,"Menisci, Tibial",28,0.043762823018203154
+Joint Instability,Muscle Strength,31,0.07347209377878466
+Joint Instability,"Muscle, Skeletal",18,0.03646145944980925
+Joint Instability,Orthopedic Procedures,102,0.16406603431902353
+Joint Instability,"Osteoarthritis, Knee",17,0.031192713059067945
+Joint Instability,Osteotomy,27,0.06282672548904089
+Joint Instability,Pain,17,0.03793055693801007
+Joint Instability,Pain Measurement,13,0.02866804005135217
+Joint Instability,Patellofemoral Joint,96,0.22999967057362442
+Joint Instability,Patient Reported Outcome Measures,30,0.05376862173009306
+Joint Instability,Patient Satisfaction,23,0.053519062453627426
+Joint Instability,Plastic Surgery Procedures,75,0.1578950867485024
+Joint Instability,Postoperative Complications,51,0.10736865898898162
+Joint Instability,Postoperative Period,28,0.06277206475580302
+Joint Instability,Radiography,84,0.13494711591240857
+Joint Instability,"Range of Motion, Articular",228,0.2585266654337179
+Joint Instability,Recovery of Function,40,0.07612766656691003
+Joint Instability,Recurrence,174,0.32504802102883507
+Joint Instability,Reoperation,62,0.10227737261152708
+Joint Instability,Return to Sport,47,0.0844963021723528
+Joint Instability,Rotation,115,0.2045551058600123
+Joint Instability,Rotator Cuff,20,0.028209446194428986
+Joint Instability,Rotator Cuff Injuries,9,0.012460450836989476
+Joint Instability,Rupture,33,0.05791862941666537
+Joint Instability,Shoulder,71,0.14915966386554622
+Joint Instability,Shoulder Dislocation,187,0.40137998171845934
+Joint Instability,Shoulder Injuries,55,0.12636234507670085
+Joint Instability,Shoulder Joint,320,0.41287332472124816
+Joint Instability,Suture Techniques,26,0.05394608851092797
+Joint Instability,Tendon Injuries,12,0.022643927924945
+Joint Instability,Tendons,60,0.09166984970282113
+Joint Instability,Tibia,143,0.19480914832208612
+Joint Instability,Tibial Meniscus Injuries,17,0.031242821867368268
+Joint Instability,"Tomography, X-Ray Computed",65,0.15164085621971016
+Joint Instability,"Transplantation, Autologous",38,0.059740748192188976
+Joint Instability,"Transplantation, Homologous",24,0.05151400834889318
+Joint Instability,Wound Healing,9,0.01633159846757501
+Knee Injuries,Knee Joint,324,0.3153691322131094
+Knee Injuries,"Ligaments, Articular",27,0.06334887265818565
+Knee Injuries,Magnetic Resonance Imaging,129,0.1584043574288347
+Knee Injuries,"Menisci, Tibial",136,0.23438175376628512
+Knee Injuries,Muscle Strength,18,0.04704037993727502
+Knee Injuries,"Muscle, Skeletal",15,0.03350351671368109
+Knee Injuries,Orthopedic Procedures,78,0.13834093444877205
+Knee Injuries,"Osteoarthritis, Knee",68,0.1375785521377434
+Knee Injuries,Osteotomy,10,0.025657731378104627
+Knee Injuries,Pain,17,0.04182412007115093
+Knee Injuries,Pain Measurement,27,0.06565321642986129
+Knee Injuries,Patellofemoral Joint,7,0.01849232911421288
+Knee Injuries,Patient Reported Outcome Measures,26,0.05138289749638097
+Knee Injuries,Patient Satisfaction,19,0.04874968961839879
+Knee Injuries,Plastic Surgery Procedures,48,0.11142590839539596
+Knee Injuries,Postoperative Complications,30,0.06964119274712248
+Knee Injuries,Postoperative Period,22,0.05438368813089106
+Knee Injuries,Radiography,64,0.11337097675428111
+Knee Injuries,"Range of Motion, Articular",86,0.10752427970753858
+Knee Injuries,Recovery of Function,56,0.11751901616969082
+Knee Injuries,Recurrence,9,0.01853866175343308
+Knee Injuries,Reoperation,59,0.1073192127680401
+Knee Injuries,Return to Sport,19,0.03766439878517
+Knee Injuries,Rotation,43,0.08433707462536819
+Knee Injuries,Rotator Cuff,1,0.0015552569748773731
+Knee Injuries,Rotator Cuff Injuries,1,0.0015266125901213295
+Knee Injuries,Rupture,57,0.1103104827394838
+Knee Injuries,Shoulder Injuries,3,0.007600004256003576
+Knee Injuries,Shoulder Joint,2,0.002845341741148499
+Knee Injuries,Suture Techniques,24,0.0549079775590318
+Knee Injuries,Tendon Injuries,6,0.012484161015130519
+Knee Injuries,Tendons,34,0.057278518848183815
+Knee Injuries,Tibia,85,0.12768204476994457
+Knee Injuries,Tibial Meniscus Injuries,135,0.2735726598579509
+Knee Injuries,"Tomography, X-Ray Computed",3,0.007717234891513532
+Knee Injuries,"Transplantation, Autologous",101,0.1750838257224224
+Knee Injuries,"Transplantation, Homologous",36,0.08520286456846099
+Knee Injuries,Wound Healing,27,0.05402410012418209
+Knee Joint,"Ligaments, Articular",65,0.11623165404055284
+Knee Joint,Magnetic Resonance Imaging,237,0.2218000781044103
+Knee Joint,"Menisci, Tibial",140,0.18388608295646552
+Knee Joint,Muscle Strength,48,0.09560387337644627
+Knee Joint,"Muscle, Skeletal",36,0.06128265495406987
+Knee Joint,Orthopedic Procedures,97,0.13111843935518622
+Knee Joint,"Osteoarthritis, Knee",141,0.21741868742715603
+Knee Joint,Osteotomy,95,0.18577094666990535
+Knee Joint,Pain,38,0.07125205965961848
+Knee Joint,Pain Measurement,29,0.053743528480184335
+Knee Joint,Patellofemoral Joint,49,0.09865647386881271
+Knee Joint,Patient Reported Outcome Measures,55,0.08284072042139731
+Knee Joint,Patient Satisfaction,30,0.05866450947470695
+Knee Joint,Plastic Surgery Procedures,48,0.0849223724220575
+Knee Joint,Postoperative Complications,44,0.0778455080535527
+Knee Joint,Postoperative Period,55,0.1036202415498411
+Knee Joint,Radiography,104,0.14040778512547542
+Knee Joint,"Range of Motion, Articular",195,0.18581408751844036
+Knee Joint,Recovery of Function,37,0.059177658733297396
+Knee Joint,Recurrence,14,0.021978590720800523
+Knee Joint,Reoperation,93,0.12892714039578526
+Knee Joint,Return to Sport,35,0.052878778910573104
+Knee Joint,Rotation,99,0.1479861959672142
+Knee Joint,Rotator Cuff,1,0.001185326769460702
+Knee Joint,Rotator Cuff Injuries,1,0.0011634956787827464
+Knee Joint,Rupture,54,0.07964740383562464
+Knee Joint,Shoulder Joint,3,0.003252831964614557
+Knee Joint,Suture Techniques,10,0.01743653318738519
+Knee Joint,Tendon Injuries,3,0.0047573521561151185
+Knee Joint,Tendons,70,0.08987664183999029
+Knee Joint,Tibia,333,0.3812335136589545
+Knee Joint,Tibial Meniscus Injuries,68,0.10502284336286571
+Knee Joint,"Tomography, X-Ray Computed",31,0.06077683683523322
+Knee Joint,"Transplantation, Autologous",159,0.2100669419274872
+Knee Joint,"Transplantation, Homologous",75,0.1352847656891966
+Knee Joint,Wound Healing,22,0.03354921734782484
+"Ligaments, Articular",Magnetic Resonance Imaging,16,0.036093939417124736
+"Ligaments, Articular","Menisci, Tibial",8,0.025328633900560938
+"Ligaments, Articular","Muscle, Skeletal",6,0.024619956161197977
+"Ligaments, Articular",Orthopedic Procedures,20,0.06516628844986676
+"Ligaments, Articular","Osteoarthritis, Knee",2,0.007433762918125657
+"Ligaments, Articular",Osteotomy,7,0.03299538366272052
+"Ligaments, Articular",Pain,4,0.0180790152556264
+"Ligaments, Articular",Pain Measurement,2,0.00893427112364829
+"Ligaments, Articular",Patellofemoral Joint,71,0.34457900404991765
+"Ligaments, Articular",Patient Reported Outcome Measures,10,0.036306311645730185
+"Ligaments, Articular",Patient Satisfaction,11,0.051849888612846534
+"Ligaments, Articular",Plastic Surgery Procedures,34,0.14499757921287335
+"Ligaments, Articular",Postoperative Complications,11,0.04691098151004726
+"Ligaments, Articular",Postoperative Period,8,0.03633062352309189
+"Ligaments, Articular",Radiography,18,0.05857756411406942
+"Ligaments, Articular","Range of Motion, Articular",45,0.103361188177059
+"Ligaments, Articular",Recovery of Function,9,0.03469760654741053
+"Ligaments, Articular",Recurrence,31,0.11730984300906627
+"Ligaments, Articular",Reoperation,7,0.02339162512057828
+"Ligaments, Articular",Return to Sport,12,0.04370142244375379
+"Ligaments, Articular",Rotation,26,0.09368289732576714
+"Ligaments, Articular",Rotator Cuff,4,0.011428758022062361
+"Ligaments, Articular",Rotator Cuff Injuries,2,0.005609132821058785
+"Ligaments, Articular",Rupture,14,0.04977449399849433
+"Ligaments, Articular",Shoulder,8,0.03404532748240977
+"Ligaments, Articular",Shoulder Dislocation,7,0.030435933327360967
+"Ligaments, Articular",Shoulder Injuries,5,0.02327016558773657
+"Ligaments, Articular",Shoulder Joint,17,0.044431425736557485
+"Ligaments, Articular",Suture Techniques,7,0.029421115462335036
+"Ligaments, Articular",Tendon Injuries,3,0.011467434132680938
+"Ligaments, Articular",Tendons,29,0.08975274678557507
+"Ligaments, Articular",Tibia,33,0.09106714717986651
+"Ligaments, Articular",Tibial Meniscus Injuries,5,0.018614261784110055
+"Ligaments, Articular","Tomography, X-Ray Computed",11,0.051984041200879835
+"Ligaments, Articular","Transplantation, Autologous",11,0.035031136541416506
+"Ligaments, Articular","Transplantation, Homologous",3,0.013043971426011844
+"Ligaments, Articular",Wound Healing,2,0.007351748839848636
+Magnetic Resonance Imaging,"Menisci, Tibial",96,0.15907257088941584
+Magnetic Resonance Imaging,Muscle Strength,29,0.0728677717811849
+Magnetic Resonance Imaging,"Muscle, Skeletal",34,0.07301586410405526
+Magnetic Resonance Imaging,Orthopedic Procedures,43,0.07332696899958532
+Magnetic Resonance Imaging,"Osteoarthritis, Knee",40,0.07781099863834781
+Magnetic Resonance Imaging,Osteotomy,10,0.024669334278602593
+Magnetic Resonance Imaging,Pain,26,0.061502166567977655
+Magnetic Resonance Imaging,Pain Measurement,41,0.0958551113400874
+Magnetic Resonance Imaging,Patellofemoral Joint,40,0.10159977385947501
+Magnetic Resonance Imaging,Patient Reported Outcome Measures,16,0.030402157261605462
+Magnetic Resonance Imaging,Patient Satisfaction,20,0.04933866855720519
+Magnetic Resonance Imaging,Plastic Surgery Procedures,24,0.053566758124389414
+Magnetic Resonance Imaging,Postoperative Complications,26,0.0580306546347552
+Magnetic Resonance Imaging,Postoperative Period,60,0.14260554153163696
+Magnetic Resonance Imaging,Radiography,79,0.13455138778665804
+Magnetic Resonance Imaging,"Range of Motion, Articular",106,0.1274245568309012
+Magnetic Resonance Imaging,Recovery of Function,33,0.06658451424277129
+Magnetic Resonance Imaging,Recurrence,42,0.08318103836323891
+Magnetic Resonance Imaging,Reoperation,16,0.027982378399013852
+Magnetic Resonance Imaging,Return to Sport,11,0.020965696734438367
+Magnetic Resonance Imaging,Rotation,29,0.05468739680842193
+Magnetic Resonance Imaging,Rotator Cuff,128,0.19140412944284188
+Magnetic Resonance Imaging,Rotator Cuff Injuries,148,0.21723496634239256
+Magnetic Resonance Imaging,Rupture,65,0.12094682218378291
+Magnetic Resonance Imaging,Shoulder,20,0.04454508705000229
+Magnetic Resonance Imaging,Shoulder Dislocation,16,0.03640917631430974
+Magnetic Resonance Imaging,Shoulder Injuries,14,0.03410042504617912
+Magnetic Resonance Imaging,Shoulder Joint,67,0.09164703475719747
+Magnetic Resonance Imaging,Suture Techniques,34,0.07478978740390058
+Magnetic Resonance Imaging,Tendon Injuries,43,0.08602322940833385
+Magnetic Resonance Imaging,Tendons,57,0.09232661084247389
+Magnetic Resonance Imaging,Tibia,120,0.17331307400511642
+Magnetic Resonance Imaging,Tibial Meniscus Injuries,69,0.1344395936297467
+Magnetic Resonance Imaging,"Tomography, X-Ray Computed",32,0.07914611807868265
+Magnetic Resonance Imaging,"Transplantation, Autologous",96,0.16000555584492415
+Magnetic Resonance Imaging,"Transplantation, Homologous",39,0.08874736726612999
+Magnetic Resonance Imaging,Wound Healing,52,0.10003829861775099
+"Menisci, Tibial",Muscle Strength,3,0.010579526327593982
+"Menisci, Tibial",Orthopedic Procedures,34,0.08137325199628788
+"Menisci, Tibial","Osteoarthritis, Knee",32,0.08736519558794142
+"Menisci, Tibial",Osteotomy,10,0.03462301686120904
+"Menisci, Tibial",Pain,11,0.036518861505720264
+"Menisci, Tibial",Pain Measurement,13,0.04265620834356688
+"Menisci, Tibial",Patellofemoral Joint,1,0.003564841519135321
+"Menisci, Tibial",Patient Reported Outcome Measures,8,0.021334471202141426
+"Menisci, Tibial",Patient Satisfaction,8,0.027698413488967233
+"Menisci, Tibial",Plastic Surgery Procedures,12,0.03759004496829288
+"Menisci, Tibial",Postoperative Complications,23,0.07204758618922802
+"Menisci, Tibial",Postoperative Period,17,0.056707636982447795
+"Menisci, Tibial",Radiography,32,0.07649244553017799
+"Menisci, Tibial","Range of Motion, Articular",33,0.055676084310768335
+"Menisci, Tibial",Recovery of Function,13,0.036813755666258934
+"Menisci, Tibial",Recurrence,2,0.005559202834113459
+"Menisci, Tibial",Reoperation,42,0.10309115616918277
+"Menisci, Tibial",Return to Sport,8,0.021400015046890868
+"Menisci, Tibial",Rotation,6,0.015879907953262537
+"Menisci, Tibial",Rotator Cuff,1,0.0020986925021221443
+"Menisci, Tibial",Rupture,33,0.08617921277302633
+"Menisci, Tibial",Shoulder Injuries,1,0.003418528728867824
+"Menisci, Tibial",Shoulder Joint,2,0.003839556725726535
+"Menisci, Tibial",Suture Techniques,41,0.12657697595750464
+"Menisci, Tibial",Tendons,3,0.006819943394704734
+"Menisci, Tibial",Tibia,52,0.10540492419337295
+"Menisci, Tibial",Tibial Meniscus Injuries,223,0.6098042414510146
+"Menisci, Tibial","Tomography, X-Ray Computed",1,0.003471259790837644
+"Menisci, Tibial","Transplantation, Autologous",3,0.007017663857663165
+"Menisci, Tibial","Transplantation, Homologous",60,0.19162386657812241
+"Menisci, Tibial",Wound Healing,26,0.07020107759481169
+Muscle Strength,"Muscle, Skeletal",41,0.18738855868257723
+Muscle Strength,Orthopedic Procedures,9,0.03266319693515002
+Muscle Strength,"Osteoarthritis, Knee",6,0.024840089146271893
+Muscle Strength,Osteotomy,1,0.005250230030742443
+Muscle Strength,Pain,10,0.05034286981939884
+Muscle Strength,Pain Measurement,7,0.03482975031821437
+Muscle Strength,Patellofemoral Joint,1,0.005405721307772889
+Muscle Strength,Patient Reported Outcome Measures,12,0.04852734895019543
+Muscle Strength,Patient Satisfaction,13,0.06825299039965177
+Muscle Strength,Plastic Surgery Procedures,6,0.028500749045153893
+Muscle Strength,Postoperative Complications,7,0.033250873886012874
+Muscle Strength,Postoperative Period,3,0.01517495138385429
+Muscle Strength,Radiography,11,0.039872611141445004
+Muscle Strength,"Range of Motion, Articular",66,0.16885429193782656
+Muscle Strength,Recovery of Function,17,0.07300105208156711
+Muscle Strength,Recurrence,11,0.046364825979804784
+Muscle Strength,Reoperation,4,0.014888314551066916
+Muscle Strength,Return to Sport,19,0.07707102185990948
+Muscle Strength,Rotation,20,0.08026757648518147
+Muscle Strength,Rotator Cuff,29,0.09229118735639157
+Muscle Strength,Rotator Cuff Injuries,31,0.09683907029166754
+Muscle Strength,Rupture,17,0.0673210573797595
+Muscle Strength,Shoulder,14,0.06636189115503131
+Muscle Strength,Shoulder Dislocation,5,0.02421484968964442
+Muscle Strength,Shoulder Injuries,9,0.04665467494841465
+Muscle Strength,Shoulder Joint,22,0.06404529021157374
+Muscle Strength,Suture Techniques,4,0.018725967913240642
+Muscle Strength,Tendon Injuries,16,0.06812212257258336
+Muscle Strength,Tendons,16,0.05515602026613538
+Muscle Strength,Tibia,7,0.02151637085507134
+Muscle Strength,Tibial Meniscus Injuries,1,0.00414666548827665
+Muscle Strength,"Tomography, X-Ray Computed",2,0.010527628179497766
+Muscle Strength,"Transplantation, Autologous",8,0.028377538313201278
+Muscle Strength,"Transplantation, Homologous",4,0.019371879751715535
+Muscle Strength,Wound Healing,8,0.03275471629898509
+"Muscle, Skeletal",Orthopedic Procedures,8,0.024814583349273254
+"Muscle, Skeletal","Osteoarthritis, Knee",1,0.0035383657317018613
+"Muscle, Skeletal",Osteotomy,1,0.004487238491360864
+"Muscle, Skeletal",Pain,6,0.025816064655806784
+"Muscle, Skeletal",Pain Measurement,4,0.017010345435994292
+"Muscle, Skeletal",Patellofemoral Joint,1,0.00462013294346608
+"Muscle, Skeletal",Patient Reported Outcome Measures,9,0.03110632107802487
+"Muscle, Skeletal",Patient Satisfaction,10,0.044872384913608634
+"Muscle, Skeletal",Plastic Surgery Procedures,11,0.044657923919237126
+"Muscle, Skeletal",Postoperative Complications,4,0.016239245061540772
+"Muscle, Skeletal",Postoperative Period,5,0.02161607699581483
+"Muscle, Skeletal",Radiography,7,0.021686069872976672
+"Muscle, Skeletal","Range of Motion, Articular",35,0.07653093749670682
+"Muscle, Skeletal",Recovery of Function,34,0.12478429664687447
+"Muscle, Skeletal",Recurrence,12,0.04322928132781762
+"Muscle, Skeletal",Reoperation,6,0.019086997445973284
+"Muscle, Skeletal",Return to Sport,2,0.006933752452815364
+"Muscle, Skeletal",Rotation,13,0.044591730620811704
+"Muscle, Skeletal",Rotator Cuff,26,0.07071904773200224
+"Muscle, Skeletal",Rotator Cuff Injuries,25,0.06674669200912195
+"Muscle, Skeletal",Rupture,27,0.09138324843121765
+"Muscle, Skeletal",Shoulder,16,0.06482037235521644
+"Muscle, Skeletal",Shoulder Dislocation,2,0.008278327231656524
+"Muscle, Skeletal",Shoulder Injuries,15,0.06645761296953148
+"Muscle, Skeletal",Shoulder Joint,25,0.06220214286390882
+"Muscle, Skeletal",Suture Techniques,3,0.012003457493708998
+"Muscle, Skeletal",Tendon Injuries,41,0.1491945181207679
+"Muscle, Skeletal",Tendons,39,0.11490485194281397
+"Muscle, Skeletal",Tibia,8,0.02101656758545993
+"Muscle, Skeletal","Tomography, X-Ray Computed",3,0.013496545326538023
+"Muscle, Skeletal","Transplantation, Autologous",9,0.027285257816587458
+"Muscle, Skeletal","Transplantation, Homologous",2,0.008278327231656524
+"Muscle, Skeletal",Wound Healing,14,0.04899059470863725
+Orthopedic Procedures,"Osteoarthritis, Knee",20,0.05619396567649798
+Orthopedic Procedures,Osteotomy,6,0.021378999081972733
+Orthopedic Procedures,Pain,14,0.047832578315330276
+Orthopedic Procedures,Pain Measurement,25,0.08442092692428206
+Orthopedic Procedures,Patellofemoral Joint,17,0.06236779066163705
+Orthopedic Procedures,Patient Reported Outcome Measures,3,0.008233497568852305
+Orthopedic Procedures,Patient Satisfaction,21,0.07482649678690456
+Orthopedic Procedures,Plastic Surgery Procedures,62,0.1998731696540033
+Orthopedic Procedures,Postoperative Complications,25,0.08059402002177553
+Orthopedic Procedures,Postoperative Period,9,0.03089629119150463
+Orthopedic Procedures,Radiography,41,0.10086108490800859
+Orthopedic Procedures,"Range of Motion, Articular",70,0.12154133294784343
+Orthopedic Procedures,Recovery of Function,27,0.07868677544024119
+Orthopedic Procedures,Recurrence,24,0.06865386269685199
+Orthopedic Procedures,Reoperation,20,0.050521161494450115
+Orthopedic Procedures,Return to Sport,6,0.016517585103707016
+Orthopedic Procedures,Rotation,22,0.059922596322280364
+Orthopedic Procedures,Rotator Cuff,28,0.0604753030414229
+Orthopedic Procedures,Rotator Cuff Injuries,26,0.055121376199506335
+Orthopedic Procedures,Rupture,41,0.11019037230444513
+Orthopedic Procedures,Shoulder,10,0.03216981065078893
+Orthopedic Procedures,Shoulder Dislocation,16,0.05258834971711983
+Orthopedic Procedures,Shoulder Injuries,14,0.04925365688995532
+Orthopedic Procedures,Shoulder Joint,37,0.07310111944728975
+Orthopedic Procedures,Suture Techniques,34,0.10802418218177515
+Orthopedic Procedures,Tendon Injuries,35,0.10113326297029142
+Orthopedic Procedures,Tendons,48,0.11229798501497543
+Orthopedic Procedures,Tibia,45,0.0938731262517054
+Orthopedic Procedures,Tibial Meniscus Injuries,18,0.05065581344894607
+Orthopedic Procedures,"Tomography, X-Ray Computed",9,0.03215147029753173
+Orthopedic Procedures,"Transplantation, Autologous",58,0.13962735519706634
+Orthopedic Procedures,"Transplantation, Homologous",14,0.04601480600247985
+Orthopedic Procedures,Wound Healing,17,0.04723789789114298
+"Osteoarthritis, Knee",Osteotomy,60,0.24387826034388232
+"Osteoarthritis, Knee",Pain,28,0.10912883192124491
+"Osteoarthritis, Knee",Pain Measurement,22,0.08474586331218778
+"Osteoarthritis, Knee",Patellofemoral Joint,11,0.04603517975391733
+"Osteoarthritis, Knee",Patient Reported Outcome Measures,19,0.059484309910589776
+"Osteoarthritis, Knee",Patient Satisfaction,11,0.04471101439637842
+"Osteoarthritis, Knee",Plastic Surgery Procedures,7,0.025742253929040126
+"Osteoarthritis, Knee",Postoperative Complications,21,0.07722676178712037
+"Osteoarthritis, Knee",Postoperative Period,9,0.035244558072953916
+"Osteoarthritis, Knee",Radiography,38,0.10663728884171507
+"Osteoarthritis, Knee","Range of Motion, Articular",16,0.03169068724263374
+"Osteoarthritis, Knee",Recovery of Function,12,0.039893758112510815
+"Osteoarthritis, Knee",Recurrence,2,0.006526336326675159
+"Osteoarthritis, Knee",Reoperation,15,0.04322353771770421
+"Osteoarthritis, Knee",Return to Sport,9,0.028263343185959747
+"Osteoarthritis, Knee",Rotation,4,0.01242835507562029
+"Osteoarthritis, Knee",Rupture,17,0.05211880324655894
+"Osteoarthritis, Knee",Suture Techniques,1,0.0036243304667886796
+"Osteoarthritis, Knee",Tendons,6,0.016012815380508715
+"Osteoarthritis, Knee",Tibia,61,0.1451591185627405
+"Osteoarthritis, Knee",Tibial Meniscus Injuries,30,0.0963083102633046
+"Osteoarthritis, Knee","Tomography, X-Ray Computed",7,0.02852607951859041
+"Osteoarthritis, Knee","Transplantation, Autologous",25,0.06865437954763622
+"Osteoarthritis, Knee","Transplantation, Homologous",7,0.026245407455507776
+"Osteoarthritis, Knee",Wound Healing,5,0.015848835793621632
+Osteotomy,Pain,5,0.024713138990719346
+Osteotomy,Pain Measurement,10,0.04885086514671243
+Osteotomy,Patellofemoral Joint,20,0.10614598850112184
+Osteotomy,Patient Reported Outcome Measures,13,0.0516141299614509
+Osteotomy,Patient Satisfaction,5,0.02577319587628866
+Osteotomy,Plastic Surgery Procedures,4,0.018654557570761617
+Osteotomy,Postoperative Complications,11,0.05130003331959444
+Osteotomy,Postoperative Period,17,0.0844257472703123
+Osteotomy,Radiography,37,0.13167509928350715
+Osteotomy,"Range of Motion, Articular",17,0.042700899947941594
+Osteotomy,Recovery of Function,4,0.01686398190023522
+Osteotomy,Recurrence,5,0.020691210146992073
+Osteotomy,Reoperation,15,0.05481466215940979
+Osteotomy,Return to Sport,7,0.027877607202673446
+Osteotomy,Rotation,8,0.0315224583936947
+Osteotomy,Rotator Cuff,1,0.003124511833161124
+Osteotomy,Rupture,1,0.003887961408722034
+Osteotomy,Shoulder Joint,4,0.011432585203878262
+Osteotomy,Suture Techniques,1,0.004596256127589121
+Osteotomy,Tendon Injuries,1,0.004180114009984284
+Osteotomy,Tendons,5,0.01692243608556032
+Osteotomy,Tibia,124,0.37420760087022686
+Osteotomy,Tibial Meniscus Injuries,6,0.024427003290220534
+Osteotomy,"Tomography, X-Ray Computed",14,0.07235166273322084
+Osteotomy,"Transplantation, Autologous",11,0.03830869476506332
+Osteotomy,"Transplantation, Homologous",4,0.019019176242160627
+Osteotomy,Wound Healing,4,0.016079175847589076
+Pain,Pain Measurement,26,0.12178820925252425
+Pain,Patellofemoral Joint,5,0.02544504550121456
+Pain,Patient Reported Outcome Measures,19,0.0723333363054788
+Pain,Patient Satisfaction,13,0.0642541613758703
+Pain,Plastic Surgery Procedures,4,0.01788729175339638
+Pain,Postoperative Complications,6,0.026830937630094566
+Pain,Postoperative Period,13,0.06190546378474746
+Pain,Radiography,13,0.044361366952377426
+Pain,"Range of Motion, Articular",41,0.09874874862197533
+Pain,Recovery of Function,16,0.06468145132453819
+Pain,Recurrence,3,0.011904105832352007
+Pain,Reoperation,7,0.02452805774971205
+Pain,Return to Sport,10,0.03818713634757127
+Pain,Rotation,10,0.03778241643720842
+Pain,Rotator Cuff,11,0.032956000156079614
+Pain,Rotator Cuff Injuries,15,0.044112305061599084
+Pain,Rupture,6,0.022368292503305184
+Pain,Shoulder,11,0.04908660309624832
+Pain,Shoulder Dislocation,4,0.018236913583306306
+Pain,Shoulder Injuries,11,0.05368153419722551
+Pain,Shoulder Joint,19,0.05207121287882003
+Pain,Tendon Injuries,5,0.020040925274004192
+Pain,Tendons,7,0.022716977897190987
+Pain,Tibia,6,0.01736208216413973
+Pain,Tibial Meniscus Injuries,9,0.035133473376890365
+Pain,"Tomography, X-Ray Computed",2,0.00991083197951808
+Pain,"Transplantation, Autologous",10,0.033393682012130575
+Pain,"Transplantation, Homologous",2,0.009118456791653153
+Pain,Wound Healing,1,0.0038544590035035583
+Pain Measurement,Patellofemoral Joint,8,0.040238109352230454
+Pain Measurement,Patient Reported Outcome Measures,19,0.07149124315607407
+Pain Measurement,Patient Satisfaction,38,0.18563328755750721
+Pain Measurement,Plastic Surgery Procedures,10,0.04419762689865167
+Pain Measurement,Postoperative Complications,3,0.0132592880695955
+Pain Measurement,Postoperative Period,17,0.08001085341936154
+Pain Measurement,Radiography,26,0.08768983800593824
+Pain Measurement,"Range of Motion, Articular",49,0.11664286442900865
+Pain Measurement,Recovery of Function,20,0.07991055024756402
+Pain Measurement,Recurrence,8,0.03137472035566745
+Pain Measurement,Reoperation,19,0.0658010877647678
+Pain Measurement,Return to Sport,4,0.015097027121927944
+Pain Measurement,Rotation,8,0.029874047663214724
+Pain Measurement,Rotator Cuff,22,0.06514466333088097
+Pain Measurement,Rotator Cuff Injuries,25,0.0726645944182454
+Pain Measurement,Rupture,9,0.033161826621403635
+Pain Measurement,Shoulder,9,0.03969420930187224
+Pain Measurement,Shoulder Dislocation,3,0.013518451760896878
+Pain Measurement,Shoulder Injuries,5,0.02411662834055136
+Pain Measurement,Shoulder Joint,25,0.06771711596634601
+Pain Measurement,Suture Techniques,6,0.026135418674465834
+Pain Measurement,Tendon Injuries,7,0.027730656831589155
+Pain Measurement,Tendons,12,0.03849001794597505
+Pain Measurement,Tibia,5,0.014299962980303756
+Pain Measurement,Tibial Meniscus Injuries,13,0.05015754624221459
+Pain Measurement,"Tomography, X-Ray Computed",2,0.00979545165640389
+Pain Measurement,"Transplantation, Autologous",30,0.09901475429766743
+Pain Measurement,"Transplantation, Homologous",4,0.018024602347862503
+Pain Measurement,Wound Healing,11,0.041905446080895324
+Patellofemoral Joint,Patient Reported Outcome Measures,16,0.06540644750796391
+Patellofemoral Joint,Patient Satisfaction,12,0.06368759310067311
+Patellofemoral Joint,Plastic Surgery Procedures,20,0.09603516298987952
+Patellofemoral Joint,Postoperative Complications,6,0.02881054889696386
+Patellofemoral Joint,Postoperative Period,7,0.03579310315817184
+Patellofemoral Joint,Radiography,14,0.051298573227236764
+Patellofemoral Joint,"Range of Motion, Articular",14,0.036206910005542776
+Patellofemoral Joint,Recovery of Function,5,0.021704283849994118
+Patellofemoral Joint,Recurrence,28,0.11930241599958127
+Patellofemoral Joint,Reoperation,8,0.030100297622867322
+Patellofemoral Joint,Return to Sport,15,0.06150692760785472
+Patellofemoral Joint,Rotation,6,0.02434202273249012
+Patellofemoral Joint,Rupture,3,0.01200932285320572
+Patellofemoral Joint,Suture Techniques,1,0.00473237925565267
+Patellofemoral Joint,Tendons,12,0.041816669879145334
+Patellofemoral Joint,Tibia,51,0.15846611677658895
+Patellofemoral Joint,"Tomography, X-Ray Computed",12,0.0638523736945884
+Patellofemoral Joint,"Transplantation, Autologous",15,0.05378624789733594
+Patellofemoral Joint,"Transplantation, Homologous",3,0.014686837386151166
+Patient Reported Outcome Measures,Patient Satisfaction,35,0.1389611191269832
+Patient Reported Outcome Measures,Plastic Surgery Procedures,10,0.03592129215637454
+Patient Reported Outcome Measures,Postoperative Complications,15,0.05388193823456181
+Patient Reported Outcome Measures,Postoperative Period,23,0.08797936369220175
+Patient Reported Outcome Measures,Radiography,16,0.04385800792677064
+Patient Reported Outcome Measures,"Range of Motion, Articular",23,0.044498249976702584
+Patient Reported Outcome Measures,Recovery of Function,4,0.01298934093634319
+Patient Reported Outcome Measures,Recurrence,10,0.0318744629322752
+Patient Reported Outcome Measures,Reoperation,57,0.16043803233319576
+Patient Reported Outcome Measures,Return to Sport,39,0.11963246468038928
+Patient Reported Outcome Measures,Rotation,1,0.0030349887236720947
+Patient Reported Outcome Measures,Rotator Cuff,16,0.03850606548386052
+Patient Reported Outcome Measures,Rotator Cuff Injuries,24,0.056695303715001255
+Patient Reported Outcome Measures,Rupture,11,0.03294136713523416
+Patient Reported Outcome Measures,Shoulder,6,0.02150744869203722
+Patient Reported Outcome Measures,Shoulder Dislocation,3,0.010987021007226223
+Patient Reported Outcome Measures,Shoulder Injuries,2,0.0078402440423703
+Patient Reported Outcome Measures,Shoulder Joint,13,0.028619022517654163
+Patient Reported Outcome Measures,Suture Techniques,2,0.007080455639148766
+Patient Reported Outcome Measures,Tendon Injuries,8,0.02575758268702279
+Patient Reported Outcome Measures,Tendons,5,0.013034364783429585
+Patient Reported Outcome Measures,Tibia,8,0.018595501490384397
+Patient Reported Outcome Measures,Tibial Meniscus Injuries,7,0.02195047735135813
+Patient Reported Outcome Measures,"Tomography, X-Ray Computed",5,0.019902950986496366
+Patient Reported Outcome Measures,"Transplantation, Autologous",21,0.056331452988455835
+Patient Reported Outcome Measures,"Transplantation, Homologous",16,0.05859744537187319
+Patient Reported Outcome Measures,Wound Healing,1,0.003096212660439886
+Patient Satisfaction,Plastic Surgery Procedures,12,0.05596367271228485
+Patient Satisfaction,Postoperative Complications,14,0.06529095149766566
+Patient Satisfaction,Postoperative Period,17,0.0844257472703123
+Patient Satisfaction,Radiography,20,0.0711757293424363
+Patient Satisfaction,"Range of Motion, Articular",31,0.0778663469638935
+Patient Satisfaction,Recovery of Function,17,0.07167192307599969
+Patient Satisfaction,Recurrence,13,0.05379714638217939
+Patient Satisfaction,Reoperation,41,0.1498267432357201
+Patient Satisfaction,Return to Sport,19,0.07566779097868506
+Patient Satisfaction,Rotation,4,0.01576122919684735
+Patient Satisfaction,Rotator Cuff,13,0.040618653831094614
+Patient Satisfaction,Rotator Cuff Injuries,12,0.03680358304411736
+Patient Satisfaction,Rupture,15,0.05831942113083051
+Patient Satisfaction,Shoulder,12,0.055845978212480794
+Patient Satisfaction,Shoulder Dislocation,3,0.01426438218162047
+Patient Satisfaction,Shoulder Injuries,9,0.04580523401638573
+Patient Satisfaction,Shoulder Joint,21,0.06002107232036087
+Patient Satisfaction,Suture Techniques,4,0.018385024510356483
+Patient Satisfaction,Tendon Injuries,19,0.07942216618970138
+Patient Satisfaction,Tendons,9,0.030460384954008574
+Patient Satisfaction,Tibia,8,0.024142425862595282
+Patient Satisfaction,Tibial Meniscus Injuries,7,0.02849817050525729
+Patient Satisfaction,"Tomography, X-Ray Computed",2,0.010335951819031549
+Patient Satisfaction,"Transplantation, Autologous",17,0.05920434645509786
+Patient Satisfaction,"Transplantation, Homologous",17,0.08083149902918266
+Patient Satisfaction,Wound Healing,6,0.024118763771383615
+Plastic Surgery Procedures,Postoperative Complications,13,0.05485232067510549
+Plastic Surgery Procedures,Postoperative Period,14,0.06290435587146746
+Plastic Surgery Procedures,Radiography,16,0.051516767537585675
+Plastic Surgery Procedures,"Range of Motion, Articular",51,0.11590041067652128
+Plastic Surgery Procedures,Recovery of Function,14,0.05340167307882981
+Plastic Surgery Procedures,Recurrence,14,0.05241681336764836
+Plastic Surgery Procedures,Reoperation,7,0.02314356269972417
+Plastic Surgery Procedures,Return to Sport,4,0.014412659875498
+Plastic Surgery Procedures,Rotation,16,0.05703963894308021
+Plastic Surgery Procedures,Rotator Cuff,23,0.06501846344047267
+Plastic Surgery Procedures,Rotator Cuff Injuries,22,0.06104614284501239
+Plastic Surgery Procedures,Rupture,20,0.0703523539339475
+Plastic Surgery Procedures,Shoulder,8,0.03368428517301384
+Plastic Surgery Procedures,Shoulder Dislocation,3,0.012905643322991683
+Plastic Surgery Procedures,Shoulder Injuries,3,0.013814034729180828
+Plastic Surgery Procedures,Shoulder Joint,18,0.04654613796802491
+Plastic Surgery Procedures,Suture Techniques,15,0.06237666810436109
+Plastic Surgery Procedures,Tendon Injuries,20,0.07563883212805105
+Plastic Surgery Procedures,Tendons,40,0.1224840565799001
+Plastic Surgery Procedures,Tibia,34,0.09283174805337929
+Plastic Surgery Procedures,Tibial Meniscus Injuries,5,0.018416862124326847
+Plastic Surgery Procedures,"Tomography, X-Ray Computed",11,0.051432763252486004
+Plastic Surgery Procedures,"Transplantation, Autologous",22,0.06931927993969396
+Plastic Surgery Procedures,"Transplantation, Homologous",15,0.06452821661495842
+Plastic Surgery Procedures,Wound Healing,13,0.0472796048063743
+Postoperative Complications,Postoperative Period,9,0.040438514488800516
+Postoperative Complications,Radiography,24,0.0772751513063785
+Postoperative Complications,"Range of Motion, Articular",42,0.09544739702772341
+Postoperative Complications,Recovery of Function,21,0.08010250961824471
+Postoperative Complications,Recurrence,20,0.07488116195378337
+Postoperative Complications,Reoperation,59,0.19506717132624657
+Postoperative Complications,Return to Sport,19,0.0684601344086155
+Postoperative Complications,Rotation,9,0.03208479690548262
+Postoperative Complications,Rotator Cuff,17,0.048057125151653717
+Postoperative Complications,Rotator Cuff Injuries,20,0.05549649349546581
+Postoperative Complications,Rupture,20,0.0703523539339475
+Postoperative Complications,Shoulder,4,0.01684214258650692
+Postoperative Complications,Shoulder Dislocation,12,0.051622573291966733
+Postoperative Complications,Shoulder Injuries,5,0.02302339121530138
+Postoperative Complications,Shoulder Joint,29,0.07499100005959569
+Postoperative Complications,Suture Techniques,13,0.05405977902377961
+Postoperative Complications,Tendon Injuries,15,0.05672912409603829
+Postoperative Complications,Tendons,18,0.05511782546095504
+Postoperative Complications,Tibia,25,0.0682586382745436
+Postoperative Complications,Tibial Meniscus Injuries,18,0.06630070364757665
+Postoperative Complications,"Tomography, X-Ray Computed",10,0.04675705750226
+Postoperative Complications,"Transplantation, Autologous",17,0.05356489813521806
+Postoperative Complications,"Transplantation, Homologous",17,0.0731319788302862
+Postoperative Complications,Wound Healing,7,0.02545824874189385
+Postoperative Period,Radiography,21,0.0720027273386318
+Postoperative Period,"Range of Motion, Articular",32,0.07744008250470785
+Postoperative Period,Recovery of Function,10,0.04061887193129318
+Postoperative Period,Recurrence,15,0.05980463831397416
+Postoperative Period,Reoperation,24,0.0844976141129891
+Postoperative Period,Return to Sport,15,0.05755412232575111
+Postoperative Period,Rotation,8,0.030370210500170032
+Postoperative Period,Rotator Cuff,36,0.10837082921441268
+Postoperative Period,Rotator Cuff Injuries,40,0.11819430983148493
+Postoperative Period,Rupture,16,0.05993350134038757
+Postoperative Period,Shoulder,13,0.058288345844674225
+Postoperative Period,Shoulder Dislocation,7,0.03206693662341802
+Postoperative Period,Shoulder Injuries,4,0.01961373530668312
+Postoperative Period,Shoulder Joint,29,0.07985648225090948
+Postoperative Period,Suture Techniques,11,0.04871072896682746
+Postoperative Period,Tendon Injuries,6,0.024163903870516524
+Postoperative Period,Tendons,13,0.0423900522971916
+Postoperative Period,Tibia,26,0.075594811654344
+Postoperative Period,Tibial Meniscus Injuries,9,0.03530117587342427
+Postoperative Period,"Tomography, X-Ray Computed",19,0.09460232356118296
+Postoperative Period,"Transplantation, Autologous",9,0.030197771971277466
+Postoperative Period,"Transplantation, Homologous",14,0.06413387324683605
+Postoperative Period,Wound Healing,8,0.030982859843076728
+Radiography,"Range of Motion, Articular",61,0.10578439391386403
+Radiography,Recovery of Function,28,0.08150079175181159
+Radiography,Recurrence,20,0.05714122455976343
+Radiography,Reoperation,33,0.08325744572463074
+Radiography,Return to Sport,5,0.013747733958736219
+Radiography,Rotation,16,0.04352649895665377
+Radiography,Rotator Cuff,19,0.04098636799840337
+Radiography,Rotator Cuff Injuries,21,0.04446638366822008
+Radiography,Rupture,12,0.03221119611040869
+Radiography,Shoulder,12,0.03855631883211673
+Radiography,Shoulder Dislocation,9,0.029544584137026198
+Radiography,Shoulder Injuries,9,0.03162414310652711
+Radiography,Shoulder Joint,28,0.05525176387156395
+Radiography,Suture Techniques,10,0.03173276256620237
+Radiography,Tendon Injuries,12,0.03463163801919749
+Radiography,Tendons,19,0.044396643691409506
+Radiography,Tibia,67,0.13959484553574483
+Radiography,Tibial Meniscus Injuries,20,0.05621504938621971
+Radiography,"Tomography, X-Ray Computed",9,0.03211194788517672
+Radiography,"Transplantation, Autologous",24,0.057705814066000324
+Radiography,"Transplantation, Homologous",18,0.059089168274052396
+Radiography,Wound Healing,9,0.024977557262972603
+"Range of Motion, Articular",Recovery of Function,57,0.11710213911951943
+"Range of Motion, Articular",Recurrence,49,0.09881020582949274
+"Range of Motion, Articular",Reoperation,39,0.06944802929732971
+"Range of Motion, Articular",Return to Sport,24,0.04657560800554864
+"Range of Motion, Articular",Rotation,179,0.34369479954174753
+"Range of Motion, Articular",Rotator Cuff,137,0.20858956462057923
+"Range of Motion, Articular",Rotator Cuff Injuries,144,0.2152093741798358
+"Range of Motion, Articular",Rupture,61,0.11556906967637835
+"Range of Motion, Articular",Shoulder,64,0.14513777708559603
+"Range of Motion, Articular",Shoulder Dislocation,45,0.10426392311750808
+"Range of Motion, Articular",Shoulder Injuries,55,0.13640337717118056
+"Range of Motion, Articular",Shoulder Joint,208,0.28969275040833514
+"Range of Motion, Articular",Suture Techniques,39,0.08734914645972455
+"Range of Motion, Articular",Tendon Injuries,42,0.085551426243947
+"Range of Motion, Articular",Tendons,49,0.0808125470125646
+"Range of Motion, Articular",Tibia,86,0.1264675797430133
+"Range of Motion, Articular",Tibial Meniscus Injuries,21,0.04166084476309555
+"Range of Motion, Articular","Tomography, X-Ray Computed",29,0.07303117955022216
+"Range of Motion, Articular","Transplantation, Autologous",47,0.07976132587317715
+"Range of Motion, Articular","Transplantation, Homologous",12,0.027803712831335488
+"Range of Motion, Articular",Wound Healing,34,0.06659974207398622
+Recovery of Function,Recurrence,26,0.08800170797871765
+Recovery of Function,Reoperation,18,0.05379969998448488
+Recovery of Function,Return to Sport,17,0.05537429906867879
+Recovery of Function,Rotation,6,0.019336737853804485
+Recovery of Function,Rotator Cuff,25,0.0638886995893187
+Recovery of Function,Rotator Cuff Injuries,21,0.052678089587392944
+Recovery of Function,Rupture,26,0.08267937015095728
+Recovery of Function,Shoulder,6,0.022838299970073007
+Recovery of Function,Shoulder Dislocation,6,0.023333765444101883
+Recovery of Function,Shoulder Injuries,15,0.06244040652222638
+Recovery of Function,Shoulder Joint,32,0.07480597706102679
+Recovery of Function,Suture Techniques,10,0.037592922370086455
+Recovery of Function,Tendon Injuries,32,0.10940570559221727
+Recovery of Function,Tendons,17,0.047059105250452656
+Recovery of Function,Tibia,8,0.01974616548956701
+Recovery of Function,Tibial Meniscus Injuries,8,0.02663856300815782
+Recovery of Function,"Tomography, X-Ray Computed",3,0.012680710894943686
+Recovery of Function,"Transplantation, Autologous",21,0.05981716564906793
+Recovery of Function,"Transplantation, Homologous",8,0.03111168725880251
+Recovery of Function,Wound Healing,10,0.03287802031881353
+Recurrence,Reoperation,38,0.11148249929678929
+Recurrence,Return to Sport,34,0.1087061184529795
+Recurrence,Rotation,14,0.04428694736511771
+Recurrence,Rotator Cuff,35,0.08779460622561894
+Recurrence,Rotator Cuff Injuries,38,0.09356427776803337
+Recurrence,Rupture,23,0.07179056953434705
+Recurrence,Shoulder,38,0.14197499769075553
+Recurrence,Shoulder Dislocation,119,0.45425141633813987
+Recurrence,Shoulder Injuries,22,0.08989031344863596
+Recurrence,Shoulder Joint,130,0.2982946229737919
+Recurrence,Suture Techniques,18,0.066419307635462
+Recurrence,Tendon Injuries,15,0.050338121337840845
+Recurrence,Tendons,7,0.01901991340524852
+Recurrence,Tibia,23,0.05572324157874565
+Recurrence,Tibial Meniscus Injuries,3,0.009805230611780865
+Recurrence,"Tomography, X-Ray Computed",24,0.09957477629859061
+Recurrence,"Transplantation, Autologous",9,0.025163137840112943
+Recurrence,"Transplantation, Homologous",2,0.007634477585514956
+Recurrence,Wound Healing,10,0.03227166782593178
+Reoperation,Return to Sport,39,0.11011063677777101
+Reoperation,Rotation,5,0.013967134333882449
+Reoperation,Rotator Cuff,17,0.03765635744577744
+Reoperation,Rotator Cuff Injuries,16,0.03478852785234674
+Reoperation,Rupture,25,0.06890792412489455
+Reoperation,Shoulder,10,0.03299270084242809
+Reoperation,Shoulder Dislocation,25,0.08427115238803155
+Reoperation,Shoulder Injuries,13,0.04690543433157425
+Reoperation,Shoulder Joint,37,0.07497101525873877
+Reoperation,Suture Techniques,11,0.03584298080395375
+Reoperation,Tendon Injuries,8,0.023707476386960122
+Reoperation,Tendons,26,0.062384031731553526
+Reoperation,Tibia,26,0.05562518649331607
+Reoperation,Tibial Meniscus Injuries,33,0.09524454096172572
+Reoperation,"Tomography, X-Ray Computed",2,0.00732753141125956
+Reoperation,"Transplantation, Autologous",54,0.13332317344202943
+Reoperation,"Transplantation, Homologous",51,0.17191315087158437
+Reoperation,Wound Healing,8,0.022798222776819116
+Return to Sport,Rotator Cuff,1,0.002414022747926338
+Return to Sport,Rotator Cuff Injuries,7,0.016586932613370506
+Return to Sport,Rupture,10,0.030038699754960173
+Return to Sport,Shoulder,8,0.028764698611864783
+Return to Sport,Shoulder Dislocation,13,0.047756693294091934
+Return to Sport,Shoulder Injuries,11,0.04325381978703509
+Return to Sport,Shoulder Joint,31,0.06845502505084408
+Return to Sport,Suture Techniques,5,0.017755520605710874
+Return to Sport,Tendon Injuries,12,0.03875507284791498
+Return to Sport,Tendons,5,0.013074409009212268
+Return to Sport,Tibia,7,0.016321051829089578
+Return to Sport,Tibial Meniscus Injuries,8,0.025163329934372744
+Return to Sport,"Tomography, X-Ray Computed",1,0.003992819381863115
+Return to Sport,"Transplantation, Autologous",14,0.0376696764637935
+Return to Sport,"Transplantation, Homologous",8,0.029388734334825806
+Return to Sport,Wound Healing,2,0.006211449713844972
+Rotation,Rotator Cuff,32,0.07643002034686834
+Rotation,Rotator Cuff Injuries,22,0.051577864836192984
+Rotation,Rupture,12,0.035664407607134706
+Rotation,Shoulder,27,0.09605196275165795
+Rotation,Shoulder Dislocation,23,0.08359713055324577
+Rotation,Shoulder Injuries,24,0.09337178506600796
+Rotation,Shoulder Joint,83,0.1813403171334675
+Rotation,Suture Techniques,11,0.038648151787363694
+Rotation,Tendon Injuries,6,0.01917216687927165
+Rotation,Tendons,20,0.05174336838042219
+Rotation,Tibia,70,0.16148075919789256
+Rotation,Tibial Meniscus Injuries,4,0.012448320317527696
+Rotation,"Tomography, X-Ray Computed",16,0.06320803456788308
+Rotation,"Transplantation, Autologous",4,0.010648697361300042
+Rotation,"Transplantation, Homologous",2,0.007269315700282241
+Rotation,Wound Healing,6,0.01843685614165168
+Rotator Cuff,Rotator Cuff Injuries,429,0.7975355516868069
+Rotator Cuff,Rupture,58,0.13668908703264696
+Rotator Cuff,Shoulder,60,0.16925667716657392
+Rotator Cuff,Shoulder Dislocation,6,0.017292861596651866
+Rotator Cuff,Shoulder Injuries,30,0.0925502838891762
+Rotator Cuff,Shoulder Joint,120,0.2078976619232772
+Rotator Cuff,Suture Techniques,80,0.22288359934599658
+Rotator Cuff,Tendon Injuries,87,0.220440447184739
+Rotator Cuff,Tendons,80,0.16412198797244365
+Rotator Cuff,"Tomography, X-Ray Computed",14,0.043856343513613255
+Rotator Cuff,"Transplantation, Autologous",5,0.010555008273018727
+Rotator Cuff,"Transplantation, Homologous",4,0.01152857439776791
+Rotator Cuff,Wound Healing,123,0.29970418587511083
+Rotator Cuff Injuries,Rupture,71,0.16424451685870584
+Rotator Cuff Injuries,Shoulder,57,0.15783237726853336
+Rotator Cuff Injuries,Shoulder Dislocation,2,0.005658121810760757
+Rotator Cuff Injuries,Shoulder Injuries,35,0.10598666503431246
+Rotator Cuff Injuries,Shoulder Joint,118,0.2006675038622833
+Rotator Cuff Injuries,Suture Techniques,69,0.18869652325043373
+Rotator Cuff Injuries,Tendon Injuries,83,0.20643189777179957
+Rotator Cuff Injuries,Tendons,84,0.16915418613244954
+Rotator Cuff Injuries,"Tomography, X-Ray Computed",13,0.03997370642182362
+Rotator Cuff Injuries,"Transplantation, Autologous",6,0.012432730111134722
+Rotator Cuff Injuries,"Transplantation, Homologous",4,0.011316243621521513
+Rotator Cuff Injuries,Wound Healing,124,0.29657604162470774
+Rupture,Shoulder,12,0.04212263957575663
+Rupture,Shoulder Dislocation,2,0.007172744855754736
+Rupture,Shoulder Injuries,15,0.05758210423599794
+Rupture,Shoulder Joint,30,0.06467394985855057
+Rupture,Suture Techniques,42,0.14560530142375241
+Rupture,Tendon Injuries,101,0.31844407758386395
+Rupture,Tendons,40,0.10211194414233116
+Rupture,Tibia,15,0.0341433282992633
+Rupture,Tibial Meniscus Injuries,36,0.11054653048729257
+Rupture,"Tomography, X-Ray Computed",6,0.02338812500457649
+Rupture,"Transplantation, Autologous",14,0.03677531328777744
+Rupture,"Transplantation, Homologous",4,0.014345489711509472
+Rupture,Wound Healing,42,0.1273434933206043
+Shoulder,Shoulder Dislocation,54,0.2318130375700193
+Shoulder,Shoulder Injuries,46,0.21136974085557234
+Shoulder,Shoulder Joint,104,0.2683676610688113
+Shoulder,Suture Techniques,11,0.045646690278477516
+Shoulder,Tendon Injuries,10,0.03773987987490833
+Shoulder,Tendons,15,0.045834924851410566
+Shoulder,"Tomography, X-Ray Computed",9,0.04199285249161204
+Shoulder,"Transplantation, Autologous",1,0.0031442499048520514
+Shoulder,Wound Healing,7,0.025404708727338902
+Shoulder Dislocation,Shoulder Injuries,21,0.09858828980162397
+Shoulder Dislocation,Shoulder Joint,170,0.44819480490704183
+Shoulder Dislocation,Suture Techniques,3,0.012719174277657952
+Shoulder Dislocation,Tibia,2,0.005567424760277207
+Shoulder Dislocation,"Tomography, X-Ray Computed",29,0.1382457916837983
+Shoulder Dislocation,"Transplantation, Homologous",3,0.013157894736842105
+Shoulder Dislocation,Wound Healing,3,0.011123936208591353
+Shoulder Injuries,Shoulder Joint,124,0.3499294283805488
+Shoulder Injuries,Suture Techniques,9,0.04084332197955252
+Shoulder Injuries,Tendon Injuries,21,0.08667258480030621
+Shoulder Injuries,Tendons,4,0.013366792189788946
+Shoulder Injuries,Tibial Meniscus Injuries,1,0.0040196965332101806
+Shoulder Injuries,"Tomography, X-Ray Computed",5,0.025513192838735727
+Shoulder Injuries,"Transplantation, Autologous",3,0.010315736767992339
+Shoulder Injuries,"Transplantation, Homologous",1,0.004694680466743998
+Shoulder Injuries,Wound Healing,5,0.019844863892076445
+Shoulder Joint,Suture Techniques,33,0.08410161722091504
+Shoulder Joint,Tendon Injuries,39,0.09039385737259495
+Shoulder Joint,Tendons,27,0.050669057690961805
+Shoulder Joint,Tibia,11,0.018406439595593613
+Shoulder Joint,Tibial Meniscus Injuries,1,0.002257382354159459
+Shoulder Joint,"Tomography, X-Ray Computed",52,0.14900814544100022
+Shoulder Joint,"Transplantation, Autologous",8,0.015448305252451744
+Shoulder Joint,"Transplantation, Homologous",9,0.023727960259784568
+Shoulder Joint,Wound Healing,21,0.04680683475539727
+Suture Techniques,Tendon Injuries,43,0.16027380018357584
+Suture Techniques,Tendons,31,0.09355360424393581
+Suture Techniques,Tibia,9,0.024218061664870134
+Suture Techniques,Tibial Meniscus Injuries,32,0.11616488602109469
+Suture Techniques,"Tomography, X-Ray Computed",5,0.023040740713104496
+Suture Techniques,"Transplantation, Autologous",1,0.0031053504702226844
+Suture Techniques,"Transplantation, Homologous",6,0.025438348555315904
+Suture Techniques,Wound Healing,31,0.11111467981090264
+Tendon Injuries,Tendons,51,0.1399757848307451
+Tendon Injuries,Tibia,1,0.002447263745143605
+Tendon Injuries,"Tomography, X-Ray Computed",6,0.025145575977059176
+Tendon Injuries,"Transplantation, Autologous",1,0.0028241940061982398
+Tendon Injuries,"Transplantation, Homologous",5,0.019279313829042348
+Tendon Injuries,Wound Healing,51,0.16625083168568808
+Tendons,Tibia,40,0.07925843977036853
+Tendons,Tibial Meniscus Injuries,2,0.0053461795984308365
+Tendons,"Tomography, X-Ray Computed",12,0.040718927884743
+Tendons,"Transplantation, Autologous",86,0.19665171096341014
+Tendons,"Transplantation, Homologous",19,0.059317101400173954
+Tendons,Wound Healing,62,0.1636402337094118
+Tibia,Tibial Meniscus Injuries,24,0.05720353025001347
+Tibia,"Tomography, X-Ray Computed",42,0.12707567354738353
+Tibia,"Transplantation, Autologous",29,0.05912828972331116
+Tibia,"Transplantation, Homologous",23,0.06402538474318788
+Tibia,Wound Healing,9,0.021180633834773834
+Tibial Meniscus Injuries,"Tomography, X-Ray Computed",1,0.0040817006536385545
+Tibial Meniscus Injuries,"Transplantation, Autologous",3,0.008251760133437711
+Tibial Meniscus Injuries,"Transplantation, Homologous",17,0.06384123846523745
+Tibial Meniscus Injuries,Wound Healing,26,0.08254633809350502
+"Tomography, X-Ray Computed","Transplantation, Autologous",4,0.013966477041506551
+"Tomography, X-Ray Computed","Transplantation, Homologous",2,0.009534192529917124
+"Tomography, X-Ray Computed",Wound Healing,12,0.04836233377347119
+"Transplantation, Autologous","Transplantation, Homologous",49,0.1574106787197927
+"Transplantation, Autologous",Wound Healing,19,0.05160167443717921
+"Transplantation, Homologous",Wound Healing,9,0.03337180862577406
