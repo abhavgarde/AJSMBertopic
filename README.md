@@ -28,3 +28,13 @@ The reported run used CPU inference. Hardware and package changes can shift clus
 - [Parameter sensitivity](results/sensitivity.csv) compares clusterings with the adjusted Rand index (ARI) including noise. [Window sensitivity](results/window_check.csv) pairs full-input and truncated assignments by PMID.
 - [MeSH network](results/mesh.net) is a Pajek file suitable for VOSviewer. [Coverage](results/mesh_coverage.csv) documents indexing. It is a separate descriptor analysis.
 - All six main figure designs from the arthroplasty paper and the four overlapping designs from the Spine Deformity paper are adapted for AJSM. Cross-journal specialization plots from the pooled spine repository require multiple journals and have no single-journal interpretation.
+
+## What the first run shows
+
+The complete-input model grouped 5,240 articles into 56 topics and left 1,424 unclustered (21.4%). Twelve topics increased in share and met the recency threshold, 16 declined, and 28 showed no statistically detectable linear trend. No increasing topic fell below the recency threshold. The largest increases included evidence syntheses (+0.57 percentage points per year) and hip arthroscopy (+0.54). These labels describe clusters that may combine study design, anatomy and reporting style.
+
+**The topic solution is sensitive to modeling choices.** Eight configurations yielded 17–56 topics. The first-window comparison placed 3,418 articles in a single cluster, found 18 clusters overall, and had ARI 0.155 versus the primary model. The primary solution had mean document NPMI 0.214, top-term diversity 0.646 and reduced-space silhouette 0.512. Count and share models agreed on 50 of 56 classifications. These checks support independent clinical review and further theme-level sensitivity testing before manuscript submission.
+
+[Downloadable offline explorer](results/explorer.html) · [Labeled topic summary](results/topic_summary.csv) · [Six model disagreements](results/model_disagreements.csv) · [Reviewer worksheet](results/review_template.csv) · [Proposed labels](labels.csv)
+
+Open the downloaded HTML file in a browser. The explorer works offline except for its PubMed links. Numeric topic IDs begin at zero. Do not interpret the topic counts as a definitive taxonomy.

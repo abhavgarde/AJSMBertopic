@@ -10,8 +10,10 @@ python tail_check.py encode
 python model.py
 python trends.py
 python verify.py
+python review.py
 python mesh.py
 python tail_check.py
 python model.py sensitivity
 python diagnostics.py
 python figures.py
+python explorer.py
