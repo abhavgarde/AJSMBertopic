@@ -2,6 +2,14 @@
 
 This project analyzes English-language publications with abstracts in *The American Journal of Sports Medicine* (AJSM), by journal issue year from 2006 through 2025. The PubMed snapshot is dated December 29, 2026. It contains **6,664 eligible articles**. The cohort represents indexed publications meeting the criteria, not the entire journal or the wider field.
 
+## Clinical review
+
+[Revised manuscript](clinical/AJSM_Manuscript.docx) · [Interactive review](https://abhavgarde.github.io/AJSM-Topic-Review/) · [Reviewed labels](clinical/labels.csv) · [Article changes](clinical/changes.csv) · [All assignments](clinical/assignments.csv) · [Updated figures](clinical/figures)
+
+Two independent reviewers revised the topic labels and identified 63 articles for reassignment. The clinical view also includes 80 proposed placements from Topics 16 and 55 awaiting confirmation. All statistical estimates use the original 56 model topics. See the [clinical review notes](clinical/README.md) for the distinction between model and clinical counts.
+
+## Original model outputs
+
 [Figure atlas](results/atlas.pdf) · [Screening ledger](results/screen.csv) · [Annual counts](results/annual.csv) · [Trends](results/trends.csv) · [Representative PMIDs](results/representatives.csv) · [Methods audit](METHODS.md)
 
 ![Selection of publications](results/01_flow.png)
@@ -19,7 +27,7 @@ bash run.sh
 
 The first run contacts NCBI and Hugging Face. Abstracts, XML, embeddings, token caches and the Microsoft model stay in the ignored private directory. Do not publish that directory. The search manifest contains both original PMID lists. Collection reuses these lists and checks each fetched batch. PubMed metadata can change. Compare the regenerated ledger with Git before interpreting differences. To conduct a fresh search, move results/search.json aside in a separate clean checkout. Update snapshot assertions, labels and the flow diagram for a new cohort.
 
-The reported run used CPU inference. Hardware and package changes can shift clusters despite fixed seeds. Topic numbers are local to a fit. Inspect the top terms and five central articles per topic before reusing the proposed labels. Two reviewers should independently assess the labels and domains, document disagreements and adjudicate them before submission. The presented labels are provisional.
+The reported run used CPU inference. Hardware and package changes can shift clusters despite fixed seeds. Topic numbers are local to a fit. The original five-record extracts and working labels are archived below. See the clinical review for the 15-record sample per topic and updated labels.
 
 ## Reading the results
 
