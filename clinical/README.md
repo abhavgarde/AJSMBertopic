@@ -1,12 +1,23 @@
-# AJSM clinical review
+# Clinical review of AJSM publications, 2006–2025
 
-The source is the saved AJSM run at commit 594c2d7. The original labels, topic IDs, memberships, terms, trends and validation results remain in the model archive. The revised manuscript, tables and figures pair reviewed labels with the original model statistics. No model or statistical analysis was rerun.
+[Word manuscript](AJSM_Manuscript.docx) · [Review tool](https://abhavgarde.github.io/AJSM-Topic-Review/) · [Six figures](figures) · [Trends and intervals](trends.csv)
 
-## Reading the files
+## How to interpret the results
 
-- [Labels](labels.csv) pairs the previous review labels with all 56 revised labels. The original and clinical counts are separate. Restructuring Topic 41 involved a label change with no specified PMID transfers.
-- [Changes](changes.csv) lists 63 reviewer-directed changes and 80 proposed placements from the remaining articles in Topics 16 and 55. Filter by placement_source before accepting proposals. PMID 19270188 follows the injury epidemiology option. Nonoperative hip preservation is separate from hip surgery.
-- [Assignments](assignments.csv) retains all 6,664 PMIDs, including the 1,424 originally unclustered articles. Join on PMID. To reconstruct the clinical view, start with results/assignments.csv and substitute clinical_id for the IDs listed in changes.csv. Numeric identifiers correspond to existing topic numbers. Text identifiers are descriptive categories outside the fitted model. The code other marks two records awaiting placement (18219051 and 17351119).
-- [Figures](figures) reproduce the original model counts, slopes, shares and periods under reviewed names. The clinical counts include proposals and must not be paired with original slope estimates as though trends had been refitted.
+The primary analysis remains the 56-topic fit at commit 594c2d7. The exploratory clinical analysis uses the same 6,664 publications, saved embeddings and projection. No clustering or embedding model was refitted. Topic IDs retain their original numbering.
 
-The [review page](https://abhavgarde.github.io/AJSM-Topic-Review/) retains the original sample of 840 articles, displays transferred articles at their destinations and adds the 80 other articles from the two redistributed topics. No new centroids or rankings were calculated. Topics 42 and 45 remain distinct from 17. No unsupplied merger was applied.
+Two independent reviewers assessed labels and identified 63 transfers. A subsequent review of 80 additional titles and abstracts completed the redistribution of Topics 16 and 55. [Changes](changes.csv) distinguishes those placements from the initial reviewer decisions and records the 45 articles moved from Topic 30 to Topic 01, bringing systematic reviews and meta-analyses to 435. Each of the 188 records occurs once.
+
+[All assignments](assignments.csv) retain the original model ID. Numeric clinical IDs other than −1 identify the 53 groups. Text codes provide descriptive labels for 74 articles without a suitable group. These records and the 1,424 originally unclustered records contribute to the denominator of annual publication shares. In the clinical count and share tables, column −1 combines these two sets. Only the latter 1,424 represent model noise.
+
+[Clinical trends](trends.csv) use separate Benjamini–Hochberg corrections for linear, quadratic and negative binomial tests across the 53 groups. Slopes and confidence limits are percentage points per year. The recent and early columns are within-group fractions published in 2016–2025 and 2006–2009. [Domain counts](domains.csv) and [annual percentages](domains_annual.csv) use one [domain per group](../labels.csv) and include only the 5,166 grouped records (2,144 and 3,022 by decade). Domain comparisons are descriptive.
+
+## Reproduction from the repository root
+
+With the project dependencies installed, run the following commands against the saved files.
+
+    python clinical/summarize.py
+    python clinical/figures.py
+    python clinical/review_page.py review.html
+
+The optional command `python clinical/summarize.py --terms` additionally requires the original local corpus.jsonl, complete.npy and projection.npy under private/. It extracts class-based TF–IDF terms, ranks the 15 articles nearest each clinical centroid, and calculates document NPMI, diversity and the 5-dimensional silhouette score using a 5,000-article sample for the latter. The review tool shows all 795 representatives and the transferred articles once each. The original fit and its validation files remain in [results](../results).
