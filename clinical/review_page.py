@@ -14,7 +14,7 @@ url='https://github.com/abhavgarde/AJSMBertopic/blob/main/clinical/'
 page="""<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AJSM topic review, 2006–2025</title>
 <style>body{max-width:1000px;margin:36px auto;padding:0 20px;color:#17364a;font:16px/1.55 system-ui}details{border-top:1px solid #bac6cc;padding:13px 0}summary{cursor:pointer;font-weight:600}a{color:#00675c}small{color:#436275;display:block}li{margin:8px 0}button{cursor:pointer;padding:7px 14px;margin:10px 8px 18px 0}input{font:inherit;border:1px solid #91aab8;border-radius:5px;padding:9px;width:95%}h1{line-height:1.2}h3{font-size:1rem}mark{background:#fff0c9}h2{margin-top:1.6em}</style>
 <h1>AJSM topic review, 2006–2025</h1>
-<strong>53 clinical groups · 795 representative articles · 5,166 grouped articles</strong>
+<strong>53 clinical groups · 795 representative articles · 5,159 grouped articles</strong>
 <p>Group 01 combines the 390 systematic reviews and meta-analyses in Topic 01 with the 45 return-to-sport reviews in Topic 30. Articles from Topics 16 and 55 have been redistributed. The group numbers preserve the original IDs.</p>
 <p>Each group lists the 15 articles closest to its revised centroid, followed by any additional transfers. Highlighted notes identify the original topic.</p>
 """+f'<p><a href="{url}AJSM_Manuscript.docx">Manuscript</a> · <a href="{url}changes.csv">Article transfers</a> · <a href="{url}assignments.csv">All 6,664 articles</a> · <a href="{url}figures/Figure_6.pdf">Clinical domains</a></p>'+"""

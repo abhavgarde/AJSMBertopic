@@ -1,57 +1,57 @@
 model_id,original_label,reviewed_label,action,original_n,clinical_n
 0,Experimental tissue healing and orthobiologics,Experimental tissue healing and orthobiologics,Retain,673,673
 1,Systematic reviews and meta-analyses,Systematic reviews and meta-analyses,Includes 30,390,435
-2,"ACL reconstruction, reinjury and revision","ACL reconstruction outcomes, complications and revision",Rename,374,375
+2,"ACL reconstruction, reinjury and revision","ACL reconstruction outcomes, complications and revision",Rename,374,378
 3,Hip arthroscopy and labral outcomes,Hip preservation surgery and arthroscopy outcomes,Rename,285,293
 4,Sports injury surveillance,Sports injury epidemiology and surveillance,Rename,280,286
-5,Biomechanical testing of repair constructs,Biomechanics of repair and reconstruction constructs,Rename,214,214
-6,Knee ligament kinematics,Knee ligament and meniscal biomechanics,Rename,181,181
-7,Articular cartilage restoration,Articular cartilage and osteochondral restoration,Rename,177,185
+5,Biomechanical testing of repair constructs,Biomechanics of repair and reconstruction constructs,Rename,214,217
+6,Knee ligament kinematics,Knee ligament and meniscal biomechanics,Rename,181,182
+7,Articular cartilage restoration,Articular cartilage and osteochondral restoration,Rename,177,187
 8,Anatomic landmarks and ligament attachments,Surgical anatomy and anatomic landmarks,Rename,141,141
-9,Injection therapies and tendon rehabilitation,Clinical injection therapies and tendon treatment,Rename,133,136
+9,Injection therapies and tendon rehabilitation,Clinical injection therapies and tendon treatment,Rename,133,141
 10,Patient-reported outcome thresholds,Patient-reported outcomes: clinical significance and validation,Rename,128,128
-11,ACL graft and bundle comparisons,ACL graft and bundle comparisons,Retain,113,115
+11,ACL graft and bundle comparisons,ACL graft and bundle comparisons,Retain,113,114
 12,Professional athlete performance after injury,Return to sport and performance in competitive athletes,Rename,113,114
-13,Adjuncts to rotator cuff repair,Rotator cuff repair augmentation and perioperative management,Rename,104,104
-14,Radiographic alignment and patellar tracking,"Radiographic morphology, alignment and surgical planning",Rename,92,92
-15,Shoulder joint mechanics,Shoulder biomechanics and reconstructive stability,Rename,91,91
+13,Adjuncts to rotator cuff repair,Rotator cuff repair augmentation and perioperative management,Rename,104,103
+14,Radiographic alignment and patellar tracking,"Radiographic morphology, alignment and surgical planning",Rename,92,93
+15,Shoulder joint mechanics,Shoulder biomechanics and reconstructive stability,Rename,91,89
 16,Clinical outcomes in athletes at multiple sites,Heterogeneous clinical treatment outcomes,Redistributed,90,0
-17,Shoulder instability and labral surgery,Shoulder instability and labral surgery,Retain,88,97
+17,Shoulder instability and labral surgery,Shoulder instability and labral surgery,Retain,88,94
 18,Patellar instability and MPFL reconstruction,Patellofemoral instability and surgical stabilization,Restructure,84,80
 19,Concussion symptoms and cognition,Sports concussion assessment and recovery,Rename,83,83
 20,Return to activity after treatment,"Return to sport, work and physical activity after treatment",Rename,80,82
-21,Rotator cuff integrity and retears,Rotator cuff repair integrity and structural outcomes,Rename,78,91
-22,Lower limb loading and landing mechanics,Lower extremity functional biomechanics after injury,Rename,78,78
+21,Rotator cuff integrity and retears,Rotator cuff repair integrity and structural outcomes,Rename,78,92
+22,Lower limb loading and landing mechanics,Lower extremity functional biomechanics after injury,Rename,78,79
 23,Shoulder motion in throwing athletes,Throwing athlete biomechanics and shoulder–elbow injury risk,Rename,75,75
-24,Gait and functional testing after ACL surgery,Functional recovery and biomechanics after ACL injury and reconstruction,Rename,58,58
+24,Gait and functional testing after ACL surgery,Functional recovery and biomechanics after ACL injury and reconstruction,Rename,58,57
 25,Clinical reviews of diagnosis and treatment,Narrative and current-concepts reviews,Rename,58,58
 26,Pitching velocity and elbow torque,"Pitching mechanics, performance and upper extremity loading",Rename,55,55
 27,MRI findings in joint injuries,Imaging and characterization of musculoskeletal pathology,Rename,53,53
-28,Quantitative MRI of cartilage and grafts,Advanced imaging of musculoskeletal tissue and grafts,Rename,50,50
+28,Quantitative MRI of cartilage and grafts,Advanced imaging of musculoskeletal tissue and grafts,Rename,50,48
 29,High tibial osteotomy and alignment,Knee realignment osteotomies,Rename,49,49
 30,Reviews of return to sport,Systematic reviews and meta-analyses,Merge into 01,45,0
 31,Landing mechanics and neuromuscular training,Landing mechanics and neuromuscular injury prevention,Rename,39,39
-32,Tibial slope and anterior tibial translation,"Tibial slope, knee laxity and associated meniscal pathology",Rename,39,39
-33,Glenoid bone loss and instability,Shoulder instability and bipolar bone loss,Rename,38,38
-34,Knee ligament restraint and rotational stability,Medial and anterolateral knee stabilization biomechanics,Rename,37,37
-35,Cuff reconstruction and other repair techniques,Massive rotator cuff tears and reconstructive techniques,Restructure,36,33
+32,Tibial slope and anterior tibial translation,"Tibial slope, knee laxity and associated meniscal pathology",Rename,39,41
+33,Glenoid bone loss and instability,Shoulder instability and bipolar bone loss,Rename,38,39
+34,Knee ligament restraint and rotational stability,Medial and anterolateral knee stabilization biomechanics,Rename,37,36
+35,Cuff reconstruction and other repair techniques,Massive rotator cuff tears and reconstructive techniques,Restructure,36,31
 36,Measurement and observer reliability,"Diagnostic classification, validity and measurement reliability",Rename,34,34
 37,Injury prevention programs,Sports injury risk factors and prevention interventions,Rename,33,33
 38,Strength and injury risk screening in athletes,Functional screening and sports injury prediction,Rename,33,33
-39,Meniscal transplantation and extrusion,"Meniscal surgery, extrusion and clinical outcomes",Rename,33,35
-40,ACL strain under simulated loads,Experimental ACL injury mechanisms and ligament loading,Rename,32,32
-41,Knee morphology and ACL injury,Anatomic risk factors for knee ligament injury,Restructure,32,32
-42,Arthroscopic shoulder repair series,Shoulder labral repair and stabilization outcomes,Restructure,31,28
-43,Hamstring and other soft tissue repairs,Hamstring injuries and surgical treatment,Restructure,31,29
-44,ACL tunnel placement,Knee ligament reconstruction: tunnel and graft placement,Rename,29,29
-45,Shoulder repair and recurrent instability,Long-term outcomes of shoulder stabilization,Restructure,27,22
-46,Osteochondral allograft transplantation,Osteochondral allograft transplantation,Restructure,27,25
-47,Hip and knee morphology,Hip and knee morphology and structural risk factors,Rename,25,25
+39,Meniscal transplantation and extrusion,"Meniscal surgery, extrusion and clinical outcomes",Rename,33,38
+40,ACL strain under simulated loads,Experimental ACL injury mechanisms and ligament loading,Rename,32,31
+41,Knee morphology and ACL injury,Anatomic risk factors for knee ligament injury,Restructure,32,27
+42,Arthroscopic shoulder repair series,Shoulder labral repair and stabilization outcomes,Restructure,31,27
+43,Hamstring and other soft tissue repairs,Hamstring injuries and surgical treatment,Restructure,31,28
+44,ACL tunnel placement,Knee ligament reconstruction: tunnel and graft placement,Rename,29,28
+45,Shoulder repair and recurrent instability,Long-term outcomes of shoulder stabilization,Restructure,27,18
+46,Osteochondral allograft transplantation,Osteochondral allograft transplantation,Restructure,27,24
+47,Hip and knee morphology,Hip and knee morphology and structural risk factors,Rename,25,28
 48,Synovial and serum biomarkers,Biomarkers of joint injury and posttraumatic degeneration,Rename,24,24
-49,Matrix-induced chondrocyte implantation,Matrix-induced autologous chondrocyte implantation (MACI),Rename,23,23
+49,Matrix-induced chondrocyte implantation,Matrix-induced autologous chondrocyte implantation (MACI),Rename,23,22
 50,Risk factors for noncontact injuries,Intrinsic risk factors for noncontact and overuse injuries,Rename,23,23
-51,Perioperative analgesia and opioid use,Perioperative pain management and recovery,Rename,21,21
+51,Perioperative analgesia and opioid use,Perioperative pain management and recovery,Rename,21,20
 52,Cost-effectiveness analyses,Cost-effectiveness analyses and health economics,Rename,20,20
-53,Long-term outcomes of knee ligament surgery,ACL treatment in special populations and long-term outcomes,Rename,20,20
-54,Joint-specific questionnaire validation,Outcome instrument validation and normative reference values,Rename,20,20
+53,Long-term outcomes of knee ligament surgery,ACL treatment in special populations and long-term outcomes,Rename,20,17
+54,Joint-specific questionnaire validation,Outcome instrument validation and normative reference values,Rename,20,19
 55,Sport-specific muscle and tendon injuries (mixed),Heterogeneous sport-specific injuries and adaptations,Redistributed,20,0

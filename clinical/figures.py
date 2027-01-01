@@ -84,7 +84,7 @@ for y,z in [(120,145),(207,232),(296,323)]:arrow(204,y,204,z)
 arrow(395,264,417,264)
 title(461,'B. Analysis pipeline')
 left=['Input\n6,664 titles and abstracts\n2,609 documents required two windows','Semantic embedding\nPubMedBERT (abstract-only)\n768 dimensions per document','Dimensionality reduction\nUMAP, 768 to 5 dimensions\n10 neighbors, cosine distance',f'Density-based clustering\nHDBSCAN, minimum cluster size of 20\n56 clusters, 21.4% unassigned']
-right=['Topic representation\nClass-based TF–IDF\n10 terms and 15 articles per topic','Primary analysis of 56 topics\nAnnual publication share with 95% CIs\nNegative binomial sensitivity analysis',f'Benjamini–Hochberg correction\n12 Emerging, 0 Hot, 28 Stable, 16 Cold\n10 clustering configurations','Clinical review\n2 groups pooled, 2 redistributed\n53 clinical groups (5,166 articles)']
+right=['Topic representation\nClass-based TF–IDF\n10 terms and 15 articles per topic','Primary analysis of 56 topics\nAnnual publication share with 95% CIs\nNegative binomial sensitivity analysis',f'Benjamini–Hochberg correction\n12 Emerging, 0 Hot, 28 Stable, 16 Cold\n10 clustering configurations','Clinical review\n2 groups pooled, 2 redistributed\n53 clinical groups (5,159 articles)']
 for cx,lines in [(174,left),(546,right)]:
  for i,line in enumerate(lines):
   y=548+i*99

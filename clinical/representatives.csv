@@ -38,12 +38,12 @@ topic,pmid,year,title
 2,29244525,2018,20-Year Outcomes of Anterior Cruciate Ligament Reconstruction With Hamstring Tendon Autograft: The Catastrophic Effect of Age and Posterior Tibial Slope.
 2,39919304,2025,"Primary Anterior Cruciate Ligament Reconstruction in Level 1 Athletes: Factors Associated With Return to Play, Reinjury, and Knee Function at 5 Years of Follow-up."
 2,39773073,2025,The Association Between Delaying Anterior Cruciate Ligament Reconstruction in Adolescents and Increasing Meniscal and Chondral Pathology: A Cohort Study of 2740 Adolescents.
-2,30649904,2019,Risk Factors for Lateral Meniscus Posterior Root Tears in the Anterior Cruciate Ligament-Injured Knee: An Epidemiological Analysis of 3956 Patients From the SANTI Study Group.
 2,34351825,2021,Long-term Graft Rupture Rates After Combined ACL and Anterolateral Ligament Reconstruction Versus Isolated ACL Reconstruction: A Matched-Pair Analysis From the SANTI Study Group.
 2,29882693,2018,Physiologic Preoperative Knee Hyperextension Is a Predictor of Failure in an Anterior Cruciate Ligament Revision Cohort: A Report From the MARS Group.
-2,38794893,2024,Effect of Lateral Extra-Articular Procedures Combined With ACL Reconstruction on the Rate of Graft Rupture in Patients Aged Older Than 30 Years: A Matched-Pair Analysis of 1102 Patients From the SANTI Study Group.
-2,25548148,2015,Risk factors associated with revision and contralateral anterior cruciate ligament reconstructions in the Kaiser Permanente ACLR registry.
 2,36113005,2022,Isolated ACL Reconstruction Versus ACL Reconstruction Combined With Lateral Extra-articular Tenodesis: A Comparative Study of Clinical Outcomes in Adolescent Patients.
+2,38794893,2024,Effect of Lateral Extra-Articular Procedures Combined With ACL Reconstruction on the Rate of Graft Rupture in Patients Aged Older Than 30 Years: A Matched-Pair Analysis of 1102 Patients From the SANTI Study Group.
+2,30730755,2019,ACL Repair With Suture Ligament Augmentation Is Associated With a High Failure Rate Among Adolescent Patients.
+2,25548148,2015,Risk factors associated with revision and contralateral anterior cruciate ligament reconstructions in the Kaiser Permanente ACLR registry.
 3,32407129,2020,Patients With Borderline Hip Dysplasia Achieve Clinically Significant Improvement After Arthroscopic Femoroacetabular Impingement Surgery: A Case-Control Study With a Minimum 5-Year Follow-up.
 3,32017862,2020,An Intact Ligamentum Teres Predicts a Superior Prognosis in Patients With Borderline Dysplasia: A Matched-Pair Controlled Study With Minimum 5-Year Outcomes After Hip Arthroscopic Surgery.
 3,38828912,2024,Long-term Survivorship and Outcomes of Patients Without Dysplasia Undergoing Capsular Repair During Primary Hip Arthroscopy for Femoroacetabular Impingement Syndrome.
@@ -78,8 +78,8 @@ topic,pmid,year,title
 5,28520458,2017,Anchored Transosseous-Equivalent Versus Anchorless Transosseous Rotator Cuff Repair: A Biomechanical Analysis in a Cadaveric Model.
 5,18272799,2008,The effect of dynamic external rotation comparing 2 footprint-restoring rotator cuff repair techniques.
 5,22962291,2012,Anatomic suture anchor versus the Broström technique for anterior talofibular ligament repair: a biomechanical comparison.
-5,37184036,2023,Biomechanical Comparison of Distal Biceps Tendon Repair Techniques: Extracortical Single-Button Inlay Fixation Versus Intracortical Double-Button Onlay Anatomic Footprint Fixation.
 5,23644147,2013,Biomechanical properties of double- and single-row suture anchor repair for surgical treatment of insertional Achilles tendinopathy.
+5,37184036,2023,Biomechanical Comparison of Distal Biceps Tendon Repair Techniques: Extracortical Single-Button Inlay Fixation Versus Intracortical Double-Button Onlay Anatomic Footprint Fixation.
 5,30624953,2019,"Biomechanical Comparison of 3 Novel Repair Techniques for Radial Tears of the Medial Meniscus: The 2-Tunnel Transtibial Technique, a ""Hybrid"" Horizontal and Vertical Mattress Suture Configuration, and a Combined ""Hybrid Tunnel"" Technique."
 5,24007759,2013,"Suture anchor fixation of bony Bankart fractures: comparison of single-point with double-point ""suture bridge"" technique."
 5,29281797,2018,Biomechanical Comparison of 3 Glenoid-Side Fixation Techniques for Superior Capsular Reconstruction.
@@ -89,9 +89,9 @@ topic,pmid,year,title
 5,25556220,2015,Cyclic displacement after meniscal root repair fixation: a human biomechanical evaluation.
 5,23548807,2013,Ulnar collateral ligament reconstruction using bisuspensory fixation: a biomechanical comparison with the docking technique.
 5,20360604,2010,A biomechanical analysis of anterior Bankart repair using suture anchors.
-6,31454261,2019,Posteromedial Ligament Repair of the Knee With Suture Tape Augmentation: A Biomechanical Study.
 6,30388039,2018,There Are No Kinematic Differences Between Inframeniscal and Suprameniscal Anterolateral Ligament Injury in the Anterior Cruciate Ligament-Deficient Knee.
 6,35099324,2022,Biomechanical Assessment of Knee Laxity After a Novel Posterolateral Corner Reconstruction Technique.
+6,31454261,2019,Posteromedial Ligament Repair of the Knee With Suture Tape Augmentation: A Biomechanical Study.
 6,28165760,2017,Comparison of ACL Strain in the MCL-Deficient and MCL-Reconstructed Knee During Simulated Landing in a Cadaveric Model.
 6,31251657,2019,Lateral Meniscal Allograft Transplantation With Bone Block and Suture-Only Techniques Partially Restores Knee Kinematics and Forces.
 6,21257848,2011,Biomechanical evaluation of pediatric anterior cruciate ligament reconstruction techniques.
@@ -103,7 +103,7 @@ topic,pmid,year,title
 6,25589386,2015,Effect of lateral meniscal root tear on the stability of the anterior cruciate ligament-deficient knee.
 6,20530720,2010,The effect of medial versus lateral meniscectomy on the stability of the anterior cruciate ligament-deficient knee.
 6,19279225,2009,Biomechanical comparison of medial collateral ligament reconstructions using computer-assisted navigation.
-6,31211590,2019,Contribution of Additional Anterolateral Structure Augmentation to Controlling Pivot Shift in Anterior Cruciate Ligament Reconstruction.
+6,33017168,2020,Lateral Extra-articular Tenodesis Reduces Anterior Cruciate Ligament Graft Force and Anterior Tibial Translation in Response to Applied Pivoting and Anterior Drawer Loads.
 7,21984690,2011,A prospective multicenter study on the outcome of type I collagen hydrogel-based autologous chondrocyte implantation (CaReS) for the repair of articular cartilage defects in the knee.
 7,24778267,2014,Treatment of Large Knee Osteochondral Lesions With a Biomimetic Scaffold: Results of a Multicenter Study of 49 Patients at 2-Year Follow-up.
 7,31084491,2019,Autologous Matrix-Induced Chondrogenesis for Osteochondral Lesions of the Talus: A Clinical and Radiological 2- to 8-Year Follow-up Study.
@@ -144,8 +144,8 @@ topic,pmid,year,title
 9,27307495,2016,A Prospective Randomized Trial Comparing Surgical and Nonsurgical Treatments of Acute Achilles Tendon Ruptures.
 9,28898104,2017,Rotator Cuff Calcific Tendinitis: Ultrasound-Guided Needling and Lavage Versus Subacromial Corticosteroids: Five-Year Outcomes of a Randomized Controlled Trial.
 9,28146403,2017,"Hyaluronic Acid Versus Platelet-Rich Plasma: A Prospective, Double-Blind Randomized Controlled Trial Comparing Clinical Outcomes and Effects on Intra-articular Biology for the Treatment of Knee Osteoarthritis."
-9,31603721,2019,Positive Effect of Platelet-Rich Plasma on Pain in Plantar Fasciitis: A Double-Blind Multicenter Randomized Controlled Trial.
 9,39425245,2024,Platelet-Rich Plasma Injections Do Not Improve the Recovery After Arthroscopic Partial Meniscectomy: A Double-Blind Randomized Controlled Trial.
+9,31603721,2019,Positive Effect of Platelet-Rich Plasma on Pain in Plantar Fasciitis: A Double-Blind Multicenter Randomized Controlled Trial.
 9,35984721,2022,Microfragmented Adipose Tissue Versus Platelet-Rich Plasma for the Treatment of Knee Osteoarthritis: A Prospective Randomized Controlled Trial at 2-Year Follow-up.
 9,33783227,2021,"Effect of Autologous Expanded Bone Marrow Mesenchymal Stem Cells or Leukocyte-Poor Platelet-Rich Plasma in Chronic Patellar Tendinopathy (With Gap >3 mm): Preliminary Outcomes After 6 Months of a Double-Blind, Randomized, Prospective Study."
 9,38353060,2024,Tendon Elongation and Function After Delayed or Standard Loading of Surgically Repaired Achilles Tendon Ruptures: A Randomized Controlled Trial.
@@ -168,17 +168,17 @@ topic,pmid,year,title
 11,22472270,2012,Double-bundle anterior cruciate ligament reconstruction using bone-patellar tendon-bone allograft: technique and 2- to 5-year follow-up.
 11,29741911,2018,Long-term Comparison of Semitendinosus and Gracilis Tendon Versus Patellar Tendon Autografts for Anterior Cruciate Ligament Reconstruction: A 17-Year Follow-up of a Randomized Controlled Trial.
 11,30021073,2018,No Difference in the KOOS Quality of Life Subscore Between Anatomic Double-Bundle and Anatomic Single-Bundle Anterior Cruciate Ligament Reconstruction of the Knee: A Prospective Randomized Controlled Trial With 2 Years' Follow-up.
-11,36269582,2022,Anatomic Double-Bundle Anterior Cruciate Ligament Reconstruction Is Not Superior to Anatomic Single-Bundle Reconstruction at 10-Year Follow-up: A Randomized Clinical Trial.
 11,26948548,2016,Comparison of Anatomic Double- and Single-Bundle Techniques for Anterior Cruciate Ligament Reconstruction Using Hamstring Tendon Autografts: A Prospective Randomized Study With 5-Year Clinical and Radiographic Follow-up.
+11,36269582,2022,Anatomic Double-Bundle Anterior Cruciate Ligament Reconstruction Is Not Superior to Anatomic Single-Bundle Reconstruction at 10-Year Follow-up: A Randomized Clinical Trial.
 11,23959965,2013,Progression of osteoarthritis after double- and single-bundle anterior cruciate ligament reconstruction.
-11,40476596,2025,"Comparable Mid- to Long-term Outcomes of Semitendinosus and Semitendinosus/Gracilis Grafts in ACL Reconstruction: Median 8-Year (Range, 5-10 Years) Results From a Randomized Controlled Study."
 11,23868525,2013,Second-look arthroscopic evaluation of chondral lesions after isolated anterior cruciate ligament reconstruction: single- versus double-bundle reconstruction.
+11,40476596,2025,"Comparable Mid- to Long-term Outcomes of Semitendinosus and Semitendinosus/Gracilis Grafts in ACL Reconstruction: Median 8-Year (Range, 5-10 Years) Results From a Randomized Controlled Study."
 11,38845474,2024,ACL Reconstruction Using Quadrupled Semitendinosus Versus Double-Stranded Semitendinosus and Gracilis Autograft: 2-Year Results From a Prospective Randomized Controlled Study.
-11,22085729,2012,"Prospective randomized clinical evaluation of conventional single-bundle, anatomic single-bundle, and anatomic double-bundle anterior cruciate ligament reconstruction: 281 cases with 3- to 5-year follow-up."
 11,39221503,2024,Reduced Knee Flexion Strength 18 Years After ACL Reconstruction With Hamstring Tendon Versus Patellar Tendon.
+11,22085729,2012,"Prospective randomized clinical evaluation of conventional single-bundle, anatomic single-bundle, and anatomic double-bundle anterior cruciate ligament reconstruction: 281 cases with 3- to 5-year follow-up."
 11,24114749,2014,Graft selection in anterior cruciate ligament reconstruction for smoking patients.
 11,19793927,2010,"Comparison between single-and double-bundle anterior cruciate ligament reconstruction: a prospective, randomized, single-blinded clinical trial."
-11,23524153,2013,Comparison of 2 different techniques for anatomic reconstruction of the medial patellofemoral ligament: a prospective randomized study.
+11,22691456,2012,Double-bundle versus single-bundle anterior cruciate ligament reconstruction: a prospective randomized study with 5-year results.
 12,28949248,2018,Characteristics and Outcomes of Arthroscopic Femoroacetabular Impingement Surgery in the National Football League.
 12,29768026,2018,Return-to-Play and Performance Outcomes of Professional Athletes in North America After Hip Arthroscopy From 1999 to 2016.
 12,32379980,2020,Return to Play and Career Length After Anterior Cruciate Ligament Reconstruction Among Canadian Professional Football Players.
@@ -200,30 +200,30 @@ topic,pmid,year,title
 13,29533674,2018,Arthroscopic Rotator Cuff Repair With Graft Augmentation of 3-Dimensional Biological Collagen for Moderate to Large Tears: A Randomized Controlled Study.
 13,38587033,2024,Leukocyte-Poor Platelet-Rich Plasma as an Adjuvant to Arthroscopic Rotator Cuff Repair Reduces the Retear Rate But Does Not Improve Functional Outcomes: A Double-Blind Randomized Controlled Trial.
 13,39425250,2024,Platelet-Rich Plasma for Arthroscopic Rotator Cuff Repair: A 3-Arm Randomized Controlled Trial.
-13,40448507,2025,"Use of Adjunctive Platelet-Rich Plasma for Healing During Arthroscopic Release and Repair for Recalcitrant Lateral Epicondylitis: A Prospective, Double-Blind, Randomized Controlled Trial."
 13,29505742,2018,When Should We Repair Partial-Thickness Rotator Cuff Tears? Outcome Comparison Between Immediate Surgical Repair Versus Delayed Repair After 6-Month Period of Nonsurgical Treatment.
 13,23921338,2013,"Platelet-rich plasma for arthroscopic repair of large to massive rotator cuff tears: a randomized, single-blind, parallel-group trial."
 13,36734466,2023,Functional and Structural Outcomes After Arthroscopic Rotator Cuff Repair With or Without Preoperative Corticosteroid Injections.
-13,37548022,2023,Prospective Randomized Clinical Trial of Arthroscopic Repair Versus Debridement for Partial Subscapularis Tendon Tears More Than Half of the Entire First Facet.
 13,26015443,2015,Platelet-rich plasma for arthroscopic repair of medium to large rotator cuff tears: a randomized controlled trial.
 13,27184542,2016,Does Pure Platelet-Rich Plasma Affect Postoperative Clinical Outcomes After Arthroscopic Rotator Cuff Repair? A Randomized Controlled Trial.
 13,22287641,2012,Is early passive motion exercise necessary after arthroscopic rotator cuff repair?
-13,24013347,2013,Stable surgical repair with accelerated rehabilitation versus nonsurgical treatment for acute Achilles tendon ruptures: a randomized controlled study.
+13,27268240,2016,Efficacy of a Subacromial Corticosteroid Injection for Persistent Pain After Arthroscopic Rotator Cuff Repair.
+13,32970955,2021,Osteochondroplasty and Labral Repair for the Treatment of Young Adults With Femoroacetabular Impingement: A Randomized Controlled Trial.
+13,28906128,2017,Effect of Preoperative Fatty Degeneration of the Rotator Cuff Muscles on the Clinical Outcome of Patients With Intact Tendons After Arthroscopic Rotator Cuff Repair of Large/Massive Cuff Tears.
 14,38284182,2024,Radiographic Investigation of Coronal Plane and Patellar Height and Changes Following Tibial Deflection Osteotomy for Correction of Tibial Slope in Combination With ACL Reconstruction.
 14,28829620,2017,Correlation of 3D Shift and 3D Tilt of the Patella in Patients With Recurrent Dislocation of the Patella and Healthy Volunteers: An In Vivo Analysis Based on 3-Dimensional Computer Models.
 14,24737661,2014,Intraoperative Fluoroscopic Imaging to Treat Cam Deformities: Correlation With 3-Dimensional Computed Tomography.
 14,40123111,2025,Radiographic Measurement of Anteriorization After Tibial Tubercle Osteotomy.
-14,25813867,2015,Defining the Role of the Tibial Tubercle-Trochlear Groove and Tibial Tubercle-Posterior Cruciate Ligament Distances in the Work-up of Patients With Patellofemoral Disorders.
 14,36876866,2023,Retrotilt of the Pelvis During Periacetabular Osteotomy: How to Avoid a Systematic Error Resulting in Acetabular Retroversion and Possible Femoroacetabular Impingement.
+14,25813867,2015,Defining the Role of the Tibial Tubercle-Trochlear Groove and Tibial Tubercle-Posterior Cruciate Ligament Distances in the Work-up of Patients With Patellofemoral Disorders.
 14,32058795,2020,How Does Isolated Medial Patellofemoral Ligament Reconstruction Influence Patellar Height?
 14,21908719,2011,A simple evaluation of anterior cruciate ligament femoral tunnel position: the inclination angle and femoral tunnel angle.
 14,39320426,2024,Analyzing Alignment Error in Tibial Tuberosity-Trochlear Groove Distance in Clinical Scans Using 2D and 3D Methods.
-14,40304192,2025,Anatomic Factors Influencing a Persistent J-Sign After Medial Patellofemoral Ligament Reconstruction and Distal Tibial Tubercle Osteotomy in Patients With Recurrent Patellar Dislocations and Patella Alta: A Retrospective Cohort Study.
 14,36803062,2023,Determination of Standard Values for Knee Version in a Healthy Population.
+14,40304192,2025,Anatomic Factors Influencing a Persistent J-Sign After Medial Patellofemoral Ligament Reconstruction and Distal Tibial Tubercle Osteotomy in Patients With Recurrent Patellar Dislocations and Patella Alta: A Retrospective Cohort Study.
 14,40230304,2025,A Novel Assessment of Sagittal Proximal Tibial Morphology and Relationship to Proximal Posterior Tibial Slope: Lateral Supratubercle Angle.
-14,36220151,2022,Use of Anatomic Radiographic Horizons for the Lateral Center-Edge Angle in the Classification of Hip Dysplasia.
-14,35867779,2022,Comparison of Acetabular Measurements Between 2 Validated Software Programs Used in Hip Preservation Surgery.
 14,21709028,2011,Radiographic comparison of surgical hip dislocation and hip arthroscopy for treatment of cam deformity in femoroacetabular impingement.
+14,35867779,2022,Comparison of Acetabular Measurements Between 2 Validated Software Programs Used in Hip Preservation Surgery.
+14,36220151,2022,Use of Anatomic Radiographic Horizons for the Lateral Center-Edge Angle in the Classification of Hip Dysplasia.
 15,40824006,2025,Posterior Shoulder Stability Can Be Restored by Posterior Acromial Bone Grafting (Scapinelli) in a Cadaveric Biomechanical Model With Normal Glenoid Anatomy.
 15,39324507,2024,Posterior Glenoid Bone Grafting in the Setting of Excessive Glenoid Retroversion Does Not Provide Adequate Stability in a Cadaveric Posterior Instability Model.
 15,39932372,2025,Biomechanical Evaluation and Surface Analysis of Glenoid Reconstruction Using a Subtalar Joint Allograft for Significant Glenoid Bone Loss in Recurrent Shoulder Instability: A Novel Alternative Graft Option.
@@ -232,43 +232,43 @@ topic,pmid,year,title
 15,27159305,2016,The Effects of Latarjet Reconstruction on Glenohumeral Kinematics in the Presence of Combined Bony Defects: A Cadaveric Model.
 15,19726622,2009,Hill-Sachs defects and repair using osteoarticular allograft transplantation: biomechanical analysis using a joint compression model.
 15,18319350,2008,The addition of rotator interval closure after arthroscopic repair of either anterior or posterior shoulder instability: effect on glenohumeral translation and range of motion.
-15,32762632,2020,"The Hip Suction Seal, Part II: The Effect of Rim Trimming, Chondrolabral Junction Separation, and Labral Repair/Refixation on Hip Distractive Stability."
 15,22053324,2012,"The effect of a Hill-Sachs defect on glenohumeral translations, in situ capsular forces, and bony contact forces."
 15,27587740,2017,Biomechanical Analysis of Intra-articular Pressure After Coracoclavicular Reconstruction.
 15,23775244,2013,Comparison of glenohumeral contact pressures and contact areas after glenoid reconstruction with latarjet or distal tibial osteochondral allografts.
-15,30382750,2018,Effects of Capsular Reconstruction With an Iliotibial Band Allograft on Distractive Stability of the Hip Joint: A Biomechanical Study.
 15,22984129,2012,Restoration of shoulder biomechanics according to degree of repair completion in a cadaveric model of massive rotator cuff tear: importance of margin convergence and posterior cuff fixation.
 15,38544363,2024,Biomechanical Comparison Between Superior Capsular Reconstruction and Lower Trapezius Tendon Transfer in Irreparable Posterosuperior Rotator Cuff Tears.
+15,25512665,2015,Biomechanical analysis of articular-sided partial-thickness rotator cuff tear and repair.
+15,30419178,2018,Primary Stability of an Acromioclavicular Joint Repair Is Affected by the Type of Additional Reconstruction of the Acromioclavicular Capsule.
 17,23460326,2013,A prospective analysis of 179 type 2 superior labrum anterior and posterior repairs: outcomes and factors associated with success and failure.
 17,33844602,2021,Arthroscopic Soft Tissue Stabilization With Selective Augmentations for Traumatic Anterior Shoulder Instability in Competitive Collision Athletes.
 17,29320219,2018,Modified Latarjet Without Capsulolabral Repair in Rugby Players With Recurrent Anterior Glenohumeral Instability and Significant Glenoid Bone Loss.
 17,35416079,2022,Outcomes of Arthroscopic Anterior Labroligamentous Periosteal Sleeve Avulsion Lesions: A Minimum 2-Year Follow-up.
-17,34015245,2021,Healing and Functional Results of Dermal Allograft Augmentation of Complex and Revision Rotator Cuff Repairs.
-17,18697951,2008,Clinical outcomes after subpectoral biceps tenodesis with an interference screw.
 17,37196664,2023,Midterm Outcomes Following Combined Biceps Tenodesis and Anterior Labral Repair in Active Duty Military Patients Younger Than 35 Years.
 17,33044836,2020,Arthroscopic Anatomic Glenoid Reconstruction Using Distal Tibial Allograft for Recurrent Anterior Shoulder Instability: Clinical and Radiographic Outcomes.
-17,24519182,2014,The efficacy of biceps tenodesis in the treatment of failed superior labral anterior posterior repairs.
 17,39221758,2024,The Arthroscopically Guided Bristow-Latarjet Procedure With Cortical Button Fixation: A Minimum 10-Year Follow-up.
 17,34723684,2021,"Minimum 10-Year Clinical Outcomes After Arthroscopic 270° Labral Repair in Traumatic Shoulder Instability Involving Anterior, Inferior, and Posterior Labral Injury."
-17,27217523,2016,Clinical and Anatomic Predictors of Outcomes After the Latarjet Procedure for the Treatment of Anterior Glenohumeral Instability With Combined Glenoid and Humeral Bone Defects.
+17,24519182,2014,The efficacy of biceps tenodesis in the treatment of failed superior labral anterior posterior repairs.
 17,19776341,2009,Clinical and radiologic outcomes of arthroscopic glenoid labrum repair with the BioKnotless suture anchor.
-17,23423315,2013,Massive or 2-tendon rotator cuff tears in active patients with minimal glenohumeral arthritis: clinical and radiographic outcomes of reconstruction using dermal tissue matrix xenograft.
+17,27217523,2016,Clinical and Anatomic Predictors of Outcomes After the Latarjet Procedure for the Treatment of Anterior Glenohumeral Instability With Combined Glenoid and Humeral Bone Defects.
 17,29389219,2018,Outcomes of Latarjet Versus Distal Tibia Allograft for Anterior Shoulder Instability Repair: A Matched Cohort Analysis.
+17,17387219,2007,Arthroscopic stabilization in patients with an inverted pear glenoid: results in patients with bone loss of the anterior glenoid.
+17,33104393,2020,Clinical Outcomes of Patients With Anterior Shoulder Instability and Glenolabral Articular Disruption Lesions: A Retrospective Comparative Study.
+17,34672809,2021,Biceps Tenodesis as an Attractive Alternative to Superior Labral Anterior-Posterior (SLAP) Repair for Type II SLAP Lesions in Active-Duty Military Patients Younger Than 35 Years.
 18,21868688,2011,Medial patellofemoral ligament reconstruction with a divergent patellar transverse 2-tunnel technique.
-18,17724090,2007,Combined proximal and distal realignment procedures to treat the habitual dislocation of the patella in adults.
 18,24458241,2014,Does degree of trochlear dysplasia and position of femoral tunnel influence outcome after medial patellofemoral ligament reconstruction?
+18,17724090,2007,Combined proximal and distal realignment procedures to treat the habitual dislocation of the patella in adults.
 18,19470945,2009,Isolated medial patellofemoral ligament reconstruction for recurrent patellar dislocation.
 18,20929934,2011,Medial patellofemoral ligament reconstruction fixed with a cylindrical bone plug and a grafted semitendinosus tendon at the original femoral site for recurrent patellar dislocation.
 18,23467555,2013,Combined trochleoplasty and medial patellofemoral ligament reconstruction for recurrent patellar dislocations in severe trochlear dysplasia: a minimum 2-year follow-up study.
 18,37039562,2023,Medial Patellofemoral Ligament Reconstruction Using Allografts in Skeletally Immature Patients.
+18,39910743,2025,Thin Flap Trochleoplasty With Medial Patellofemoral Ligament Reconstruction for Recurrent Patellofemoral Instability With High-Grade Trochlear Dysplasia: A Series of 63 Consecutive Cases.
 18,23111806,2013,Anatomic reconstruction of the medial patellofemoral ligament in children and adolescents with open growth plates: surgical technique and clinical outcome.
 18,23925574,2013,Isolated and combined medial patellofemoral ligament reconstruction in revision surgery for patellofemoral instability: a prospective study.
-18,39910743,2025,Thin Flap Trochleoplasty With Medial Patellofemoral Ligament Reconstruction for Recurrent Patellofemoral Instability With High-Grade Trochlear Dysplasia: A Series of 63 Consecutive Cases.
-18,23388673,2013,Isolated anterior talofibular ligament Broström repair for chronic lateral ankle instability: 9-year follow-up.
-18,20595547,2010,Midterm follow-up of opening-wedge high tibial osteotomy.
 18,23589587,2013,Midterm results of comprehensive surgical reconstruction including sulcus-deepening trochleoplasty in recurrent patellar dislocations with high-grade trochlear dysplasia.
 18,26337419,2015,Deepening Trochleoplasty With a Thick Osteochondral Flap for Patellar Instability: Clinical and Functional Outcomes at a Mean 6-Year Follow-up.
+18,26159822,2015,Anatomic Reconstruction With a Semitendinosus Allograft for Chronic Lateral Ankle Instability.
 18,24758780,2014,Reconstruction of the Medial Patellofemoral Ligament: Clinical Outcomes and Return to Sports.
+18,24944294,2014,"Clinical, Functional, and Morphological Evaluations of Posterior Cruciate Ligament Reconstruction With Remnant Preservation: Minimum 2-Year Follow-up."
 19,24256713,2014,Baseline neurocognitive testing in sports-related concussions: the importance of a prior night's sleep.
 19,26453625,2015,Near Point of Convergence After a Sport-Related Concussion: Measurement Reliability and Relationship to Neurocognitive Impairment and Symptoms.
 19,21712482,2011,Which on-field signs/symptoms predict protracted recovery from sport-related concussion among high school football players?
@@ -300,20 +300,20 @@ topic,pmid,year,title
 20,24780893,2014,Sports and Activity Levels After Open Surgical Treatment of Femoroacetabular Impingement.
 20,22962290,2012,A pair-matched comparison of return to pivoting sports at 1 year in anterior cruciate ligament-injured patients after a nonoperative versus an operative treatment course.
 21,35983981,2022,Partial Superior Capsular Reconstruction to Augment Arthroscopic Repair of Massive Rotator Cuff Tears Using Autogenous Biceps Tendon: Effect on Retear Rate.
-21,34528841,2021,Clinical and Structural Results of Rotator Cuff Repair Compared With Rotator Cuff Debridement in Arthroscopic Treatment of Calcifying Tendinitis of the Shoulder.
 21,31042435,2019,Comparison of Structural Integrity and Functional Outcome Between Delaminated and Nondelaminated Rotator Cuff Tears After En Masse Arthroscopic Repair: A Retrospective Cohort Study With Propensity Score Matching.
-21,25540295,2015,Modified suture-bridge technique to prevent a marginal dog-ear deformity improves structural integrity after rotator cuff repair.
+21,34528841,2021,Clinical and Structural Results of Rotator Cuff Repair Compared With Rotator Cuff Debridement in Arthroscopic Treatment of Calcifying Tendinitis of the Shoulder.
 21,31917608,2020,Delaminated Rotator Cuff Tears Showed Lower Short-term Retear Rates After Arthroscopic Double-Layer Repair Versus Bursal Layer-Only Repair: A Randomized Controlled Trial.
+21,25540295,2015,Modified suture-bridge technique to prevent a marginal dog-ear deformity improves structural integrity after rotator cuff repair.
 21,22307079,2012,Clinical and radiographic outcomes after arthroscopic repair of massive rotator cuff tears using a suture bridge technique: assessment of repair integrity on magnetic resonance imaging.
-21,33793365,2021,Arthroscopic Repair of the Hip Abductor Musculotendinous Unit: The Effect of Microfracture on Clinical Outcomes.
 21,21460068,2011,Outcome of rotator cuff repair in large-to-massive tear with pseudoparalysis: a comparative study with propensity score matching.
 21,36341899,2022,Effect of Quality of Repair on Clinical and Structural Outcomes of Rotator Cuff Repair.
-21,28146397,2017,A Prospective Randomized Study Comparing the Interference Screw and Suture Anchor Techniques for Biceps Tenodesis.
 21,21737830,2011,Clinical and magnetic resonance imaging results of arthroscopic full-layer repair of bursal-side partial-thickness rotator cuff tears.
-21,32551868,2020,"Maximum Bridging Suture Tension Provides Better Clinical Outcomes in Transosseous-Equivalent Rotator Cuff Repair: A Clinical, Prospective Randomized Comparative Study."
 21,28106463,2017,Long-term Results After Arthroscopic Repair of Isolated Subscapularis Tears.
+21,32551868,2020,"Maximum Bridging Suture Tension Provides Better Clinical Outcomes in Transosseous-Equivalent Rotator Cuff Repair: A Clinical, Prospective Randomized Comparative Study."
 21,32368926,2020,Does the Dog-Ear or Bird-Beak Deformity Remodel After Rotator Cuff Repair?
 21,32663065,2020,Repair Integrity and Retear Pattern After Arthroscopic Medial Knot-Tying After Suture-Bridge Lateral Row Rotator Cuff Repair.
+21,30943087,2019,The Effect of Tendon Delamination on Rotator Cuff Healing.
+21,38179610,2024,Superior Capsular Reconstruction Versus Middle Trapezius Tendon Transfer for Isolated Irreparable Supraspinatus Tendon Tears: Static Versus Dynamic Reconstruction.
 22,26359376,2015,Young Athletes With Quadriceps Femoris Strength Asymmetry at Return to Sport After Anterior Cruciate Ligament Reconstruction Demonstrate Asymmetric Single-Leg Drop-Landing Mechanics.
 22,26276828,2015,Impaired Quadriceps Rate of Torque Development and Knee Mechanics After Anterior Cruciate Ligament Reconstruction With Patellar Tendon Autograft.
 22,34236927,2021,Bilateral Squatting Mechanics Are Associated With Landing Mechanics in Anterior Cruciate Ligament Reconstruction Patients.
@@ -322,11 +322,11 @@ topic,pmid,year,title
 22,37184026,2023,Lower Patellofemoral Joint Contact Force During Side-Step Cutting After Return-to-Sports Clearance Following Anterior Cruciate Ligament Reconstruction.
 22,34339327,2021,"Impaired Lower Extremity Biomechanics, Hip External Rotation Muscle Weakness, and Proximal Femoral Morphology Predict Impaired Single-Leg Squat Performance in People With FAI Syndrome."
 22,34038185,2021,Altered Knee Laxity and Stiffness in Response to a Soccer Match Simulation in Players Returning to Sport Within 12 Months After Anterior Cruciate Ligament Reconstruction.
-22,22879403,2012,No association of time from surgery with functional deficits in athletes after anterior cruciate ligament reconstruction: evidence for objective return-to-sport criteria.
 22,25512664,2015,Altered lower extremity movement variability in female soccer players during side-step cutting after anterior cruciate ligament reconstruction.
-22,23035150,2012,Anterior cruciate ligament reconstruction in adolescent patients: limb asymmetry and functional knee bracing.
+22,22879403,2012,No association of time from surgery with functional deficits in athletes after anterior cruciate ligament reconstruction: evidence for objective return-to-sport criteria.
 22,32374673,2020,Between-Limb Differences in Patellofemoral Joint Forces During Running at 12 to 24 Months After Unilateral Anterior Cruciate Ligament Reconstruction.
 22,28146394,2017,Functional Performance Among Active Female Soccer Players After Unilateral Primary Anterior Cruciate Ligament Reconstruction Compared With Knee-Healthy Controls.
+22,23035150,2012,Anterior cruciate ligament reconstruction in adolescent patients: limb asymmetry and functional knee bracing.
 22,33373534,2021,"Quadriceps Strength Symmetry Does Not Modify Gait Mechanics After Anterior Cruciate Ligament Reconstruction, Rehabilitation, and Return-to-Sport Training."
 22,37212572,2023,"Comparison of Patient-Reported Outcomes, Strength, and Functional Performance in Primary Versus Revision Anterior Cruciate Ligament Reconstruction."
 23,24944295,2014,Deficits in glenohumeral passive range of motion increase risk of elbow injury in professional baseball pitchers: a prospective study.
@@ -350,15 +350,15 @@ topic,pmid,year,title
 24,24275860,2014,Relationship between isokinetic strength and tibiofemoral joint space width changes after anterior cruciate ligament reconstruction.
 24,28644677,2017,Young Athletes After Anterior Cruciate Ligament Reconstruction With Single-Leg Landing Asymmetries at the Time of Return to Sport Demonstrate Decreased Knee Function 2 Years Later.
 24,26460100,2015,Are Muscle Strength and Function of the Uninjured Lower Limb Weakened After Anterior Cruciate Ligament Injury? Two-Year Follow-up After Reconstruction.
-24,28749699,2017,Patellofemoral Joint Loads During Running at the Time of Return to Sport in Elite Athletes With ACL Reconstruction.
 24,25318940,2014,Knee contact force asymmetries in patients who failed return-to-sport readiness criteria 6 months after anterior cruciate ligament reconstruction.
+24,28749699,2017,Patellofemoral Joint Loads During Running at the Time of Return to Sport in Elite Athletes With ACL Reconstruction.
 24,25062662,2014,Knee moment and shear force are correlated with femoral tunnel orientation after single-bundle anterior cruciate ligament reconstruction.
 24,34343030,2021,Longitudinal Changes of Patellar Alignment Before and After Anterior Cruciate Ligament Reconstruction With Hamstring Autograft.
-24,35914270,2022,Bilateral Alterations in Isokinetic Strength and Knee Biomechanics During Side-Cutting 1 Year After Unilateral ACL Reconstruction.
 24,23562809,2013,Gait patterns differ between ACL-reconstructed athletes who pass return-to-sport criteria and those who fail.
-24,28419809,2017,Knee Biomechanics During Jogging After Arthroscopic Partial Meniscectomy: A Longitudinal Study.
-24,38476007,2024,Hamstring Tendon Autograft Is Associated With Increased Knee Valgus Moment After Anterior Cruciate Ligament Reconstruction: A Biomechanical Analysis.
+24,35914270,2022,Bilateral Alterations in Isokinetic Strength and Knee Biomechanics During Side-Cutting 1 Year After Unilateral ACL Reconstruction.
 24,39876616,2025,Quantifying Muscle Volume Deficits Among 38 Lower Extremity Muscles in Collegiate Football Athletes After Anterior Cruciate Ligament Reconstruction.
+24,38476007,2024,Hamstring Tendon Autograft Is Associated With Increased Knee Valgus Moment After Anterior Cruciate Ligament Reconstruction: A Biomechanical Analysis.
+24,27881382,2017,Early Changes in Knee Center of Rotation During Walking After Anterior Cruciate Ligament Reconstruction Correlate With Later Changes in Patient-Reported Outcomes.
 25,23982400,2014,Femoroacetabular impingement in athletes: current concepts.
 25,23649008,2013,Degenerative joint disease of the acromioclavicular joint: a review.
 25,24623276,2014,"Meniscal root tears: significance, diagnosis, and treatment."
@@ -407,33 +407,33 @@ topic,pmid,year,title
 28,38385189,2024,Quantitative Magnetic Resonance Imaging of Lateral Compartment Articular Cartilage After Lateral Extra-articular Tenodesis.
 28,32915640,2020,Quantitative Assessment of In Vivo Human Anterior Cruciate Ligament Autograft Remodeling: A 3-Dimensional UTE-T2* Imaging Study.
 28,28402758,2017,The Graft Bending Angle Can Affect Early Graft Healing After Anterior Cruciate Ligament Reconstruction: In Vivo Analysis With 2 Years' Follow-up.
-28,39972523,2025,Serial Changes in Muscle Strength and Dynamic Balance After Lateral Meniscal Allograft Transplantation: A Retrospective Cohort Study of 55 Patients.
 28,32667267,2020,Patellar Malalignment Is Associated With Patellofemoral Lesions and Cartilage Relaxation Times After Hamstring Autograft Anterior Cruciate Ligament Reconstruction.
 28,29293364,2018,Cartilage Subsurface Changes to Magnetic Resonance Imaging UTE-T2* 2 Years After Anterior Cruciate Ligament Reconstruction Correlate With Walking Mechanics Associated With Knee Osteoarthritis.
-28,36259724,2022,Effects of Initial Graft Tension and Patient Sex on Knee Osteoarthritis Outcomes After ACL Reconstruction: A Randomized Controlled Clinical Trial With 10- to 12-Year Follow-up.
 28,23104606,2012,Do cartilage repair procedures prevent degenerative meniscus changes?: longitudinal t1ρ and morphological evaluation with 3.0-T MRI.
-28,25681503,2015,Tibial and Femoral Tunnel Changes After ACL Reconstruction: A Prospective 2-Year Longitudinal MRI Study.
 28,28575639,2017,Matrix Production Affects MRI Outcomes After Matrix-Associated Autologous Chondrocyte Transplantation in the Knee.
+28,25681503,2015,Tibial and Femoral Tunnel Changes After ACL Reconstruction: A Prospective 2-Year Longitudinal MRI Study.
 28,30481047,2019,Comparison of F18-Fluorodeoxyglucose Positron Emission Tomography/Computed Tomography and Dynamic Contrast-Enhanced Magnetic Resonance Imaging as Markers of Graft Viability in Anterior Cruciate Ligament Reconstruction.
-28,30063401,2018,Graft Hypertrophy After Third-Generation Autologous Chondrocyte Implantation Has No Correlation With Reduced Cartilage Quality: Matched-Pair Analysis Using T2-Weighted Mapping.
-28,38343192,2024,MRI Assessment of Tendon Graft After Lateral Ankle Ligament Reconstruction: Does Ligamentization Exist?
 28,28460192,2017,Proton Density Fat-Fraction of Rotator Cuff Muscles Is Associated With Isometric Strength 10 Years After Rotator Cuff Repair: A Quantitative Magnetic Resonance Imaging Study of the Shoulder.
+28,30063401,2018,Graft Hypertrophy After Third-Generation Autologous Chondrocyte Implantation Has No Correlation With Reduced Cartilage Quality: Matched-Pair Analysis Using T2-Weighted Mapping.
 28,37183998,2023,Does the dGEMRIC Index Recover 3 Years After Surgical FAI Correction and an Initial dGEMRIC Decrease at 1-Year Follow-up? A Controlled Prospective Study.
+28,38343192,2024,MRI Assessment of Tendon Graft After Lateral Ankle Ligament Reconstruction: Does Ligamentization Exist?
+28,23925576,2013,Articular cartilage lesions increase early cartilage degeneration in knees treated by anterior cruciate ligament reconstruction: T1ρ mapping evaluation and 1-year follow-up.
+28,21285442,2011,Articular cartilage changes in patients with osteoarthritis after osteotomy.
 29,34623942,2021,Association of Preoperative Tibial Varus Deformity With Joint Line Orientation and Clinical Outcome After Open-Wedge High Tibial Osteotomy for Medial Compartment Osteoarthritis: A Propensity Score-Matched Analysis.
 29,31765235,2020,A High-Grade J Sign Is More Likely to Yield Higher Postoperative Patellar Laxity and Residual Maltracking in Patients With Recurrent Patellar Dislocation Treated With Derotational Distal Femoral Osteotomy.
 29,35722821,2022,Avoiding Overcorrection to Increase Patient Satisfaction After Open Wedge High Tibial Osteotomy.
 29,40230218,2025,Effect of Slope-Reducing Tibial Osteotomy With Primary Anterior Cruciate Ligament Reconstruction on Clinical and Radiological Results in Patients With a Steep Posterior Tibial Slope and Excessive Anterior Tibial Subluxation: Propensity Score Matching With a Minimum 2-Year Follow-up.
 29,33793351,2021,The Fate of Bone Marrow Lesions After Open Wedge High Tibial Osteotomy: A Comparison Between Knees With Primary Osteoarthritis and Subchondral Insufficiency Fractures.
-29,38910353,2024,Clinical and Radiological Outcomes of Medial Meniscal Allograft Transplantation Combined With Realignment Surgery.
-29,33180556,2021,Medial Patellofemoral Ligament Reconstruction With or Without Derotational Distal Femoral Osteotomy in Treating Recurrent Patellar Dislocation With Increased Femoral Anteversion: A Retrospective Comparative Study.
-29,36629434,2023,Clinical Effect of Isolated Lateral Closing Wedge Distal Femoral Osteotomy Compared to Medial Opening Wedge High Tibial Osteotomy for the Correction of Varus Malalignment: A Propensity Score-Matched Analysis.
 29,34854734,2022,Joint Line Obliquity Does Not Affect the Outcomes of Opening Wedge High Tibial Osteotomy at an Average 10-Year Follow-up.
-29,39754416,2025,The Effects of Inaccurate Femoral Tunnel Placement During Medial Patellofemoral Ligament Reconstruction on Midterm Clinical Outcomes in Treatment of Recurrent Patellar Dislocation.
+29,38910353,2024,Clinical and Radiological Outcomes of Medial Meniscal Allograft Transplantation Combined With Realignment Surgery.
+29,36629434,2023,Clinical Effect of Isolated Lateral Closing Wedge Distal Femoral Osteotomy Compared to Medial Opening Wedge High Tibial Osteotomy for the Correction of Varus Malalignment: A Propensity Score-Matched Analysis.
+29,33180556,2021,Medial Patellofemoral Ligament Reconstruction With or Without Derotational Distal Femoral Osteotomy in Treating Recurrent Patellar Dislocation With Increased Femoral Anteversion: A Retrospective Comparative Study.
 29,39129248,2024,Outcomes of Medial Closing-Wedge Distal Femoral Osteotomy for Femoral- and Tibial-Based Valgus Deformity.
 29,35762976,2022,Effect of the Inverted V-Shaped Osteotomy on Patellofemoral Joint and Tibial Morphometry as Compared With the Medial Opening Wedge High Tibial Osteotomy.
 29,33090892,2020,Rotational Changes in the Tibia After High Tibial Valgus Osteotomy: A Comparative Study of Lateral Closing Versus Medial Opening Wedge Osteotomy.
 29,40815851,2025,Long-term Outcomes of ACL Reconstruction and Posterior Tibial Slope Correction: A 20-Year Retrospective Analysis.
 29,31157981,2019,Effect of Medial Open-Wedge High Tibial Osteotomy on the Patellofemoral Joint According to Postoperative Realignment.
+29,39876586,2025,Association Between Joint Line Convergence Angle and Patient-Reported Outcomes of Opening-Wedge High Tibial Osteotomy.
 31,27793803,2017,Biomechanical Effects of an Injury Prevention Program in Preadolescent Female Soccer Athletes.
 31,29281799,2018,Age Influences Biomechanical Changes After Participation in an Anterior Cruciate Ligament Injury Prevention Program.
 31,24595401,2014,"Comparison of landing biomechanics between male and female dancers and athletes, part 2: Influence of fatigue and implications for anterior cruciate ligament injury."
@@ -451,16 +451,16 @@ topic,pmid,year,title
 31,30091937,2018,Age-Dependent Patellofemoral Pain: Hip and Knee Risk Landing Profiles in Prepubescent and Postpubescent Female Athletes.
 32,34161178,2021,Increased Posterior Tibial Slope Is Associated With Greater Risk of Graft Roof Impingement After Anatomic Anterior Cruciate Ligament Reconstruction.
 32,36412535,2023,Association of Elevated Posterior Tibial Slope With Revision Anterior Cruciate Ligament Graft Failure in a Matched Cohort Analysis.
-32,32866043,2020,Steep Posterior Tibial Slope and Excessive Anterior Tibial Translation Are Predictive Risk Factors of Primary Anterior Cruciate Ligament Reconstruction Failure: A Case-Control Study With Prospectively Collected Data.
 32,37092733,2023,Association Between Anterior Tibial Subluxation of Lateral Compartment and High-Grade Knee Laxity in Patients With Anterior Cruciate Ligament Deficiency.
+32,32866043,2020,Steep Posterior Tibial Slope and Excessive Anterior Tibial Translation Are Predictive Risk Factors of Primary Anterior Cruciate Ligament Reconstruction Failure: A Case-Control Study With Prospectively Collected Data.
 32,33617287,2021,Coronal Lateral Collateral Ligament Sign: A Novel Magnetic Resonance Imaging Sign for Identifying Anterior Cruciate Ligament-Deficient Knees in Adolescents and Summarizing the Extent of Anterior Tibial Translation and Femorotibial Internal Rotation.
-32,27159288,2016,Increased Medial Meniscal Slope Is Associated With Greater Risk of Ramp Lesion in Noncontact Anterior Cruciate Ligament Injury.
-32,28298053,2017,Passive Anterior Tibial Subluxation in the Setting of Anterior Cruciate Ligament Injuries: A Comparative Analysis of Ligament-Deficient States.
 32,36779576,2023,Effect of Anterolateral Ligament Status and Inherent Knee Anatomy on Anterior Tibial Subluxation of the Lateral Compartment After Acute Anterior Cruciate Ligament Injury: A Cohort Study Based on MRI Analysis.
+32,28298053,2017,Passive Anterior Tibial Subluxation in the Setting of Anterior Cruciate Ligament Injuries: A Comparative Analysis of Ligament-Deficient States.
+32,27159288,2016,Increased Medial Meniscal Slope Is Associated With Greater Risk of Ramp Lesion in Noncontact Anterior Cruciate Ligament Injury.
 32,36412925,2023,The Clinical Application of Machine Learning Models for Risk Analysis of Ramp Lesions in Anterior Cruciate Ligament Injuries.
-32,32058797,2020,Lateral Meniscus Posterior Root Lesion Influences Anterior Tibial Subluxation of the Lateral Compartment in Extension After Anterior Cruciate Ligament Injury.
 32,32407133,2020,Medial Meniscal Posterior Horn Tears Are Associated With Increased Posterior Tibial Slope: A Case-Control Study.
 32,33523723,2021,Posterior Tibial Slope in Patients Undergoing Anterior Cruciate Ligament Reconstruction With Patellar Tendon Autograft: Analysis of Subsequent ACL Graft Tear or Contralateral ACL Tear.
+32,32058797,2020,Lateral Meniscus Posterior Root Lesion Influences Anterior Tibial Subluxation of the Lateral Compartment in Extension After Anterior Cruciate Ligament Injury.
 32,30193083,2018,Greater Laxity in the Anterior Cruciate Ligament-Injured Knee Carries a Higher Risk of Postreconstruction Pivot Shift: Intraoperative Measurements With a Navigation System.
 32,24553814,2014,Posterior tibial slope influences static anterior tibial translation in anterior cruciate ligament reconstruction: a minimum 2-year follow-up study.
 32,38362610,2024,Increased Posterior Tibial Slope Is Associated With Increased Risk of Meniscal Root Tears: A Systematic Review.
@@ -472,13 +472,13 @@ topic,pmid,year,title
 33,34101519,2021,Clinical Relevance of Persistent Off-Track Hill-Sachs Lesion After Arthroscopic Latarjet Procedure.
 33,32813567,2020,"An Arthroscopic ""Inlay"" Bristow Procedure With Suture Button Fixation for the Treatment of Recurrent Anterior Glenohumeral Instability: 3-Year Follow-up."
 33,36468855,2023,Clinical and Radiological Outcomes in Patients With Anterior Shoulder Instability and Glenoid Bone Loss after Arthroscopic Free Bone Block Combined With Dynamic Anterior Stabilization.
-33,22915480,2012,The evaluation of arthroscopic remplissage by high-resolution magnetic resonance imaging.
 33,29672132,2018,Remplissage Versus Modified Latarjet for Off-Track Hill-Sachs Lesions With Subcritical Glenoid Bone Loss.
 33,35244488,2022,Bone Fragment Resorption and Clinical Outcomes of Traumatic Bony Bankart Lesion Treated With Arthroscopic Repair Versus Open Latarjet.
+33,22915480,2012,The evaluation of arthroscopic remplissage by high-resolution magnetic resonance imaging.
 33,36178161,2022,Arthroscopic Posterior Articular Coverage and Shift (PACS) Procedure for Treatment of Preosteoarthritic Constitutional Static Posterior Shoulder Instability (Type C1).
-33,31765231,2020,Modified Arthroscopic Latarjet Procedure: Suture-Button Fixation Achieves Excellent Remodeling at 3-Year Follow-up.
+33,29879363,2018,Borderline Glenoid Bone Defect in Anterior Shoulder Instability: Latarjet Procedure Versus Bankart Repair.
 33,38590203,2024,Clinical Outcomes and Graft Resorption After Metal-Free Bone Block Suture Tape Cerclage Fixation for Recurrent Anterior Shoulder Instability: A Computed Tomography Analysis.
-33,25504843,2015,Outcomes of arthroscopic Hill-Sachs remplissage and anterior Bankart repair: a retrospective controlled study including ultrasound evaluation of posterior capsulotenodesis and infraspinatus strength assessment.
+33,31765231,2020,Modified Arthroscopic Latarjet Procedure: Suture-Button Fixation Achieves Excellent Remodeling at 3-Year Follow-up.
 34,41170921,2025,Anterior Cruciate Ligament Force Is Reduced by Anteromedial Reconstructions That Mimic the Role of Deep Medial Collateral Ligament.
 34,38819001,2024,"Load Sharing of the Deep and Superficial Medial Collateral Ligaments, the Effect of a Partial Superficial Medial Collateral Injury, and Implications on ACL Load."
 34,35604117,2022,The Control of Anteromedial Rotatory Instability Is Improved With Combined Flat sMCL and Anteromedial Reconstruction.
@@ -489,26 +489,26 @@ topic,pmid,year,title
 34,38551132,2024,A Comparative Biomechanical Study of Alternative Medial Collateral Ligament Reconstruction Techniques.
 34,28027653,2017,Biomechanical Comparison of Anterolateral Procedures Combined With Anterior Cruciate Ligament Reconstruction.
 34,39360333,2024,A Flat Reconstruction of the Medial Collateral Ligament and Anteromedial Structures Restores Native Knee Kinematics: A Biomechanical Robotic Investigation.
-34,34110933,2021,"Evaluation of the Intact Anterior Talofibular and Calcaneofibular Ligaments, Injuries, and Repairs With and Without Augmentation: A Biomechanical Robotic Study."
 34,26093007,2015,Biomechanical analysis of simulated clinical testing and reconstruction of the anterolateral ligament of the knee.
 34,35503457,2022,A Triple-Strand Anatomic Medial Collateral Ligament Reconstruction Restores Knee Stability More Completely Than a Double-Strand Reconstruction: A Biomechanical Study In Vitro.
-34,35511430,2022,Medial Collateral Ligament Reconstruction for Anteromedial Instability of the Knee: A Biomechanical Study In Vitro.
 34,38343294,2024,The Effect of Varying Sizes of Ramp Lesions in the ACL-Deficient and Reconstructed Knee: A Biomechanical Robotic Investigation.
+34,35511430,2022,Medial Collateral Ligament Reconstruction for Anteromedial Instability of the Knee: A Biomechanical Study In Vitro.
+34,40371817,2025,Optimizing the Control of Anteromedial Rotatory Knee Instability: A Biomechanical Validation of Different Anteromedial Reconstruction Techniques.
 35,39748789,2025,Reconstruction of the Superior Capsule Using Peroneus Longus Tendon Graft Combined With Transposition of Biceps Tendon for Irreparable Massive Rotator Cuff Tears.
 35,40376923,2025,Arthroscopic Superior Capsule Reconstruction With Combined Fascia Lata Autograft Augmented With Either LARS Ligament or Polypropylene Mesh Synthetic Scaffold Patch Graft: A Comparison of Techniques With a Minimum 2-Year Follow-up for the Treatment of Irreparable Rotator Cuff Tears.
 35,28820278,2017,Does Additional Biceps Augmentation Improve Rotator Cuff Healing and Clinical Outcomes in Anterior L-Shaped Rotator Cuff Tears? Clinical Comparisons With Arthroscopic Partial Repair.
 35,23104608,2012,Arthroscopic single-row modified mason-allen repair versus double-row suture bridge reconstruction for supraspinatus tendon tears: a matched-pair analysis.
-35,32267730,2020,Superior Capsular Reconstruction With the Long Head of the Biceps Autograft Prevents Infraspinatus Retear in Massive Posterosuperior Retracted Rotator Cuff Tears.
 35,23108636,2012,Arthroscopic repair of concomitant type II SLAP lesions in large to massive rotator cuff tears: comparison with biceps tenotomy.
+35,32267730,2020,Superior Capsular Reconstruction With the Long Head of the Biceps Autograft Prevents Infraspinatus Retear in Massive Posterosuperior Retracted Rotator Cuff Tears.
 35,40249268,2025,Outcomes of Latissimus Dorsi Tendon Transfer for Posterosuperior Massive Rotator Cuff Tears and Failed Rotator Cuff Repair.
 35,24634447,2014,The benefit of synthetic versus biological patch augmentation in the repair of posterosuperior massive rotator cuff tears: a 3-year follow-up study.
 35,26646515,2016,Surgical Results of Delaminated Rotator Cuff Repair Using Suture-Bridge Technique With All-Layers or Bursal Layer-Only Repair.
 35,37260275,2023,Clinical and Radiological Outcomes of Arthroscopic Superior Capsular Reconstruction Versus Primary Rotator Cuff Repair in Massive Rotator Cuff Tears: A Propensity Score-Matched Study.
 35,20551285,2010,Treatment of biceps tendon lesions in the setting of rotator cuff tears: prospective cohort study of tenotomy versus tenodesis.
-35,34520255,2021,Transtendon Suture Bridge Repair of Both-Sided Partial-Thickness Rotator Cuff Tears: Midterm Outcomes.
-35,29879363,2018,Borderline Glenoid Bone Defect in Anterior Shoulder Instability: Latarjet Procedure Versus Bankart Repair.
-35,25201442,2014,Arthroscopic suprapectoral and open subpectoral biceps tenodesis: a comparison of minimum 2-year clinical outcomes.
-35,25086065,2014,Platelet-rich plasma in rotator cuff repair: a prospective randomized study.
+35,26657259,2016,Arthroscopic Stabilization of Chronic Acromioclavicular Joint Dislocations: Triple- Versus Single-Bundle Reconstruction.
+35,18443279,2008,Bridging the gap in immobile massive rotator cuff tears: augmentation using the tenotomized biceps.
+35,31298927,2019,Osteochondral Autologous Transplantation Versus Dorsal Closing Wedge Metatarsal Osteotomy for the Treatment of Freiberg Infraction in Athletes: A Randomized Controlled Study With 3-Year Follow-up.
+35,34633206,2022,Clinical and Functional Outcomes by Graft Type in Superior Capsular Reconstruction: A Systematic Review and Meta-analysis.
 36,24573571,2014,Intraobserver and interobserver agreement in the classification and treatment of midshaft clavicle fractures.
 36,21257844,2011,Can magnetic resonance imaging predict posterior drawer laxity at the time of surgery in patients with knee dislocation or multiple-ligament knee injury?
 36,27159302,2016,Novel Arthroscopic Classification of Osteochondritis Dissecans of the Knee: A Multicenter Reliability Study.
@@ -562,66 +562,65 @@ topic,pmid,year,title
 39,32255666,2020,Influence of Varus Alignment on Survivorship After Lateral Meniscal Allograft Transplantation.
 39,27558809,2017,Pullout Fixation of Posterior Medial Meniscus Root Tears: Correlation Between Meniscus Extrusion and Midterm Clinical Results.
 39,37975518,2023,Early Graft Tear As a Major Risk Factor for the Clinical Failure of Lateral Meniscal Allograft Transplantation.
-39,36197080,2022,Effect of ICRS Lesion Grade on Graft Survival After Medial Meniscal Allograft Transplantation: MRI-Based Objective Evaluation.
 39,25117726,2015,Does decreased meniscal thickness affect surgical outcomes after medial meniscectomy?
-39,19966103,2010,Midterm outcomes after meniscal allograft transplantation: comparison of cases with extrusion versus without extrusion.
 39,31469576,2019,Outcomes More Than 2 Years After Meniscal Repair for Radial/Flap Tears of the Posterior Lateral Meniscus Combined With Anterior Cruciate Ligament Reconstruction.
+39,36197080,2022,Effect of ICRS Lesion Grade on Graft Survival After Medial Meniscal Allograft Transplantation: MRI-Based Objective Evaluation.
+39,19966103,2010,Midterm outcomes after meniscal allograft transplantation: comparison of cases with extrusion versus without extrusion.
 39,33560864,2021,Meniscal Deficiency Period and High Body Mass Index Are Preoperative Risk Factors for Joint Space Narrowing After Meniscal Allograft Transplantation.
-39,31287714,2019,Degree of Preoperative Subchondral Bone Marrow Lesion Is Associated With Postoperative Outcome After Medial Opening Wedge High Tibial Osteotomy.
 39,25690626,2015,An osteophyte in the tibial plateau is a risk factor for allograft extrusion after meniscus allograft transplantation.
+39,31287714,2019,Degree of Preoperative Subchondral Bone Marrow Lesion Is Associated With Postoperative Outcome After Medial Opening Wedge High Tibial Osteotomy.
 40,24124198,2014,Preferential loading of the ACL compared with the MCL during landing: a novel in sim approach yields the multiplanar mechanism of dynamic valgus during ACL injuries.
 40,23144366,2013,Clinically relevant injury patterns after an anterior cruciate ligament injury provide insight into injury mechanisms.
 40,23460331,2013,Anterior cruciate ligament fatigue failures in knees subjected to repeated simulated pivot landings.
 40,31219708,2019,Frontal Plane Loading Characteristics of Medial Collateral Ligament Strain Concurrent With Anterior Cruciate Ligament Failure.
 40,27159285,2016,Strain Response of the Anterior Cruciate Ligament to Uniplanar and Multiplanar Loads During Simulated Landings: Implications for Injury Mechanism.
-40,25245132,2014,Does limited internal femoral rotation increase peak anterior cruciate ligament strain during a simulated pivot landing?
 40,26122384,2015,Risk of anterior cruciate ligament fatigue failure is increased by limited internal femoral rotation during in vitro repeated pivot landings.
-40,31150273,2019,Multiplanar Loading of the Knee and Its Influence on Anterior Cruciate Ligament and Medial Collateral Ligament Strain During Simulated Landings and Noncontact Tears.
+40,25245132,2014,Does limited internal femoral rotation increase peak anterior cruciate ligament strain during a simulated pivot landing?
 40,21487121,2011,Cartilage pressure distributions provide a footprint to define female anterior cruciate ligament injury mechanisms.
 40,26150588,2015,Relative strain in the anterior cruciate ligament and medial collateral ligament during simulated jump landing and sidestep cutting tasks: implications for injury risk.
+40,31150273,2019,Multiplanar Loading of the Knee and Its Influence on Anterior Cruciate Ligament and Medial Collateral Ligament Strain During Simulated Landings and Noncontact Tears.
 40,29864374,2018,Validation of Noncontact Anterior Cruciate Ligament Tears Produced by a Mechanical Impact Simulator Against the Clinical Presentation of Injury.
 40,19204361,2009,Inhibition of anterior tibial translation or axial tibial rotation prevents anterior cruciate ligament failure during impact compression.
 40,22223717,2012,What strains the anterior cruciate ligament during a pivot landing?
-40,38164678,2024,Medial Meniscus Posterior Root Tears Lead to Changes in Joint Contact Mechanics at Low Flexion Angles During Simulated Gait.
 40,24275863,2014,Diagnostic value of knee arthrometry in the prediction of anterior cruciate ligament strain during landing.
-41,26957218,2016,Risk of Noncontact Anterior Cruciate Ligament Injuries Is Not Associated With Slope and Concavity of the Tibial Plateau in Recreational Alpine Skiers: A Magnetic Resonance Imaging-Based Case-Control Study of 121 Patients.
+40,21917612,2012,Morphologic characteristics help explain the gender difference in peak anterior cruciate ligament strain during a simulated pivot landing.
 41,19846692,2010,Shallow medial tibial plateau and steep medial and lateral tibial slopes: new risk factors for anterior cruciate ligament injuries.
-41,36440714,2023,The Predicted Position of the Knee Near the Time of ACL Rupture Is Similar Between 2 Commonly Observed Patterns of Bone Bruising on MRI.
-41,32667272,2020,Sex Differences in Anatomic Features Linked to Anterior Cruciate Ligament Injuries During Skeletal Growth and Maturation.
+41,26957218,2016,Risk of Noncontact Anterior Cruciate Ligament Injuries Is Not Associated With Slope and Concavity of the Tibial Plateau in Recreational Alpine Skiers: A Magnetic Resonance Imaging-Based Case-Control Study of 121 Patients.
 41,24866891,2014,Relationship Between the Risk of Suffering a First-Time Noncontact ACL Injury and Geometry of the Femoral Notch and ACL: A Prospective Cohort Study With a Nested Case-Control Analysis.
 41,24590006,2014,"Increased slope of the lateral tibial plateau subchondral bone is associated with greater risk of noncontact ACL injury in females but not in males: a prospective cohort study with a nested, matched case-control analysis."
+41,36440714,2023,The Predicted Position of the Knee Near the Time of ACL Rupture Is Similar Between 2 Commonly Observed Patterns of Bone Bruising on MRI.
+41,32667272,2020,Sex Differences in Anatomic Features Linked to Anterior Cruciate Ligament Injuries During Skeletal Growth and Maturation.
 41,37310177,2023,Development of Anatomic Risk Factors for ACL Injuries: A Comparison Between ACL-Injured Knees and Matched Controls.
 41,30657705,2019,"Steep Posterior Tibial Slope, Anterior Tibial Subluxation, Deep Posterior Lateral Femoral Condyle, and Meniscal Deficiency Are Common Findings in Multiple Anterior Cruciate Ligament Failures: An MRI Case-Control Study."
-41,27311413,2016,Femoroacetabular Impingement Is Associated With Sports-Related Posterior Hip Instability in Adolescents: A Matched-Cohort Study.
-41,37924211,2023,Comparison of Size of Posterior Tibial Slope and Medial Tibial Depth in Patients With an Isolated Meniscal Tear Requiring Surgery and Matched Uninjured Controls.
-41,37641845,2023,MRI Analysis of Knee Bony Morphology Variations in Children and Adolescents With Lateral Discoid Meniscus Compared With Asymptomatic Healthy Controls.
-41,39989175,2025,Increased Tibial Tubercle-Trochlear Groove Distance and Sulcus Angle Are Associated With Patellar Osteochondritis Dissecans in Pediatric Patients.
 41,27514738,2016,Geometric Risk Factors Associated With Noncontact Anterior Cruciate Ligament Graft Rupture.
+41,25583759,2015,Combined anatomic factors predicting risk of anterior cruciate ligament injury for males and females.
 41,21285443,2011,Sagittal alignment of the knee and its relationship to noncontact anterior cruciate ligament injuries.
-41,23136177,2013,Magnetic resonance imaging analysis of rotational alignment in patients with patellar dislocations.
+41,20489214,2010,Association of noncontact anterior cruciate ligament injury with presence and thickness of a bony ridge on the anteromedial aspect of the femoral intercondylar notch.
+41,34846175,2022,The Lateral Femoral Condyle Index Is Not a Risk Factor for Primary Noncontact Anterior Cruciate Ligament Injury.
+41,34236929,2021,Association of Geometric Characteristics of Knee Anatomy (Alpha Angle and Intercondylar Notch Type) With Noncontact ACL Injury.
+41,29028449,2017,Geometric Characteristics of the Knee Are Associated With a Noncontact ACL Injury to the Contralateral Knee After Unilateral ACL Injury in Young Female Athletes.
 42,20028847,2010,Prospective evaluation of arthroscopic bankart repairs for anterior instability.
 42,23024151,2012,Outcomes of arthroscopic repair of panlabral tears of the glenohumeral joint.
 42,23804588,2013,Arthroscopic capsulolabral reconstruction for posterior instability of the shoulder: a prospective study of 200 shoulders.
 42,19229044,2009,Isolated type II superior labral anterior posterior lesions: age-related outcome of arthroscopic fixation.
-42,21441419,2011,Outcomes of revision arthroscopic type II superior labral anterior posterior repairs.
 42,17519440,2007,Arthroscopic capsulolabral reconstruction of the type VIII superior labrum anterior posterior lesion: mean 2-year follow-up on 13 shoulders.
+42,21441419,2011,Outcomes of revision arthroscopic type II superior labral anterior posterior repairs.
 42,25053696,2014,Subpectoral biceps tenodesis for the treatment of type II and IV superior labral anterior and posterior lesions.
 42,16567458,2006,Arthroscopic capsulolabral reconstruction for posterior instability of the shoulder: a prospective study of 100 shoulders.
 42,17244898,2007,Revision of failed arthroscopic bankart repairs.
 42,35983962,2022,"Arthroscopic Posterior Labral Repair in Active-Duty Military Patients: A Reliable Solution for an At-Risk Population, Regardless of Anchor Type."
 42,34898288,2022,Outcomes of 270° Labral Repair for Combined Shoulder Instability in Active-Duty Military Patients: A Retrospective Study.
-42,23605223,2013,Outcomes of repeat revision anterior cruciate ligament reconstruction.
 42,19364887,2009,Arthroscopic treatment of concomitant superior labral anterior posterior (SLAP) lesions and rotator cuff tears in patients over the age of 45 years.
-42,18319351,2008,Arthroscopic repair of isolated meniscal tears in patients 18 years and younger.
 42,31513452,2019,Long-term Results of the Open Latarjet Procedure for Recurrent Anterior Shoulder Instability in Patients Older Than 40 Years.
+42,28696789,2017,Arthroscopic Knot Removal for Failed Superior Labrum Anterior-Posterior Repair Secondary to Knot-Induced Pain.
+42,19752204,2010,The long-term outcome of recurrent defects after rotator cuff repair.
 43,23576684,2013,Operative management of partial-thickness tears of the proximal hamstring muscles in athletes.
 43,31634433,2019,Functional Results and Outcomes After Repair of Partial Proximal Hamstring Avulsions at Midterm Follow-up.
 43,25790837,2015,Surgical excision of posttraumatic ossifications at the proximal hamstrings in young athletes: technique and outcomes.
 43,40371751,2025,Long-term Outcomes of Partial Proximal Hamstring Avulsion Repair: Mean 10-Year Follow-up.
 43,22869623,2012,Clinical and magnetic resonance imaging outcomes after surgical repair of complete proximal hamstring ruptures: does the tendon heal?
-43,23408590,2013,Effectiveness of a selective partial adductor release for chronic adductor-related groin pain in professional athletes.
-43,20351198,2010,Distal semitendinosus ruptures in elite-level athletes: low success rates of nonoperative treatment.
 43,25404617,2015,"Timing of surgery for complete proximal hamstring avulsion injuries: successful clinical outcomes at 6 weeks, 6 months, and after 6 months of injury."
+43,20351198,2010,Distal semitendinosus ruptures in elite-level athletes: low success rates of nonoperative treatment.
 43,18055919,2008,Surgical treatment of acute versus chronic complete proximal hamstring ruptures: results of a new allograft technique for chronic reconstructions.
 43,32736504,2020,Surgical Repair of Distal Musculotendinous T Junction Injuries of the Biceps Femoris.
 43,24699851,2014,"Functional Outcomes and Return to Sports After Acute Repair, Chronic Repair, and Allograft Reconstruction for Proximal Hamstring Ruptures."
@@ -629,36 +628,37 @@ topic,pmid,year,title
 43,32667273,2020,"Acute Surgical Repair of Complete, Nonavulsion Proximal Semimembranosus Injuries in Professional Athletes."
 43,32603235,2020,Musculotendinous Junction Injuries of the Proximal Biceps Femoris: A Prospective Study of 64 Patients Treated Surgically.
 43,20522825,2010,Posterior thigh muscle injuries in elite track and field athletes.
+43,21705650,2011,Chronic tears of the reflected head of the rectus femoris: results of operative treatment.
 44,25269655,2014,Modified transtibial versus anteromedial portal technique in anatomic single-bundle anterior cruciate ligament reconstruction: comparison of femoral tunnel position and clinical results.
 44,33830836,2021,Effect of Tibial Tunnel Placement Using the Lateral Meniscus as a Landmark on Clinical Outcomes of Anatomic Single-Bundle Anterior Cruciate Ligament Reconstruction.
-44,28753397,2017,Lateral Meniscal Allograft Transplant via a Medial Approach Leads to Less Extrusion.
 44,20139333,2010,Tunnel position and relationship to postoperative knee laxity after double-bundle anterior cruciate ligament reconstruction with a transtibial technique.
 44,24925143,2014,Factors influencing graft impingement on the wall of the intercondylar notch after anatomic double-bundle anterior cruciate ligament reconstruction.
-44,25670836,2015,Eccentric graft positioning within the femoral tunnel aperture in anatomic double-bundle anterior cruciate ligament reconstruction using the transportal and outside-in techniques.
 44,23982402,2013,Computed tomography analysis of the femoral tunnel position and aperture shape of transportal and outside-in ACL reconstruction: do different anatomic reconstruction techniques create similar femoral tunnels?
-44,29466677,2018,Analysis of Graft Length Change Patterns in Medial Patellofemoral Ligament Reconstruction via a Fluoroscopic Guidance Method.
+44,25670836,2015,Eccentric graft positioning within the femoral tunnel aperture in anatomic double-bundle anterior cruciate ligament reconstruction using the transportal and outside-in techniques.
 44,28972789,2018,A Prospective Evaluation of Femoral Tunnel Placement for Anatomic Anterior Cruciate Ligament Reconstruction Using 3-Dimensional Magnetic Resonance Imaging.
+44,29466677,2018,Analysis of Graft Length Change Patterns in Medial Patellofemoral Ligament Reconstruction via a Fluoroscopic Guidance Method.
 44,19470944,2009,An anatomical and biomechanical comparison of anteromedial and anterolateral approaches for tibial tunnel of posterior cruciate ligament reconstruction: evaluation of the widening effect of the anterolateral approach.
 44,38353108,2024,Incidence of Convergence Between Distally and Anteriorly Oriented ALL Femoral Tunnels and ACL Femoral Tunnels in Combined ACL and ALL Reconstruction: 3-Dimensional Computed Tomography Analysis of 227 Patients.
 44,17878429,2007,Differences in the placement of the tibial tunnel during reconstruction of the anterior cruciate ligament with and without computer-assisted navigation.
 44,33017169,2020,A Hybrid Transtibial Technique Combines the Advantages of Anteromedial Portal and Transtibial Approaches: A Prospective Randomized Controlled Trial.
 44,16556753,2006,Anterior cruciate ligament reconstruction using navigation: a comparative study on 60 patients.
 44,34846220,2022,Femoral Positioning of the Anterolateral Ligament Graft With and Without Ultrasound Location of the Lateral Epicondyle.
+44,23608758,2013,Anatomic double-bundle reconstruction techniques result in graft obliquities that closely mimic the native anterior cruciate ligament anatomy.
 45,27872125,2017,Results of Arthroscopic Bankart Repair for Anterior-Inferior Shoulder Instability at 13-Year Follow-up.
 45,20566721,2010,"Arthroscopic repair of anterior-inferior glenohumeral instability using a portal at the 5:30-o'clock position: analysis of the effects of age, fixation method, and concomitant shoulder injury on surgical outcomes."
 45,20595552,2010,Arthroscopic bankart suture-anchor repair: radiological and clinical outcome at minimum 10 years of follow-up.
-45,40665703,2025,Effect of Preoperative Bone Defect Severity on Results After Latarjet Procedure: A Comparative Cohort of 310 Patients With a Minimum Follow-up of 5 Years.
 45,16902234,2006,Long-term results of arthroscopic Bankart repair with a bioabsorbable tack.
+45,40665703,2025,Effect of Preoperative Bone Defect Severity on Results After Latarjet Procedure: A Comparative Cohort of 310 Patients With a Minimum Follow-up of 5 Years.
 45,25731974,2015,Prevalence of and Risk Factors for Dislocation Arthropathy: Radiological Long-term Outcome of Arthroscopic Bankart Repair in 100 Shoulders at an Average 13-Year Follow-up.
-45,32543877,2020,Are the Classic and the Congruent Arc Latarjet Procedures Equally Effective for the Treatment of Recurrent Shoulder Instability in Athletes?
 45,21803980,2011,Long-term results after arthroscopic shoulder stabilization using suture anchors: an 8- to 10-year follow-up.
-45,28696789,2017,Arthroscopic Knot Removal for Failed Superior Labrum Anterior-Posterior Repair Secondary to Knot-Induced Pain.
-45,39741480,2025,Long-term Clinical and Structural Outcomes of Arthroscopic Superior Capsule Reconstruction for Irreparable Rotator Cuff Tears: 10-Year Follow-up.
+45,32543877,2020,Are the Classic and the Congruent Arc Latarjet Procedures Equally Effective for the Treatment of Recurrent Shoulder Instability in Athletes?
 45,17978001,2007,Long-term outcome of acute versus chronic bony Bankart lesions managed arthroscopically.
 45,21212311,2011,Arthroscopic capsulolabral revision repair for recurrent anterior shoulder instability.
-45,33439041,2021,Long-term Outcome After Nonoperative Treatment for Rockwood I and II Acromioclavicular Joint Injuries.
-45,31411899,2019,Long-term Results of Arthroscopic Rotator Cuff Repair: Initial Tear Size Matters: A Prospective Study on Clinical and Radiological Results at a Minimum Follow-up of 10 Years.
 45,36594485,2023,A 2-Year Follow-up May Not be Enough to Accurately Evaluate Recurrences After Arthroscopic Bankart Repair: A Long-term Assessment of 272 Patients With a Mean Follow-up of 10.5 Years.
+45,19286910,2009,Arthroscopic repair for chronic anterior shoulder instability: a comparative study between patients with Bankart lesions and patients with combined Bankart and superior labral anterior posterior lesions.
+45,21543624,2011,Glenohumeral osteoarthritis after arthroscopic Bankart repair for anterior instability.
+45,36322393,2022,Clinical Outcomes After Arthroscopic Pancapsular Shift for the Treatment of Multidirectional Glenohumeral Instability at a Mean Follow-up of 9 Years.
+45,16902232,2006,Outcomes of stress fractures of the talus.
 46,25596614,2015,Fresh osteochondral allograft transplantation for isolated patellar cartilage injury.
 46,31100008,2019,Osteochondral Allograft Transplantation of the Femoral Condyle Utilizing a Thin Plug Graft Technique.
 46,29360386,2018,Lesion Size Does Not Predict Outcomes in Fresh Osteochondral Allograft Transplantation.
@@ -672,23 +672,23 @@ topic,pmid,year,title
 46,33428427,2021,"Osteochondral Allograft Transplant for Focal Cartilage Defects of the Femoral Condyles: Clinically Significant Outcomes, Failures, and Survival at a Minimum 5-Year Follow-up."
 46,25573390,2015,Fresh osteochondral allograft transplantation for bipolar reciprocal osteochondral lesions of the knee.
 46,28530850,2017,Fresh Osteochondral Allograft Transplantation: Is Graft Storage Time Associated With Clinical Outcomes and Graft Survivorship?
-46,21531864,2011,Autologous chondrocyte implantation in the adolescent knee.
 46,40371749,2025,Osteochondral Allograft and Autograft Transplant for Femoral Head Defects: A Multicenter Study.
-47,30781992,2019,Mild or Borderline Hip Dysplasia: Are We Characterizing Hips With a Lateral Center-Edge Angle Between 18° and 25° Appropriately?
+46,41055105,2025,"Associations Between Tissue Donor Variables and Clinically Significant Outcomes, Reoperations, and Failure After Primary Meniscal Allograft Transplantation."
 47,41164969,2025,Specific Markers of Knee Morphology and Osteochondritis Dissecans of the Medial Femoral Condyle in Pediatric and Adolescent Patients: A Matched Case-Control Study.
-47,31295005,2019,Introducing the Lateral Femoral Condyle Index as a Risk Factor for Anterior Cruciate Ligament Injury.
+47,30781992,2019,Mild or Borderline Hip Dysplasia: Are We Characterizing Hips With a Lateral Center-Edge Angle Between 18° and 25° Appropriately?
 47,27613760,2017,Morphology and Anatomic Patellar Instability Risk Factors in First-Time Traumatic Lateral Patellar Dislocations: A Prospective Magnetic Resonance Imaging Study in Skeletally Immature Children.
+47,31295005,2019,Introducing the Lateral Femoral Condyle Index as a Risk Factor for Anterior Cruciate Ligament Injury.
 47,40503567,2025,Magnetic Resonance Imaging Characteristics of the Iliocapsularis in Hip Microinstability: A Comparative Analysis.
 47,35019732,2022,Individual and Combined Anatomic Risk Factors for the Development of an Anterior Cruciate Ligament Rupture in Men: A Multiple Factor Analysis Case-Control Study.
-47,32520593,2020,Lateral Center-Edge Angle Is Not Predictive of Acetabular Articular Cartilage Surface Area: Anatomic Variation of the Lunate Fossa.
 47,38557261,2024,The Importance of Medial Patellar Shape as a Risk Factor for Recurrent Patellar Dislocation in Adults.
-47,39939854,2025,Radiological Risk Factors for Osteochondral Fractures in Patients With First-Time and Recurrent Patellar Instability: Data From the JUPITER Cohort.
+47,32520593,2020,Lateral Center-Edge Angle Is Not Predictive of Acetabular Articular Cartilage Surface Area: Anatomic Variation of the Lunate Fossa.
 47,32762634,2020,"The Hip Suction Seal, Part I: The Role of Acetabular Labral Height on Hip Distractive Stability."
-47,36476119,2023,Morphological Risk Factors for Posterior Cruciate Ligament Tear and Tibial Avulsion Injuries of the Tibial Plateau and Femoral Condyle.
-47,34710345,2021,Femoral and Tibial Bony Risk Factors for Anterior Cruciate Ligament Injuries Are Present in More Than 50% of Healthy Individuals.
+47,39939854,2025,Radiological Risk Factors for Osteochondral Fractures in Patients With First-Time and Recurrent Patellar Instability: Data From the JUPITER Cohort.
+47,39989175,2025,Increased Tibial Tubercle-Trochlear Groove Distance and Sulcus Angle Are Associated With Patellar Osteochondritis Dissecans in Pediatric Patients.
 47,25201443,2014,Correlation of pelvic incidence with cam and pincer lesions.
-47,37904279,2023,Vertical Stenosis as a Morphological Risk Factor for Anterior Cruciate Ligament Ruptures in Children: A Magnetic Resonance Imaging-Based Comparison.
+47,36476119,2023,Morphological Risk Factors for Posterior Cruciate Ligament Tear and Tibial Avulsion Injuries of the Tibial Plateau and Femoral Condyle.
 47,20713643,2010,Anatomy of lateral patellar instability: trochlear dysplasia and tibial tubercle-trochlear groove distance is more pronounced in women who dislocate the patella.
+47,34710345,2021,Femoral and Tibial Bony Risk Factors for Anterior Cruciate Ligament Injuries Are Present in More Than 50% of Healthy Individuals.
 48,39129267,2024,Association of Serum Biochemical Biomarker Profiles of Joint Tissue Inflammation and Cartilage Metabolism With Posttraumatic Osteoarthritis-Related Symptoms at 12 Months After ACLR.
 48,41055095,2025,Systemic Biomarkers of Chondral Metabolism and Matrix Remodeling After Anterior Cruciate Ligament Reconstruction: A Prospective Study.
 48,29364702,2018,Synovial Fluid Profile at the Time of Anterior Cruciate Ligament Reconstruction and Its Association With Cartilage Matrix Composition 3 Years After Surgery.
@@ -713,12 +713,12 @@ topic,pmid,year,title
 49,24890782,2014,Correlation Between Clinical and Radiological Outcomes After Matrix-Induced Autologous Chondrocyte Implantation in the Femoral Condyles.
 49,23880403,2013,Accelerated weightbearing rehabilitation after matrix-induced autologous chondrocyte implantation in the tibiofemoral joint: early clinical and radiological outcomes.
 49,21257846,2011,Clinical and magnetic resonance imaging-based outcomes to 5 years after matrix-induced autologous chondrocyte implantation to address articular cartilage defects in the knee.
-49,31433670,2019,Increased Chondrocytic Gene Expression Is Associated With Improved Repair Tissue Quality and Graft Survival in Patients After Autologous Chondrocyte Implantation.
 49,39276119,2024,Factors Influencing Long-term Outcomes After Matrix-Induced Autologous Chondrocyte Implantation: Long-term Results at 10 Years.
 49,25784629,2015,Prospective clinical and radiologic evaluation of patellofemoral matrix-induced autologous chondrocyte implantation.
 49,23618699,2013,Factors predictive of outcome 5 years after matrix-induced autologous chondrocyte implantation in the tibiofemoral joint.
 49,27587741,2017,A Prospective Clinical and Radiological Evaluation at 5 Years After Arthroscopic Matrix-Induced Autologous Chondrocyte Implantation.
 49,31765228,2020,Minimum 10-Year Clinical and Radiological Outcomes of a Randomized Controlled Trial Evaluating 2 Different Approaches to Full Weightbearing After Matrix-Induced Autologous Chondrocyte Implantation.
+49,25216496,2014,Degree of preoperative subchondral bone edema is not associated with pain and graft outcomes after matrix-induced autologous chondrocyte implantation.
 50,26646514,2016,Hip Muscle Strength Predicts Noncontact Anterior Cruciate Ligament Injury in Male and Female Athletes: A Prospective Study.
 50,37815055,2023,Elasticity of the Forearm Flexor-Pronator Muscles as a Risk Factor for Medial Elbow Injuries in Young Baseball Players: A Prospective Cohort Study of 314 Players.
 50,31034240,2019,Impaired Core Stability as a Risk Factor for the Development of Lower Extremity Overuse Injuries: A Prospective Cohort Study.
@@ -739,16 +739,16 @@ topic,pmid,year,title
 51,34668795,2021,"Can We Eliminate Opioids After Anterior Cruciate Ligament Reconstruction? A Prospective, Randomized Controlled Trial."
 51,31999469,2020,Reduction of Postoperative Hip Arthroscopy Pain With an Ultrasound-Guided Fascia Iliaca Block: A Prospective Randomized Controlled Trial.
 51,32757999,2020,Prospective Single-Blinded Randomized Controlled Trial Comparing Pericapsular Injection Versus Lumbar Plexus Peripheral Nerve Block for Hip Arthroscopy.
-51,39165152,2024,Cryo-Pneumatic Compression Results in a Significant Decrease in Opioid Consumption After Shoulder Surgery: A Multicenter Randomized Controlled Trial.
 51,27159290,2016,"Liposomal Bupivacaine for Pain Control After Anterior Cruciate Ligament Reconstruction: A Prospective, Double-Blinded, Randomized, Positive-Controlled Trial."
-51,18801944,2009,Knee immobilization for pain control after a hamstring tendon anterior cruciate ligament reconstruction: a randomized clinical trial.
+51,39165152,2024,Cryo-Pneumatic Compression Results in a Significant Decrease in Opioid Consumption After Shoulder Surgery: A Multicenter Randomized Controlled Trial.
 51,35905305,2022,"Buccally Absorbed Cannabidiol Shows Significantly Superior Pain Control and Improved Satisfaction Immediately After Arthroscopic Rotator Cuff Repair: A Placebo-Controlled, Double-Blinded, Randomized Trial."
-51,41164948,2025,A Randomized Controlled Trial of Postoperative Hip Bracing After Arthroscopic Osteoplasty and Labral Repair for Femoroacetabular Impingement Syndrome.
 51,29253346,2018,Do Selective COX-2 Inhibitors Affect Pain Control and Healing After Arthroscopic Rotator Cuff Repair? A Preliminary Study.
-51,31226002,2019,The Perioperative Continuation of Aspirin in Patients Undergoing Arthroscopic Surgery of the Knee.
+51,18801944,2009,Knee immobilization for pain control after a hamstring tendon anterior cruciate ligament reconstruction: a randomized clinical trial.
+51,41164948,2025,A Randomized Controlled Trial of Postoperative Hip Bracing After Arthroscopic Osteoplasty and Labral Repair for Femoroacetabular Impingement Syndrome.
 51,39279257,2024,Effects of Melatonin on Sleep Quality and Patient-Reported Outcomes After Arthroscopic Rotator Cuff Surgery: A Prospective Randomized Controlled Trial.
 51,24284048,2014,Preoperative femoral nerve block in hip arthroscopic surgery: a retrospective review of 108 consecutive cases.
 51,18936277,2009,"Femoral nerve blockade as a preemptive anesthetic in patients undergoing anterior cruciate ligament reconstruction: a prospective, randomized, double-blinded, placebo-controlled study."
+51,26403206,2015,"Preoperative Femoral Nerve Block for Hip Arthroscopy: A Randomized, Triple-Masked Controlled Trial."
 52,24801663,2014,Cost-Effectiveness Analysis of Early Reconstruction Versus Rehabilitation and Delayed Reconstruction for Anterior Cruciate Ligament Tears.
 52,28463547,2017,Economic Decision Model for First-Time Traumatic Patellar Dislocations in Adolescents.
 52,39394775,2024,Comparing Recurrence Rates and the Cost-Effectiveness of Arthroscopic Labral Repair and Nonoperative Management for Primary Anterior Shoulder Dislocations in Young Patients: A Decision-Analytic Markov Model-Based Analysis.
@@ -764,33 +764,33 @@ topic,pmid,year,title
 52,35180008,2022,Vancomycin Soaking Is Highly Cost-Effective in Primary ACLR Infection Prevention: A Cost-Effectiveness Study.
 52,29517925,2019,Meniscus Root Repair vs Meniscectomy or Nonoperative Management to Prevent Knee Osteoarthritis After Medial Meniscus Root Tears: Clinical and Economic Effectiveness.
 52,25451791,2015,Cost-effectiveness analysis of the diagnosis of meniscus tears.
-53,25404615,2015,Transphyseal anterior cruciate ligament reconstruction in patients with open physes: 10-year follow-up study.
 53,28056178,2017,Is There Any Benefit in Anterior Cruciate Ligament Reconstruction in Patients Older Than 60 Years?
-53,25740835,2015,Outcome of a Combined Anterior Cruciate Ligament and Anterolateral Ligament Reconstruction Technique With a Minimum 2-Year Follow-up.
-53,19451096,2009,Long-term results of isolated anterolateral bundle reconstructions of the posterior cruciate ligament: a 6- to 12-year follow-up study.
+53,25404615,2015,Transphyseal anterior cruciate ligament reconstruction in patients with open physes: 10-year follow-up study.
 53,26498959,2015,Micheli Anterior Cruciate Ligament Reconstruction in Skeletally Immature Youths: A Retrospective Case Series With a Mean 3-Year Follow-up.
 53,30398894,2018,Long-term Outcomes of Primary Repair of the Anterior Cruciate Ligament Combined With Biologic Healing Augmentation to Treat Incomplete Tears.
 53,25273364,2014,Nonanatomic anterior cruciate ligament reconstruction with double-stranded semitendinosus grafts in children with open physes: minimum 15-year follow-up.
-53,18354147,2008,Arthroscopic reconstruction of the anterior cruciate ligament using bone-patellar tendon-bone autograft: a minimum 10-year follow-up.
 53,25384503,2015,Long-term clinical and radiographic results after delayed anterior cruciate ligament reconstruction in adolescents.
 53,28027452,2017,"All-Inside, All-Epiphyseal Anterior Cruciate Ligament Reconstruction in Skeletally Immature Athletes: Return to Sport, Incidence of Second Surgery, and 2-Year Clinical Outcomes."
+53,18354147,2008,Arthroscopic reconstruction of the anterior cruciate ligament using bone-patellar tendon-bone autograft: a minimum 10-year follow-up.
 53,22392559,2012,Outcome of anatomic transphyseal anterior cruciate ligament reconstruction in Tanner stage 1 and 2 patients with open physes.
-53,18354141,2008,Primary anatomic double-bundle anterior cruciate ligament reconstruction: a preliminary 2-year prospective study.
 53,17351121,2007,"Activity level and subjective knee function 15 years after anterior cruciate ligament injury: a prospective, longitudinal study of nonreconstructed patients."
-53,18182652,2008,Cartilage damage determines intermediate outcome in the late multiple ligament and posterolateral corner-reconstructed knee: a 5- to 10-year follow-up study.
 53,23371473,2013,Endoscopic anterior cruciate ligament reconstruction in children using living donor hamstring tendon allografts.
+53,17400749,2007,Septic arthritis of the knee after anterior cruciate ligament surgery: a stage-adapted treatment regimen.
+53,23652263,2013,"Minimum 10-year follow-up of patients after an acute, isolated posterior cruciate ligament injury treated nonoperatively."
+53,23087081,2012,Long-term outcomes of postoperative septic arthritis after anterior cruciate ligament reconstruction.
+53,36259724,2022,Effects of Initial Graft Tension and Patient Sex on Knee Osteoarthritis Outcomes After ACL Reconstruction: A Randomized Controlled Clinical Trial With 10- to 12-Year Follow-up.
 54,27864185,2017,The Pediatric International Knee Documentation Committee (Pedi-IKDC) Subjective Knee Evaluation Form: Normative Data.
 54,26657571,2016,Use of the Knee Injury and Osteoarthritis Outcome Score in a Healthy United States Population.
 54,20805408,2010,Validity and internal consistency of the international knee documentation committee subjective knee evaluation form in children and adolescents.
 54,23851649,2013,The utility of the KJOC score in professional baseball in the United States.
-54,23328737,2013,Normative values for the KOOS and WOMAC in a young athletic population: history of knee ligament injury is associated with lower scores.
 54,30608864,2019,Responsiveness and Minimal Important Change of the IKDC of Middle-Aged and Older Patients With a Meniscal Tear.
-54,37525482,2023,Association of Grit With Postoperative Knee Outcomes and Physical Function After ACL Reconstruction in Adolescent Athletes.
+54,23328737,2013,Normative values for the KOOS and WOMAC in a young athletic population: history of knee ligament injury is associated with lower scores.
 54,20335509,2010,The development and validation of a functional assessment tool for the upper extremity in the overhead athlete.
 54,20351203,2010,Clinical follow-up of professional baseball players undergoing ulnar collateral ligament reconstruction using the new Kerlan-Jobe Orthopaedic Clinic overhead athlete shoulder and elbow score (KJOC Score).
+54,16219941,2006,The International Knee Documentation Committee Subjective Knee Evaluation Form: normative data.
 54,25790836,2015,Shoulder functional performance status of National Collegiate Athletic Association swimmers: baseline Kerlan-Jobe Orthopedic Clinic scores.
 54,16870824,2006,Responsiveness of the International Knee Documentation Committee Subjective Knee Form.
 54,20044494,2010,"Responsiveness of the International Knee Documentation Committee Subjective Knee Form in comparison to the Western Ontario and McMaster Universities Osteoarthritis Index, modified Cincinnati Knee Rating System, and Short Form 36 in patients with focal articular cartilage defects."
-54,16219941,2006,The International Knee Documentation Committee Subjective Knee Evaluation Form: normative data.
 54,29513554,2018,The Hospital for Special Surgery Pediatric Functional Activity Brief Scale (HSS Pedi-FABS): Normative Data.
-54,35225001,2022,"Patient Perception of Being ""Completely Better"" After Anterior Cruciate Ligament Reconstruction."
+54,20351201,2010,IKDC or KOOS: which one captures symptoms and disabilities most important to patients who have undergone initial anterior cruciate ligament reconstruction?
+54,24318608,2014,Current health-related quality of life is lower in former Division I collegiate athletes than in non-collegiate athletes.
