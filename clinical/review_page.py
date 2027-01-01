@@ -14,9 +14,9 @@ url='https://github.com/abhavgarde/AJSMBertopic/blob/main/clinical/'
 page="""<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AJSM topic review, 2006–2025</title>
 <style>body{max-width:1000px;margin:36px auto;padding:0 20px;color:#17364a;font:16px/1.55 system-ui}details{border-top:1px solid #bac6cc;padding:13px 0}summary{cursor:pointer;font-weight:600}a{color:#00675c}small{color:#436275;display:block}li{margin:8px 0}button{cursor:pointer;padding:7px 14px;margin:10px 8px 18px 0}input{font:inherit;border:1px solid #91aab8;border-radius:5px;padding:9px;width:95%}h1{line-height:1.2}h3{font-size:1rem}mark{background:#fff0c9}h2{margin-top:1.6em}</style>
 <h1>AJSM topic review, 2006–2025</h1>
-<strong>53 clinical groups · 795 representative articles · 5,159 grouped articles</strong>
+<strong>53 clinical groups · 794 representative articles · 5,147 grouped articles</strong>
 <p>Group 01 combines the 390 systematic reviews and meta-analyses in Topic 01 with the 45 return-to-sport reviews in Topic 30. Articles from Topics 16 and 55 have been redistributed. The group numbers preserve the original IDs.</p>
-<p>Each group lists the 15 articles closest to its revised centroid, followed by any additional transfers. Highlighted notes identify the original topic.</p>
+<p>Each group lists up to 15 articles closest to its revised centroid, followed by any additional transfers. Group 45 includes all 14 of its articles. Highlighted notes identify the original topic.</p>
 """+f'<p><a href="{url}AJSM_Manuscript.docx">Manuscript</a> · <a href="{url}changes.csv">Article transfers</a> · <a href="{url}assignments.csv">All 6,664 articles</a> · <a href="{url}figures/Figure_6.pdf">Clinical domains</a></p>'+"""
 <input type="search" placeholder="Find a displayed article, PMID or group" aria-label="Search displayed articles"><br>
 <button onclick="toggleAll(true)">Expand all</button><button onclick="toggleAll(false)">Collapse all</button><span id="found" aria-live="polite"></span>"""
@@ -30,7 +30,7 @@ def articles(ids,k):
   out+=f'<li><a target="_blank" rel="noopener" href="https://pubmed.ncbi.nlm.nih.gov/{p}/">{p}</a>　{e(x["Title"])} ({x["Year"]}){note}</li>\n'
  return out+'</ol>'
 for r in t:
- k=r['topic'];assert len(rep[k])==15 and len(terms[k])==10
+ k=r['topic'];assert len(rep[k])==min(15,int(r["n"])) and len(terms[k])==10
  page+=f'<details><summary>{int(k):02}　{e(r["label"])} · {r["n"]} articles · {r["class"]}</summary><p>{e(" | ".join(terms[k]))}</p><h3>Representative articles</h3>'+articles(rep[k],k)
  more=[p for p in moves[k] if p not in rep[k]]
  if more:page+='<h3>Additional transfers</h3>'+articles(more,k)
