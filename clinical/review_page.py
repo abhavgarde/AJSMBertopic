@@ -16,7 +16,7 @@ page="""<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewpor
 <h1>AJSM topic review, 2006–2025</h1>
 <strong>53 clinical groups · 795 representative articles · 5,166 grouped articles</strong>
 <p>Group 01 combines the 390 systematic reviews and meta-analyses in Topic 01 with the 45 return-to-sport reviews in Topic 30. Articles from Topics 16 and 55 have been redistributed. The group numbers preserve the original IDs.</p>
-<p>Each group lists the 15 articles closest to its revised centroid, followed by any additional transfers. Highlighted notes identify the original topic. The final section lists 74 articles outside these groups. The 1,424 originally unclustered articles remain unclustered.</p>
+<p>Each group lists the 15 articles closest to its revised centroid, followed by any additional transfers. Highlighted notes identify the original topic.</p>
 """+f'<p><a href="{url}AJSM_Manuscript.docx">Manuscript</a> · <a href="{url}changes.csv">Article transfers</a> · <a href="{url}assignments.csv">All 6,664 articles</a> · <a href="{url}figures/Figure_6.pdf">Clinical domains</a></p>'+"""
 <input type="search" placeholder="Find a displayed article, PMID or group" aria-label="Search displayed articles"><br>
 <button onclick="toggleAll(true)">Expand all</button><button onclick="toggleAll(false)">Collapse all</button><span id="found" aria-live="polite"></span>"""
@@ -35,11 +35,8 @@ for r in t:
  more=[p for p in moves[k] if p not in rep[k]]
  if more:page+='<h3>Additional transfers</h3>'+articles(more,k)
  page+='</details>'
-page+='<h2>Additional clinical labels</h2><p>These articles contribute to annual publication totals and have no separate trend tests.</p>'
-for k in sorted(moves):
- if k.isdigit():continue
- page+=f'<details><summary>{e(a[moves[k][0]]["clinical_label"])} · {len(moves[k])}</summary>'+articles(moves[k],k)+'</details>'
-assert set(x['PMID'] for x in read('changes'))<=seen
+assert {p for p,x in a.items() if x['clinical_id']=='-1'}.isdisjoint(seen)
+assert {x['PMID'] for x in read('changes') if x['clinical_id']!='-1'}<=seen
 page+='''<script>
 const groups=[...document.querySelectorAll('details')];
 function toggleAll(open){groups.forEach(g=>g.open=open)}

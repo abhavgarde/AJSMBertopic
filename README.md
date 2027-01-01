@@ -6,7 +6,7 @@ This project analyzes English-language publications with abstracts in *The Ameri
 
 [Revised manuscript](clinical/AJSM_Manuscript.docx) · [Interactive review](https://abhavgarde.github.io/AJSM-Topic-Review/) · [Reviewed labels](clinical/labels.csv) · [Article changes](clinical/changes.csv) · [All assignments](clinical/assignments.csv) · [Updated figures](clinical/figures)
 
-The primary analysis retains all 56 model topics. The [clinical analysis](clinical/README.md) combines the two systematic review topics and redistributes Topics 16 and 55. It includes 5,166 articles across 53 groups. Of these groups, 11 were Emerging, 27 Stable and 15 Cold. [Clinical trends](clinical/trends.csv) and [domain counts](clinical/domains.csv) are reported separately from the original model.
+The primary analysis retains all 56 model topics. The [clinical analysis](clinical/README.md) combines the two systematic review topics and redistributes Topics 16 and 55. It includes 5,166 articles across 53 groups. The 74 articles unmatched after clinical review and 1,424 originally unclustered articles remain in the annual denominators. Of these groups, 11 were Emerging, 27 Stable and 15 Cold. [Clinical trends](clinical/trends.csv) and [domain counts](clinical/domains.csv) are reported separately from the original model.
 
 ## Original model outputs
 

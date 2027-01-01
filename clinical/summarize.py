@@ -6,7 +6,8 @@ R=Path('clinical')
 a=pd.read_csv(R/'assignments.csv',dtype={'clinical_id':str})
 raw=pd.read_csv('results/assignments.csv')
 assert a.PMID.is_unique and len(a)==6664 and np.array_equal(a[['PMID','Year','model_id']],raw[['pmid','year','topic']])
-a['topic']=pd.to_numeric(a.clinical_id,errors='coerce').fillna(-1).astype(int)
+a['topic']=a.clinical_id.astype(int)
+assert (a.topic.eq(-1) & a.model_id.ge(0)).sum()==74 and a.topic.eq(-1).sum()==1498
 assert (a.loc[a.model_id.isin([1,30]),'topic']==1).all()
 assert (a.loc[a.model_id.eq(-1),'topic']==-1).all()
 assert a.topic.nunique()==54 and not set(a.topic)&{16,30,55}
